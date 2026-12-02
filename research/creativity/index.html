@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interpretable ML for Creativity | Keming Liu</title>
+    <meta name="description" content="Are creativity prediction models capturing genuine linguistic patterns or statistical artifacts? Semantic distance and token length correlated with SHAP attributions, while token rarity had a non-monotonic relationship with attribution.">
+    <meta name="theme-color" content="#1f5a38">
+    <link rel="canonical" href="https://kmiliu.github.io/research/creativity/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Keming Liu">
+    <meta property="og:title" content="Interpretable ML for Creativity">
+    <meta property="og:description" content="Are creativity prediction models capturing genuine linguistic patterns or statistical artifacts? Semantic distance and token length correlated with SHAP attributions, while token rarity had a non-monotonic relationship with attribution.">
+    <meta property="og:url" content="https://kmiliu.github.io/research/creativity/">
+    <meta property="og:image" content="https://kmiliu.github.io/assets/profile-photo.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@300;400;600&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@300;400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/site.css?v=20261202-pages">
+    <link rel="stylesheet" href="../../assets/site-refinements.css?v=20261202-pages">
+    <link rel="stylesheet" href="../../assets/research-explorers.css?v=20261202-pages">
+    <link rel="stylesheet" href="../../assets/site-system.css?v=20260928-name-spacing">
+    <link rel="stylesheet" href="../../assets/project-page.css?v=20261202-pages">
+</head>
+<body class="project-page">
+    <a class="skip-link" href="#project-main">Skip to content</a>
+    <nav aria-label="Primary">
+        <div class="container">
+            <a href="../../#home" class="logo">Keming Liu</a>
+            <ul>
+                <li><a href="../../#home">Home</a></li>
+                <li><a href="../../#projects" class="is-current" aria-current="page">Research</a></li>
+                <li><a href="../../#reflections">Field Notes</a></li>
+                <li><a href="../../#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="project-main" class="project-detail active project-detail--page" data-project="creativity">
+        <div class="project-content">
+            <a class="project-back" href="../../#projects">← All research</a>
+
+            <h1>Interpretable ML for Creativity</h1>
+            
+            <div class="highlight-box">
+                <p><strong>Question:</strong> Are creativity prediction models capturing genuine linguistic patterns or statistical artifacts?</p>
+                <p><strong>Approach:</strong> Developed an HPC-based token-level SHAP pipeline for three transformer-based originality-scoring models.</p>
+                <p><strong>Result:</strong> Semantic distance and token length correlated with SHAP attributions, while token rarity had a non-monotonic relationship with attribution.</p>
+            </div>
+
+            <h4>My Contribution</h4>
+            <ul>
+                <li>Analyzed 5,510 responses and 162,686 tokens across 3 creativity domains</li>
+                <li>Independently developed an HPC-based SHAP pipeline using up to 500 model evaluations per response</li>
+                <li>Tested associations between SHAP attributions and 4 linguistic features: rarity, semantic distance, length, and spelling</li>
+                <li>Preparing a first-author manuscript based on this work</li>
+            </ul>
+
+            <h4>Illustrative token-importance snapshot</h4>
+            <div class="token-importance">
+                <div class="token-row">
+                    <span class="token-label">“metaphor”</span>
+                    <div class="token-bar">
+                        <div class="token-bar-fill token-bar-fill--high"></div>
+                    </div>
+                </div>
+                <div class="token-row">
+                    <span class="token-label">“unexpected”</span>
+                    <div class="token-bar">
+                        <div class="token-bar-fill token-bar-fill--medium"></div>
+                    </div>
+                </div>
+                <div class="token-row">
+                    <span class="token-label">“the”</span>
+                    <div class="token-bar">
+                        <div class="token-bar-fill token-bar-fill--low"></div>
+                    </div>
+                </div>
+                <p class="token-note">Illustrative values, not study data: brighter, longer bars show how token-level contributions can be visualized.</p>
+            </div>
+
+            <h4>Interactive SHAP illustration</h4>
+            <p class="shap-sentence" id="shap-sentence-example">
+                <span class="shap-token" data-shap="+0.48">A</span>
+                <span class="shap-token" data-shap="+0.40">novel</span>
+                <span class="shap-token" data-shap="+0.53">response</span>
+                <span class="shap-token" data-shap="+0.35">can</span>
+                <span class="shap-token" data-shap="+0.25">feel</span>
+                <span class="shap-token" data-shap="+0.43">precise</span>
+                <span class="shap-token" data-shap="0">without</span>
+                <span class="shap-token" data-shap="+0.12">becoming</span>
+                <span class="shap-token" data-shap="+0.03">too</span>
+                <span class="shap-token" data-shap="-0.14">easy</span>
+                <span class="shap-token" data-shap="0">to</span>
+                <span class="shap-token" data-shap="-0.40">predict</span>.
+            </p>
+            <div class="shap-panel">
+                <div class="shap-panel-line">
+                    <strong>Baseline prediction:</strong> <span id="shap-baseline">0.43</span>
+                </div>
+                <div class="shap-panel-line">
+                    <strong>Token contribution:</strong> <span id="shap-current-value">hover over a word</span>
+                </div>
+                <div class="shap-panel-line">
+                    <strong>Prediction with token:</strong> <span id="shap-current-total">no selection</span>
+                </div>
+                <div class="shap-bar-container">
+                    <div class="shap-baseline-marker" id="shap-baseline-marker"></div>
+                    <div class="shap-bar-fill" id="shap-bar-fill"></div>
+                </div>
+            </div>
+
+            <h4>Methods & Tools</h4>
+            <ul>
+                <li><strong>Interpretability:</strong> Token-level SHAP (SHapley Additive exPlanations)</li>
+                <li><strong>Models:</strong> 3 transformer-based automated originality-scoring models</li>
+                <li><strong>Data:</strong> 5,510 responses and 162,686 tokens across 3 creativity domains</li>
+                <li><strong>Tools:</strong> Python, SHAP, and HPC/Slurm</li>
+                <li><strong>Analysis:</strong> Associations with rarity, semantic distance, token length, and spelling</li>
+            </ul>
+
+            <h4>Impact</h4>
+            <ul>
+                <li>“An Analysis of Automated Creativity Scoring Models Using Explainable AI” (with A. Tran and A. Laverghetta): Data Insights Student Speaker Series, Wesleyan University, March 2026; first-author talk at the Annual Meeting of the Society for the Neuroscience of Creativity, Philadelphia, June 2026 (presented by Dr. A. Laverghetta)</li>
+                <li>“Interpreting and Manipulating Automated Creativity Scoring Models”: accepted for the Student Showcase, 2027 Annual Conference of the Society for Psychology of Aesthetics, Creativity, and the Arts</li>
+                <li>First-author manuscript in preparation</li>
+            </ul>
+            <p>What changed in my thinking during this project was that interpretability stopped feeling like a secondary add-on; it became the main way to tell whether the model was actually learning something meaningful.</p>
+
+            <h4>Reproducibility</h4>
+            <ul>
+                <li><strong>Data:</strong> Machine Psychometrics and Computational Creativity Lab dataset</li>
+                <li><strong>Code:</strong> Python scripts for token-level SHAP analysis and HPC job submissions</li>
+                <li><strong>Environment:</strong> Python and Slurm-based HPC</li>
+            </ul>
+
+            <h4>Next Steps & Reflection</h4>
+            <p>This work highlights the critical need for interpretability in ML models applied to creative or subjective tasks. I'm particularly interested in how these methods can reveal the difference between genuine pattern recognition and dataset-specific artifacts, a distinction that matters across all ML applications in cognitive science.</p>
+            <div class="project-stepper" role="navigation" aria-label="Browse research projects">
+                <a class="project-previous" href="../vta-pfc/" rel="prev"><span>← Previous project</span><strong>Neural Oscillation and Social Interaction</strong></a>
+                <a class="project-next" href="../covid-cough/" rel="next"><span>Next project →</span><strong>COVID-19 Cough Classification</strong></a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-inner">
+                <p>© 2026 Keming Liu. <a href="../../#contact">Contact</a></p>
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/keming-liu-profile/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://github.com/kmiliu" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="../../assets/research-explorers.js?v=20260928-visuals" defer></script>
+    <script src="../../assets/project-page.js?v=20261202-pages" defer></script>
+</body>
+</html>

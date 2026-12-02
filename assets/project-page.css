@@ -1,0 +1,65 @@
+/* Standalone project pages: the former modal, laid out as a normal page. */
+.project-detail.project-detail--page {
+    display: block;
+    position: static;
+    inset: auto;
+    z-index: auto;
+    overflow: visible;
+    animation: none;
+    min-height: 70vh;
+    padding: calc(var(--spacing) * 14) 0 calc(var(--spacing) * 10);
+    background: transparent;
+}
+
+.project-back {
+    display: inline-block;
+    margin-bottom: calc(var(--spacing) * 4);
+    color: var(--forest);
+    font: .72rem/1.4 'IBM Plex Mono', monospace;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(31, 90, 56, .3);
+    padding-bottom: .2rem;
+}
+.project-back:hover { border-bottom-color: var(--forest); }
+
+.project-stepper a,
+.project-stepper .is-disabled {
+    display: block;
+    padding: 1rem 0;
+    color: #214f3a;
+    text-decoration: none;
+}
+.project-stepper a > span,
+.project-stepper .is-disabled > span {
+    display: block;
+    margin-bottom: .7rem;
+    font: .65rem 'IBM Plex Mono', monospace;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+}
+.project-stepper strong { display: block; font: 400 1.3rem/1.3 'Fraunces', serif; }
+.project-stepper a:hover strong { text-decoration: underline; text-underline-offset: .2em; }
+.project-stepper .is-disabled { color: #697068; opacity: .65; }
+.project-stepper .project-next { text-align: right; }
+
+.project-page .skip-link {
+    position: absolute;
+    left: -9999px;
+}
+.project-page .skip-link:focus {
+    left: 1rem;
+    top: 1rem;
+    z-index: 3000;
+    padding: .5rem 1rem;
+    background: var(--forest);
+    color: #fff;
+}
+
+@media (max-width: 600px) {
+    .project-detail.project-detail--page { padding-top: calc(var(--spacing) * 11); }
+    .project-stepper strong { font-size: 1.05rem; }
+}
+
+.project-page .footer-inner p a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }

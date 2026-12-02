@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neural Decoding of Movement Choices | Keming Liu</title>
+    <meta name="description" content="Can we predict movement intention from pre-motor cortical activity? Built a pipeline for classifying left-versus-right movement choices from cortical neural activity.">
+    <meta name="theme-color" content="#1f5a38">
+    <link rel="canonical" href="https://kmiliu.github.io/research/neural-decoding/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Keming Liu">
+    <meta property="og:title" content="Neural Decoding of Movement Choices">
+    <meta property="og:description" content="Can we predict movement intention from pre-motor cortical activity? Built a pipeline for classifying left-versus-right movement choices from cortical neural activity.">
+    <meta property="og:url" content="https://kmiliu.github.io/research/neural-decoding/">
+    <meta property="og:image" content="https://kmiliu.github.io/images/projects/LSTM/flow_chart.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@300;400;600&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@300;400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/site.css?v=20261202-pages">
+    <link rel="stylesheet" href="../../assets/site-refinements.css?v=20261202-pages">
+    <link rel="stylesheet" href="../../assets/research-explorers.css?v=20261202-pages">
+    <link rel="stylesheet" href="../../assets/site-system.css?v=20260928-name-spacing">
+    <link rel="stylesheet" href="../../assets/project-page.css?v=20261202-pages">
+</head>
+<body class="project-page">
+    <a class="skip-link" href="#project-main">Skip to content</a>
+    <nav aria-label="Primary">
+        <div class="container">
+            <a href="../../#home" class="logo">Keming Liu</a>
+            <ul>
+                <li><a href="../../#home">Home</a></li>
+                <li><a href="../../#projects" class="is-current" aria-current="page">Research</a></li>
+                <li><a href="../../#reflections">Field Notes</a></li>
+                <li><a href="../../#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="project-main" class="project-detail active project-detail--page" data-project="motor">
+        <div class="project-content">
+            <a class="project-back" href="../../#projects">← All research</a>
+
+            <h1>Neural Decoding of Movement Choices</h1>
+            
+            <div class="highlight-box">
+                <p><strong>Question:</strong> Can we predict movement intention from pre-motor cortical activity?</p>
+                <p><strong>Approach:</strong> A three-stage LSTM decoder using 567-dimensional MOp/MOs activity aligned to three behavioral events.</p>
+                <p><strong>Result:</strong> Built a pipeline for classifying left-versus-right movement choices from cortical neural activity.</p>
+            </div>
+
+            <h4>My Contribution</h4>
+            <ul>
+                <li>Collaborated in a four-person team to develop the decoder</li>
+                <li>Preprocessed 567-dimensional MOp/MOs spike-train data aligned to three behavioral events</li>
+                <li>Generated raster plots and PSTHs to characterize neural dynamics and create model inputs</li>
+                <li>Implemented a three-stage LSTM pipeline in PyTorch</li>
+            </ul>
+
+            <h4>Methods & Tools</h4>
+            <ul>
+                <li><strong>Data:</strong> Cortical spike trains from MOp (primary motor cortex) and MOs (secondary motor cortex)</li>
+                <li><strong>Model:</strong> LSTM (Long Short-Term Memory) recurrent neural networks</li>
+                <li><strong>Optimization:</strong> Backpropagation, regularization, batch normalization</li>
+                <li><strong>Tools:</strong> PyTorch, Python, NumPy</li>
+            </ul>
+
+            <h4>Training Context</h4>
+            <p class="mono">Completed as a Deep Learning Scholar at Neuromatch Academy in August 2025.</p>
+            <p>What kept me engaged was that decoding intention from temporal neural activity required thinking simultaneously about model design, data structure, and the timing of the behavior itself, rather than treating prediction as a purely engineering problem.</p>
+
+            <img src="../../images/projects/LSTM/flow_chart.png"
+                 alt="Flow chart of LSTM-based motor intention decoding pipeline"
+                 class="project-media"
+                 data-story="High-level view of the LSTM decoder that links spike trains to left and right movement choices.">
+            <p class="reflection-caption">Overview of the LSTM decoding pipeline linking cortical spike trains to left/right movement decisions.</p>
+
+            <video class="project-media" controls muted playsinline preload="metadata" aria-label="Raster plot animation of neural population activity around movement initiation">
+                <source src="../../images/projects/LSTM/eventRasters-ezgif.com-gif-to-mp4-converter.mp4" type="video/mp4">
+                <a href="../../images/projects/LSTM/eventRasters-ezgif.com-gif-to-mp4-converter.mp4">Download the raster animation (MP4)</a>
+            </video>
+            <p class="reflection-caption">Raster plot animation illustrating neural population activity around movement initiation.</p>
+
+            <h4>Reproducibility</h4>
+            <ul>
+                <li><strong>Data:</strong> Neuromatch Academy dataset (cortical recordings)</li>
+                <li><strong>Code:</strong> PyTorch implementation with training/validation pipelines</li>
+                <li><strong>Environment:</strong> Python 3.10, PyTorch, NumPy</li>
+            </ul>
+
+            <h4>Next Steps & Reflection</h4>
+            <p>This project sharpened my interest in temporal neural data and in models that stay close to the structure of the behavior they are trying to decode.</p>
+            <div class="project-stepper" role="navigation" aria-label="Browse research projects">
+                <a class="project-previous" href="../boolean-networks/" rel="prev"><span>← Previous project</span><strong>Boolean Genetic Networks</strong></a>
+                <span class="project-next is-disabled"><span>Next project →</span><strong>Last project</strong></span>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-inner">
+                <p>© 2026 Keming Liu. <a href="../../#contact">Contact</a></p>
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/keming-liu-profile/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://github.com/kmiliu" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="../../assets/research-explorers.js?v=20260928-visuals" defer></script>
+    <script src="../../assets/project-page.js?v=20261202-pages" defer></script>
+</body>
+</html>

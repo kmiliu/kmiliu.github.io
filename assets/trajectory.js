@@ -85,10 +85,10 @@
         const disclosureTitle=make('summary','','Experience details');
         disclosure.append(disclosureTitle,copy);
         panel.append(make('p','trajectory-summary',entry.summary),disclosure);
-        const projects = {'17':'p53','13':'motor','16':'salk','11':'creativity','10':'vta-pfc','14':'covid','7':'capsaicin','12':'p53'};
-        if (projects[entry.id] && typeof openProjectModal === 'function') {
-            const related=make('button','trajectory-related','Explore the research ↗');related.type='button';
-            related.addEventListener('click',()=>openProjectModal(projects[entry.id],related));
+        const projects = {'17':'p53','13':'neural-decoding','16':'salk','11':'creativity','10':'vta-pfc','14':'covid-cough','7':'capsaicin','12':'p53'};
+        if (projects[entry.id]) {
+            const related=make('a','trajectory-related','Explore the research ↗');
+            related.href=`research/${projects[entry.id]}/`;
             panel.append(related);
         }
         const controls=make('div','trajectory-controls');

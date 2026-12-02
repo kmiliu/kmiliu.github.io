@@ -128,3 +128,8 @@ html.home-chapters #home .editorial-about-photo { transition: none; }
 @media (max-width: 640px) {
     .pub-list li { grid-template-columns: 1fr; gap: .2rem; }
 }
+
+/* Project cards and timeline links are real links to /research/ pages. */
+a.project-card { text-decoration: none; }
+a.project-card:focus-visible { outline: 2px solid var(--forest); outline-offset: 4px; }
+a.trajectory-related { text-decoration: none; width: fit-content; }

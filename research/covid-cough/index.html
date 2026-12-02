@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COVID-19 Cough Classification | Keming Liu</title>
+    <meta name="description" content="How far can cough-audio features support exploratory classification of COVID-19 status in a research setting? ROC-AUC 0.94 and PR-AUC 0.25 on a test set with 45 positives vs. 1,880 negatives. The gap between the two metrics is the point: under this imbalance, ROC-AUC alone overstates…">
+    <meta name="theme-color" content="#1f5a38">
+    <link rel="canonical" href="https://kmiliu.github.io/research/covid-cough/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Keming Liu">
+    <meta property="og:title" content="COVID-19 Cough Classification">
+    <meta property="og:description" content="How far can cough-audio features support exploratory classification of COVID-19 status in a research setting? ROC-AUC 0.94 and PR-AUC 0.25 on a test set with 45 positives vs. 1,880 negatives. The gap between the two metrics is the point: under this imbalance, ROC-AUC alone overstates…">
+    <meta property="og:url" content="https://kmiliu.github.io/research/covid-cough/">
+    <meta property="og:image" content="https://kmiliu.github.io/images/projects/cough_classification/coding_scene.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@300;400;600&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@300;400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/site.css?v=20261202-pages">
+    <link rel="stylesheet" href="../../assets/site-refinements.css?v=20261202-pages">
+    <link rel="stylesheet" href="../../assets/research-explorers.css?v=20261202-pages">
+    <link rel="stylesheet" href="../../assets/site-system.css?v=20260928-name-spacing">
+    <link rel="stylesheet" href="../../assets/project-page.css?v=20261202-pages">
+</head>
+<body class="project-page">
+    <a class="skip-link" href="#project-main">Skip to content</a>
+    <nav aria-label="Primary">
+        <div class="container">
+            <a href="../../#home" class="logo">Keming Liu</a>
+            <ul>
+                <li><a href="../../#home">Home</a></li>
+                <li><a href="../../#projects" class="is-current" aria-current="page">Research</a></li>
+                <li><a href="../../#reflections">Field Notes</a></li>
+                <li><a href="../../#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="project-main" class="project-detail active project-detail--page" data-project="covid">
+        <div class="project-content">
+            <a class="project-back" href="../../#projects">← All research</a>
+
+            <h1>COVID-19 Cough Classification</h1>
+            
+            <div class="highlight-box">
+                <p><strong>Question:</strong> How far can cough-audio features support exploratory classification of COVID-19 status in a research setting?</p>
+                <p><strong>Approach:</strong> A CNN-BiGRU classifier using 29 pooled acoustic features (MFCC, chroma, spectral) combined with metadata, with focal loss, SMOTE, and class weighting for imbalance.</p>
+                <p><strong>Result:</strong> ROC-AUC 0.94 and PR-AUC 0.25 on a test set with 45 positives vs. 1,880 negatives. The gap between the two metrics is the point: under this imbalance, ROC-AUC alone overstates usefulness.</p>
+            </div>
+
+            <h4>My Contribution</h4>
+            <ul>
+                <li>Built a feature pipeline producing 29 pooled acoustic features (MFCC, chroma, spectral) combined with metadata</li>
+                <li>Developed a CNN-BiGRU classifier for COVID-19 detection from respiratory audio</li>
+                <li>Addressed severe class imbalance (45 positives vs. 1,880 negatives in the test set) with focal loss, SMOTE, and class weighting</li>
+                <li>Documented evaluation limitations in a reproducible repository</li>
+            </ul>
+
+            <img src="../../images/projects/cough_classification/coding_scene.jpg"
+                 alt="Cartoon coding scene for cough classification project"
+                 class="project-media"
+                 data-story="Cartoon snapshot of the coding workflow behind the COVID-19 cough classification model.">
+
+            <h4>Methods & Tools</h4>
+            <ul>
+                <li><strong>Features:</strong> 29 pooled acoustic features (MFCC, chroma, spectral) plus metadata</li>
+                <li><strong>Model:</strong> CNN-BiGRU</li>
+                <li><strong>Imbalance handling:</strong> Focal loss, SMOTE, and class weighting</li>
+                <li><strong>Evaluation:</strong> ROC-AUC and PR-AUC</li>
+                <li><strong>Tools:</strong> Python and TensorFlow/Keras</li>
+                <li><strong>Focus area:</strong> Classification under substantial class imbalance</li>
+            </ul>
+
+            <h4>How the model “sees” a cough</h4>
+            <div class="feature-compare">
+                <div class="feature-card">
+                    <div class="feature-card-title">Waveform</div>
+                    <div class="feature-card-body feature-card-body--waveform"></div>
+                    <p class="feature-card-caption">Amplitude of the raw cough signal over time, similar to what you would see in a basic audio editor.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card-title">MFCC spectrogram</div>
+                    <div class="feature-card-body feature-card-body--mfcc"></div>
+                    <p class="feature-card-caption">A compact spectral representation of respiratory audio used as input to the classifier.</p>
+                </div>
+            </div>
+
+            <h4>Key Learnings</h4>
+            <p class="mono">Reached ROC-AUC 0.94 but PR-AUC 0.25 on a test set with 45 positives and 1,880 negatives.</p>
+            <p>One challenge here was learning not to trust aggregate performance at face value when the underlying data were substantially imbalanced.</p>
+
+            <h4>Reproducibility</h4>
+            <ul>
+                <li><strong>Training:</strong> AI4ALL Ignite AI Accelerator (Sep 2025 to Mar 2026)</li>
+                <li><strong>Code:</strong> Reproducible GitHub repository with documented evaluation limitations</li>
+                <li><strong>Environment:</strong> Python 3.10, TensorFlow, librosa</li>
+            </ul>
+
+            <h4>Next Steps & Reflection</h4>
+            <p>This project made me more careful about data imbalance, bias, and the difference between a promising model and a clinically meaningful one.</p>
+            <div class="project-stepper" role="navigation" aria-label="Browse research projects">
+                <a class="project-previous" href="../creativity/" rel="prev"><span>← Previous project</span><strong>Interpretable ML for Creativity</strong></a>
+                <a class="project-next" href="../capsaicin/" rel="next"><span>Next project →</span><strong>Capsaicin Anxiolytic Effects</strong></a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-inner">
+                <p>© 2026 Keming Liu. <a href="../../#contact">Contact</a></p>
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/keming-liu-profile/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://github.com/kmiliu" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="../../assets/research-explorers.js?v=20260928-visuals" defer></script>
+    <script src="../../assets/project-page.js?v=20261202-pages" defer></script>
+</body>
+</html>

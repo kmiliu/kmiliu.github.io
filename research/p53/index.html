@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Energetic Constraints on the p53 Cancer Mutational Landscape | Keming Liu</title>
+    <meta name="description" content="How do energetic constraints shape which p53 mutations appear in cancer? Senior thesis in progress in the Thayer Lab, Wesleyan University. Early comparisons suggest the stability–frequency association tracks residue burial.">
+    <meta name="theme-color" content="#1f5a38">
+    <link rel="canonical" href="https://kmiliu.github.io/research/p53/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Keming Liu">
+    <meta property="og:title" content="Energetic Constraints on the p53 Cancer Mutational Landscape">
+    <meta property="og:description" content="How do energetic constraints shape which p53 mutations appear in cancer? Senior thesis in progress in the Thayer Lab, Wesleyan University. Early comparisons suggest the stability–frequency association tracks residue burial.">
+    <meta property="og:url" content="https://kmiliu.github.io/research/p53/">
+    <meta property="og:image" content="https://kmiliu.github.io/assets/profile-photo.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@300;400;600&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@300;400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/site.css?v=20261202-pages">
+    <link rel="stylesheet" href="../../assets/site-refinements.css?v=20261202-pages">
+    <link rel="stylesheet" href="../../assets/research-explorers.css?v=20261202-pages">
+    <link rel="stylesheet" href="../../assets/site-system.css?v=20260928-name-spacing">
+    <link rel="stylesheet" href="../../assets/project-page.css?v=20261202-pages">
+</head>
+<body class="project-page">
+    <a class="skip-link" href="#project-main">Skip to content</a>
+    <nav aria-label="Primary">
+        <div class="container">
+            <a href="../../#home" class="logo">Keming Liu</a>
+            <ul>
+                <li><a href="../../#home">Home</a></li>
+                <li><a href="../../#projects" class="is-current" aria-current="page">Research</a></li>
+                <li><a href="../../#reflections">Field Notes</a></li>
+                <li><a href="../../#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="project-main" class="project-detail active project-detail--page" data-project="p53">
+        <div class="project-content">
+            <a class="project-back" href="../../#projects">← All research</a>
+
+            <h1>Energetic Constraints on the p53 Cancer Mutational Landscape</h1>
+
+            <div class="highlight-box">
+                <p><strong>Question:</strong> How do energetic constraints shape which p53 mutations appear in cancer?</p>
+                <p><strong>Approach:</strong> A complete MUMBO computational-mutagenesis scan of p53, compared against IARC cancer mutation records and experimental stability data.</p>
+                <p><strong>Status:</strong> Senior thesis in progress in the Thayer Lab, Wesleyan University. Early comparisons suggest the stability–frequency association tracks residue burial.</p>
+            </div>
+
+            <h4>My Contribution</h4>
+            <ul>
+                <li>Completed the MUMBO scan of all 3,686 p53 substitutions by running ~2,460 remaining calculations on HPC in one week</li>
+                <li>Fixed a missing-Cβ bug that blocked 72 glycine calculations, verified by byte-identical regression tests</li>
+                <li>Built an analysis pipeline normalizing each substitution to wild-type energy, producing a 194 × 20 energy-change matrix and heatmaps of residues 96–289</li>
+                <li>Compared predicted stability changes with 2 experimental datasets and IARC cancer records; the stability–frequency association tracked residue burial</li>
+                <li>Found that 3 mutations at 2 DNA-contacting positions account for over 50% of IARC cancer records at those sites, framing analyses that separate mutation rate from selection pressure</li>
+            </ul>
+
+            <h4>Thesis Context</h4>
+            <ul>
+                <li><strong>Advisor:</strong> Kelly M. Thayer</li>
+                <li><strong>Degree:</strong> Bachelor of Arts, expected May 2027</li>
+                <li><strong>Next:</strong> Extending the analysis to the R273 hotspot and known mutations with the lab’s MD and electrostatics analyses</li>
+                <li><strong>Focus:</strong> Energetic constraints on the p53 cancer mutational landscape</li>
+            </ul>
+
+            <p>This project brings together my interests in computational modeling and biological mechanism. The thesis is still in progress, so these are working results rather than final conclusions.</p>
+            <div class="project-stepper" role="navigation" aria-label="Browse research projects">
+                <a class="project-previous" href="../capsaicin/" rel="prev"><span>← Previous project</span><strong>Capsaicin Anxiolytic Effects</strong></a>
+                <a class="project-next" href="../boolean-networks/" rel="next"><span>Next project →</span><strong>Boolean Genetic Networks</strong></a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-inner">
+                <p>© 2026 Keming Liu. <a href="../../#contact">Contact</a></p>
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/keming-liu-profile/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://github.com/kmiliu" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="../../assets/research-explorers.js?v=20260928-visuals" defer></script>
+    <script src="../../assets/project-page.js?v=20261202-pages" defer></script>
+</body>
+</html>

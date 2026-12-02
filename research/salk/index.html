@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual-Rat Gap Crossing | Keming Liu</title>
+    <meta name="description" content="What does a reinforcement-learning policy use to cross gaps, and can it learn when not to jump? Reliable crossings up to 21 cm; a correct-rejection reward raised correct rejections on uncrossable gaps to 84% (vs. 2% at lower bonus weights).">
+    <meta name="theme-color" content="#1f5a38">
+    <link rel="canonical" href="https://kmiliu.github.io/research/salk/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Keming Liu">
+    <meta property="og:title" content="Virtual-Rat Gap Crossing">
+    <meta property="og:description" content="What does a reinforcement-learning policy use to cross gaps, and can it learn when not to jump? Reliable crossings up to 21 cm; a correct-rejection reward raised correct rejections on uncrossable gaps to 84% (vs. 2% at lower bonus weights).">
+    <meta property="og:url" content="https://kmiliu.github.io/research/salk/">
+    <meta property="og:image" content="https://kmiliu.github.io/images/projects/talmo/salk-surf-fellows-and-staff-2026.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@300;400;600&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@300;400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/site.css?v=20261202-pages">
+    <link rel="stylesheet" href="../../assets/site-refinements.css?v=20261202-pages">
+    <link rel="stylesheet" href="../../assets/research-explorers.css?v=20261202-pages">
+    <link rel="stylesheet" href="../../assets/site-system.css?v=20260928-name-spacing">
+    <link rel="stylesheet" href="../../assets/project-page.css?v=20261202-pages">
+</head>
+<body class="project-page">
+    <a class="skip-link" href="#project-main">Skip to content</a>
+    <nav aria-label="Primary">
+        <div class="container">
+            <a href="../../#home" class="logo">Keming Liu</a>
+            <ul>
+                <li><a href="../../#home">Home</a></li>
+                <li><a href="../../#projects" class="is-current" aria-current="page">Research</a></li>
+                <li><a href="../../#reflections">Field Notes</a></li>
+                <li><a href="../../#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="project-main" class="project-detail active project-detail--page" data-project="salk">
+        <div class="project-content">
+            <a class="project-back" href="../../#projects">← All research</a>
+
+            <h1>Virtual-Rat Gap Crossing</h1>
+
+            <div class="highlight-box">
+                <p><strong>Question:</strong> What does a reinforcement-learning policy use to cross gaps, and can it learn when not to jump?</p>
+                <p><strong>Approach:</strong> Varied rewards, visual input, gap width, starting position, and evaluation conditions in a physically simulated rodent.</p>
+                <p><strong>Result:</strong> Reliable crossings up to 21 cm; a correct-rejection reward raised correct rejections on uncrossable gaps to 84% (vs. 2% at lower bonus weights).</p>
+            </div>
+
+            <figure class="project-photo-figure project-photo-figure--lead">
+                <img src="../../images/projects/talmo/salk-surf-fellows-and-staff-2026.jpg"
+                     alt="Salk SURF fellows and program staff posed on the central staircase at the Salk Institute">
+                <figcaption><span>Salk Institute · La Jolla, California</span>With the 2026 Salk SURF fellows and program staff.</figcaption>
+            </figure>
+
+            <section class="research-explorer rat-explorer" aria-labelledby="rat-explorer-title">
+                <header class="explorer-heading"><span class="explorer-kicker">Interactive / Visual-noise sensitivity</span><h2 id="rat-explorer-title">Same scene.<br><em>Noisier visual input.</em></h2><p>I added Gaussian noise to the virtual rat’s visual observations to test sensitivity to visual perturbation. Explore the image transformation below.</p></header>
+                <div class="explorer-disclaimer">Synthetic images · illustrative noise strengths · no behavioral results</div>
+                <div class="rat-image-grid">
+                    <figure><figcaption>Clean synthetic scene</figcaption><canvas id="rat-clean-image" width="360" height="200" role="img" aria-label="Clean synthetic gap scene, not an experimental camera frame">A synthetic scene showing two platforms separated by a gap.</canvas></figure>
+                    <figure><figcaption>Same scene + Gaussian noise</figcaption><canvas id="rat-noisy-image" width="360" height="200" role="img" aria-label="The same synthetic scene with medium illustrative Gaussian noise">The same scene with additive Gaussian noise; visual input is not removed.</canvas></figure>
+                </div>
+                <div class="rat-controls">
+                    <div class="rat-gap-control"><label for="rat-noise">Gaussian noise <output id="rat-noise-output" for="rat-noise">Medium</output></label><input id="rat-noise" type="range" min="0" max="3" step="1" value="2" aria-describedby="rat-noise-help"><div class="rat-range-labels" aria-hidden="true"><span>None</span><span>More noise</span></div></div>
+                    <div class="rat-gap-control"><label for="rat-gap">Gap width <output id="rat-gap-output" for="rat-gap">20 cm</output></label><input id="rat-gap" type="range" min="12" max="28" step="1" value="20" aria-describedby="rat-gap-help"><div class="rat-range-labels" aria-hidden="true"><span>12 cm</span><span>28 cm</span></div></div>
+                </div>
+                <p id="rat-noise-help" class="explorer-footnote">Demo only: Gaussian noise is added to pixel values and clipped to the display range. The image and noise strengths are illustrative—not experimental frames or the study’s calibrated noise levels.</p>
+                <p id="rat-gap-help" class="explorer-footnote">The 12–28 cm range matches the project’s gap settings. Geometry is schematic, not to scale.</p>
+                <div class="explorer-reading"><span class="explorer-kicker">What this manipulation asks</span><p id="rat-condition-question">How sensitive is gap-crossing behavior to Gaussian noise added to the visual observations?</p><p id="rat-condition-limit">The visual scene remains present; its pixel values are perturbed. This illustration shows the input manipulation, not the policy’s response.</p></div>
+                <div class="explorer-bottom"><p>For a visual comparison, keep the gap fixed and change the noise strength.</p><button type="button" id="rat-reset">Reset illustration ↺</button></div>
+            </section>
+
+            <h4>My Contribution</h4>
+            <ul>
+                <li>Trained and diagnosed reinforcement-learning policies across 237 experimental runs, using controlled changes to rewards, environments, and evaluation settings to distinguish learning failures from evaluation artifacts</li>
+                <li>Mapped the policy’s capability across 17 gap widths (12–28 cm), identifying reliable crossings up to 21 cm and a quantitative boundary between crossable and uncrossable gaps</li>
+                <li>Designed a correct-rejection reward that raised correct rejections on uncrossable gaps to 84% (vs. 2% at lower bonus weights); tested annealing schedules and found policy collapse after removing the forward-velocity reward</li>
+                <li>Designed visual-ablation and starting-position experiments to test visual control versus positional memorization, across 6 Gaussian-noise levels, 3 visual conditions, and 3 starting distances</li>
+            </ul>
+
+            <h4>Research Context</h4>
+            <p class="mono">Summer Undergraduate Research Fellow in the Talmo Lab (P.I. Talmo Pereira) and Salk Center for AI and Research Computing, June–August 2026. Selected as 1 of 10 Salk SURF fellows from 500 applicants.</p>
+            <p>The project shifted the question from whether the virtual rat could cross a gap to what information and reward structure supported the behavior. Gaussian visual-noise tests, starting-position changes, and uncrossable-gap conditions were used to investigate the strategy behind successful performance.</p>
+
+            <h4>Presentation</h4>
+            <p>Presented “Eliciting Deliberation Before a Gap Jump in a Virtual Rat” at the Salk SURF Capstone and Talmo Lab research meeting in August 2026.</p>
+            <div class="project-stepper" role="navigation" aria-label="Browse research projects">
+                <span class="project-previous is-disabled"><span>← Previous project</span><strong>First project</strong></span>
+                <a class="project-next" href="../vta-pfc/" rel="next"><span>Next project →</span><strong>Neural Oscillation and Social Interaction</strong></a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-inner">
+                <p>© 2026 Keming Liu. <a href="../../#contact">Contact</a></p>
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/keming-liu-profile/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://github.com/kmiliu" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="../../assets/research-explorers.js?v=20260928-visuals" defer></script>
+    <script src="../../assets/project-page.js?v=20261202-pages" defer></script>
+</body>
+</html>

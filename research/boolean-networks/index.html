@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boolean Genetic Networks | Keming Liu</title>
+    <meta name="description" content="How often does a single-node rule replacement change the long-run attractors of a random Boolean network? 69–75% of sampled mutations altered the attractors, reported with approximate 95% intervals.">
+    <meta name="theme-color" content="#1f5a38">
+    <link rel="canonical" href="https://kmiliu.github.io/research/boolean-networks/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Keming Liu">
+    <meta property="og:title" content="Boolean Genetic Networks">
+    <meta property="og:description" content="How often does a single-node rule replacement change the long-run attractors of a random Boolean network? 69–75% of sampled mutations altered the attractors, reported with approximate 95% intervals.">
+    <meta property="og:url" content="https://kmiliu.github.io/research/boolean-networks/">
+    <meta property="og:image" content="https://kmiliu.github.io/assets/profile-photo.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@300;400;600&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@300;400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/site.css?v=20261202-pages">
+    <link rel="stylesheet" href="../../assets/site-refinements.css?v=20261202-pages">
+    <link rel="stylesheet" href="../../assets/research-explorers.css?v=20261202-pages">
+    <link rel="stylesheet" href="../../assets/site-system.css?v=20260928-name-spacing">
+    <link rel="stylesheet" href="../../assets/project-page.css?v=20261202-pages">
+</head>
+<body class="project-page">
+    <a class="skip-link" href="#project-main">Skip to content</a>
+    <nav aria-label="Primary">
+        <div class="container">
+            <a href="../../#home" class="logo">Keming Liu</a>
+            <ul>
+                <li><a href="../../#home">Home</a></li>
+                <li><a href="../../#projects" class="is-current" aria-current="page">Research</a></li>
+                <li><a href="../../#reflections">Field Notes</a></li>
+                <li><a href="../../#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="project-main" class="project-detail active project-detail--page" data-project="boolean">
+        <div class="project-content">
+            <a class="project-back" href="../../#projects">← All research</a>
+
+            <h1>Boolean Genetic Networks</h1>
+            
+            <div class="highlight-box">
+                <p><strong>Question:</strong> How often does a single-node rule replacement change the long-run attractors of a random Boolean network?</p>
+                <p><strong>Approach:</strong> A seeded Python simulation of synchronous Kauffman-style random Boolean networks (N = 10–20), with the network as the unit of replication.</p>
+                <p><strong>Result:</strong> 69–75% of sampled mutations altered the attractors, reported with approximate 95% intervals.</p>
+            </div>
+
+            <h4>My Contribution</h4>
+            <ul>
+                <li>Built a seeded simulation of synchronous Kauffman-style random Boolean networks (N = 10–20)</li>
+                <li>Tested how single-node rule replacements affect long-run attractors</li>
+                <li>Reported approximate 95% intervals with the network as the unit of replication, stating statistical assumptions explicitly</li>
+                <li>Found and corrected an attractor-comparison bug, adding regression tests and a fully reproducible pipeline</li>
+            </ul>
+            <section class="research-explorer boolean-explorer" aria-labelledby="boolean-demo-title">
+                <header class="explorer-heading"><span class="explorer-kicker">Interactive / A minimal state cycle</span><h2 id="boolean-demo-title">Three nodes.<br><em>Follow one change.</em></h2></header>
+                <p class="explorer-disclaimer">Toy copy-rule network · not the study’s network or results</p>
+                <p class="explorer-footnote">At each step, all nodes update together: A copies C, B copies A, and C copies B. Toggle a starting state, then follow it through time.</p>
+                <div class="boolean-seed" role="group" aria-label="Starting node states"><button type="button" data-seed="0" aria-pressed="true">A <span>1</span></button><button type="button" data-seed="1" aria-pressed="false">B <span>0</span></button><button type="button" data-seed="2" aria-pressed="false">C <span>0</span></button></div>
+                <div class="boolean-timeline" role="img" aria-label=""></div>
+                <p class="boolean-status explorer-footnote" role="status"></p>
+                <p class="explorer-footnote">This changes an initial state, not a gene or update rule. It illustrates an attractor cycle—not biological propagation.</p>
+            </section>
+            <p>What I found compelling here was how quickly a simple model can become difficult to reason about, which made careful bookkeeping and conceptual clarity feel like part of the same problem.</p>
+
+            <h4>Methods & Tools</h4>
+            <ul>
+                <li><strong>Model:</strong> Boolean genetic regulatory networks (Kauffman networks)</li>
+                <li><strong>Analysis:</strong> Attractor identification and single-node mutation sensitivity</li>
+                <li><strong>Statistics:</strong> Approximate 95% intervals, network as the unit of replication</li>
+                <li><strong>Tools:</strong> Python, NumPy, regression tests</li>
+            </ul>
+
+            <h4>Key Findings</h4>
+            <p class="mono">Across sampled networks, 69–75% of single-node rule replacements altered the long-run attractors.</p>
+
+            <h4>Reproducibility</h4>
+            <ul>
+                <li><strong>Context:</strong> Bioinformatics course project, Wesleyan University (Sep to Dec 2025)</li>
+                <li><strong>Code:</strong> Seeded Python simulation with regression tests</li>
+            </ul>
+
+            <h4>Next Steps & Reflection</h4>
+            <p>Finding a bug in my own attractor comparison taught me that a reproducible pipeline is only as trustworthy as its tests. I'm interested in extending this approach to more realistic network topologies informed by empirical gene regulatory data.</p>
+            <div class="project-stepper" role="navigation" aria-label="Browse research projects">
+                <a class="project-previous" href="../p53/" rel="prev"><span>← Previous project</span><strong>Energetic Constraints on the p53 Cancer Mutational Landscape</strong></a>
+                <a class="project-next" href="../neural-decoding/" rel="next"><span>Next project →</span><strong>Neural Decoding of Movement Choices</strong></a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-inner">
+                <p>© 2026 Keming Liu. <a href="../../#contact">Contact</a></p>
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/keming-liu-profile/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://github.com/kmiliu" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="../../assets/research-explorers.js?v=20260928-visuals" defer></script>
+    <script src="../../assets/project-page.js?v=20261202-pages" defer></script>
+</body>
+</html>

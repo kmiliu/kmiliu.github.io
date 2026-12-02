@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neural Oscillation and Social Interaction | Keming Liu</title>
+    <meta name="description" content="How does ethanol alter VTA-PFC neural coordination during social interaction? Ethanol reduced theta-band VTA→PFC Granger causality while PFC→VTA connectivity remained comparatively stable.">
+    <meta name="theme-color" content="#1f5a38">
+    <link rel="canonical" href="https://kmiliu.github.io/research/vta-pfc/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Keming Liu">
+    <meta property="og:title" content="Neural Oscillation and Social Interaction">
+    <meta property="og:description" content="How does ethanol alter VTA-PFC neural coordination during social interaction? Ethanol reduced theta-band VTA→PFC Granger causality while PFC→VTA connectivity remained comparatively stable.">
+    <meta property="og:url" content="https://kmiliu.github.io/research/vta-pfc/">
+    <meta property="og:image" content="https://kmiliu.github.io/images/projects/VTA/lab_scene.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@300;400;600&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@300;400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/site.css?v=20261202-pages">
+    <link rel="stylesheet" href="../../assets/site-refinements.css?v=20261202-pages">
+    <link rel="stylesheet" href="../../assets/research-explorers.css?v=20261202-pages">
+    <link rel="stylesheet" href="../../assets/site-system.css?v=20260928-name-spacing">
+    <link rel="stylesheet" href="../../assets/project-page.css?v=20261202-pages">
+</head>
+<body class="project-page">
+    <a class="skip-link" href="#project-main">Skip to content</a>
+    <nav aria-label="Primary">
+        <div class="container">
+            <a href="../../#home" class="logo">Keming Liu</a>
+            <ul>
+                <li><a href="../../#home">Home</a></li>
+                <li><a href="../../#projects" class="is-current" aria-current="page">Research</a></li>
+                <li><a href="../../#reflections">Field Notes</a></li>
+                <li><a href="../../#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="project-main" class="project-detail active project-detail--page" data-project="vta-pfc">
+        <div class="project-content">
+            <a class="project-back" href="../../#projects">← All research</a>
+
+            <h1>Neural Oscillation and Social Interaction</h1>
+            
+            <div class="highlight-box">
+                <p><strong>Question:</strong> How does ethanol alter VTA-PFC neural coordination during social interaction?</p>
+                <p><strong>Approach:</strong> Analyzed approximately 8 hours of VTA-PFC LFP recordings from 24 mice using coherence, PAC, Granger causality, and mixed-effects models.</p>
+                <p><strong>Result:</strong> Ethanol reduced theta-band VTA→PFC Granger causality while PFC→VTA connectivity remained comparatively stable.</p>
+            </div>
+
+            <section class="research-explorer metric-explorer" aria-labelledby="metric-explorer-title">
+                <header class="explorer-heading"><span class="explorer-kicker">Interactive / Reading neural signals</span><h2 id="metric-explorer-title">Same recordings.<br><em>Different questions.</em></h2><p>A readout is useful only when its interpretation matches the question. Select a lens to see the distinction.</p></header>
+                <div class="metric-tabs" role="tablist" aria-label="Neural signal readouts">
+                    <button type="button" role="tab" id="metric-power" aria-controls="metric-panel-power" aria-selected="true" tabindex="0">Power</button>
+                    <button type="button" role="tab" id="metric-coherence" aria-controls="metric-panel-coherence" aria-selected="false" tabindex="-1">Coherence</button>
+                    <button type="button" role="tab" id="metric-granger" aria-controls="metric-panel-granger" aria-selected="false" tabindex="-1">Granger causality</button>
+                </div>
+                <div id="metric-panel-power" class="metric-panel" role="tabpanel" aria-labelledby="metric-power" tabindex="0">
+                    <div class="metric-map" aria-hidden="true"><span class="metric-node">One signal</span><span class="metric-link">→</span><span class="metric-node metric-node--accent">Power by frequency</span></div>
+                    <dl class="metric-explanation"><div><dt>Asks</dt><dd>How is a signal’s power distributed across frequencies?</dd></div><div><dt>Does not establish</dt><dd>How two regions interact. Power describes a signal; it does not by itself measure communication.</dd></div></dl>
+                    <a class="explorer-source" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.welch.html" target="_blank" rel="noopener noreferrer">Method reference: spectral power ↗</a>
+                </div>
+                <div id="metric-panel-coherence" class="metric-panel" role="tabpanel" aria-labelledby="metric-coherence" tabindex="0" hidden>
+                    <div class="metric-map" aria-hidden="true"><span class="metric-node">Signal A</span><span class="metric-link">↔</span><span class="metric-node metric-node--accent">Signal B</span></div>
+                    <dl class="metric-explanation"><div><dt>Asks</dt><dd>How strongly are two signals linearly related at a given frequency?</dd></div><div><dt>Does not establish</dt><dd>A direction of influence. Magnitude-squared coherence is symmetric between the two signals.</dd></div></dl>
+                    <a class="explorer-source" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.coherence.html" target="_blank" rel="noopener noreferrer">Method reference: coherence ↗</a>
+                </div>
+                <div id="metric-panel-granger" class="metric-panel" role="tabpanel" aria-labelledby="metric-granger" tabindex="0" hidden>
+                    <div class="metric-map" aria-hidden="true"><span class="metric-node">Past of A + B</span><span class="metric-link">→</span><span class="metric-node metric-node--accent">Predict B</span></div>
+                    <dl class="metric-explanation"><div><dt>Asks</dt><dd>Does adding A’s past improve prediction of B beyond using B’s own past?</dd></div><div><dt>Does not establish</dt><dd>A biological mechanism on its own. This is a directional prediction test within a specified model.</dd></div></dl>
+                    <a class="explorer-source" href="https://www.statsmodels.org/stable/generated/statsmodels.tsa.stattools.grangercausalitytests.html" target="_blank" rel="noopener noreferrer">Method reference: Granger tests ↗</a>
+                </div>
+                <p class="explorer-footnote">Conceptual reading guide, not a data visualization. A and B are generic signals; arrows do not depict this study’s findings.</p>
+            </section>
+
+            <img src="../../images/projects/VTA/lab_scene.jpg"
+                 alt="Cartoon lab scene for the VTA-PFC oscillation project"
+                 class="project-media"
+                 data-story="Cartoon view of the VTA-PFC lab setup and the analysis work behind the figures.">
+
+            <h4>My Contribution</h4>
+            <ul>
+                <li>Analyzed VTA-PFC local field potential recordings from 24 mice using MATLAB and R</li>
+                <li>Integrated coherence, phase-amplitude coupling, and Granger causality with mixed-effects modeling</li>
+                <li>Quantified frequency-specific coupling and directional interactions between VTA and PFC</li>
+                <li>Compared ethanol and baseline conditions in the theta band (4–12 Hz)</li>
+            </ul>
+
+            <h4>Methods & Tools</h4>
+            <ul>
+                <li><strong>Signal processing:</strong> Bandpass filtering, Hilbert transform, time-frequency decomposition</li>
+                <li><strong>Metrics:</strong> Power spectral density (PSD), coherence, phase-amplitude coupling (PAC), Granger causality</li>
+                <li><strong>Tools:</strong> MATLAB, Brainstorm, R, data visualization</li>
+                <li><strong>Workflow:</strong> Event-aligned epoching, automated batch processing, reproducible pipelines</li>
+            </ul>
+
+            <h4>Key Findings</h4>
+            <p class="mono">Identified reduced theta-band VTA→PFC Granger causality under ethanol exposure while PFC→VTA connectivity remained comparatively stable. Presented as posters at the Wesleyan Summer Science Symposium in July 2025 and the Wesleyan Research Pathways Program in January 2026.</p>
+            <p>What made this work especially interesting was that integrating behavior with neural analyses required more than stacking methods together; I had to keep revising the pipeline so the metrics remained interpretable in the context of the experiment rather than drifting into abstraction.</p>
+
+            <embed src="../../images/projects/VTA/poster.pdf"
+                   type="application/pdf"
+                   class="project-pdf"
+                   aria-label="Poster for the VTA-PFC oscillation project">
+
+            <h4>Reproducibility</h4>
+            <ul>
+                <li><strong>Data:</strong> Internal lab dataset (Melón Lab, Wesleyan University)</li>
+                <li><strong>Code:</strong> MATLAB and R analysis scripts (lab-internal)</li>
+                <li><strong>Environment:</strong> MATLAB, Brainstorm, and R</li>
+            </ul>
+
+            <h4>Next Steps & Reflection</h4>
+            <p>This project made directional communication between brain regions feel more informative than treating either region in isolation. It also showed me how strongly an interpretation depends on keeping signal processing tied to the behavioral and experimental context.</p>
+            <div class="project-stepper" role="navigation" aria-label="Browse research projects">
+                <a class="project-previous" href="../salk/" rel="prev"><span>← Previous project</span><strong>Virtual-Rat Gap Crossing</strong></a>
+                <a class="project-next" href="../creativity/" rel="next"><span>Next project →</span><strong>Interpretable ML for Creativity</strong></a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-inner">
+                <p>© 2026 Keming Liu. <a href="../../#contact">Contact</a></p>
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/keming-liu-profile/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://github.com/kmiliu" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="../../assets/research-explorers.js?v=20260928-visuals" defer></script>
+    <script src="../../assets/project-page.js?v=20261202-pages" defer></script>
+</body>
+</html>
