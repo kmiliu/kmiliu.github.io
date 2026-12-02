@@ -102,3 +102,29 @@ html.home-chapters #home .editorial-about-photo { transition: none; }
     #home .editorial-project .fingerprint, #home .editorial-project.is-pointer-active .fingerprint,
     html.home-chapters #home .editorial-about-photo { transform: none; will-change: auto; }
 }
+
+/* Publications & presentations */
+#projects .publications-section { margin: 0; }
+.pub-group { margin-top: 2.25rem; }
+.pub-group h4 {
+    margin: 0 0 .75rem; padding-bottom: .6rem;
+    border-bottom: 1px solid rgba(31,90,56,.16);
+    font: 400 .72rem/1.4 'IBM Plex Mono', monospace; letter-spacing: .14em; text-transform: uppercase;
+    color: var(--forest);
+}
+.pub-list { list-style: none; margin: 0; padding: 0; }
+.pub-list li {
+    display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 1.25rem;
+    padding: .95rem 0; border-bottom: 1px solid rgba(31,90,56,.08);
+}
+.pub-year { font: 400 .78rem/1.75 'IBM Plex Mono', monospace; color: #626c64; }
+.pub-list p { margin: 0; max-width: 68ch; font-size: .98rem; line-height: 1.7; color: var(--text); overflow-wrap: anywhere; }
+.pub-list a { color: var(--forest); text-underline-offset: .2em; }
+.pub-note {
+    display: inline-block; margin-left: .35rem; padding: .05rem .5rem;
+    border: 1px solid rgba(169,120,81,.5); border-radius: 999px;
+    font: 400 .68rem/1.6 'IBM Plex Mono', monospace; letter-spacing: .06em; color: #8a5a35;
+}
+@media (max-width: 640px) {
+    .pub-list li { grid-template-columns: 1fr; gap: .2rem; }
+}
