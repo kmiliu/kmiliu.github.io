@@ -148,3 +148,12 @@
 @media (prefers-reduced-motion: reduce) {
     .research-explorer *, #projects .project-open-cue > span { transition: none !important; animation: none !important; }
 }
+
+/* An unpaired last card spans the full row instead of leaving a gap. */
+#projects .projects-grid:not(.is-filtered) .project-card:last-child:nth-child(even) { grid-column: 1 / -1; }
+#projects .projects-grid:not(.is-filtered) .project-card:last-child:nth-child(even) .project-brief { grid-template-columns: 1fr 1fr; gap: 36px; max-width: 900px; }
+#projects .projects-grid:not(.is-filtered) .project-card:last-child:nth-child(even) .project-brief > div { display: block; }
+#projects .projects-grid:not(.is-filtered) .project-card:last-child:nth-child(even) dt { margin-bottom: 7px; }
+@media (max-width: 760px) {
+    #projects .projects-grid:not(.is-filtered) .project-card:last-child:nth-child(even) .project-brief { grid-template-columns: 1fr; gap: 15px; }
+}

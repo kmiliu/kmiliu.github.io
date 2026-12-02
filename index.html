@@ -3456,7 +3456,8 @@
         #projects #academic-selected { display: none; }
         #projects #academic-more { order: 1; }
         #projects #academic-background { order: 2; margin-top: 0 !important; }
-        #projects #academic-methods { order: 3; }
+        #projects #academic-publications { order: 3; padding-top: clamp(4rem, 7vw, 6rem); border-top: 1px solid rgba(31,90,56,.22); }
+        #projects #academic-methods { order: 4; }
         #projects .section-block,
         #projects .timeline-section,
         #projects .about-block { margin: 0; }
@@ -4200,7 +4201,7 @@
     </style>
     <link rel="stylesheet" href="assets/site-refinements.css?v=20261202-publications">
     <link rel="stylesheet" href="assets/field-notes-index.css?v=20260928-font-restore">
-    <link rel="stylesheet" href="assets/research-explorers.css?v=20260928-font-restore">
+    <link rel="stylesheet" href="assets/research-explorers.css?v=20261202-motor-card">
     <link rel="stylesheet" href="assets/site-system.css?v=20260928-name-spacing">
     <link rel="stylesheet" href="assets/trajectory.css?v=20260928-readable">
 </head>
@@ -4390,7 +4391,7 @@
             <div id="academic-more" class="academic-anchor">
             <div class="section-block reveal">
                 <div class="section-text" style="margin-bottom: calc(var(--spacing) * 2);">
-                    <span class="editorial-index">PROJECT INDEX / 01–07</span>
+                    <span class="editorial-index">PROJECT INDEX / 01–08</span>
                     <h3 class="home-panel-title">Questions behind the work.</h3>
                 </div>
             </div>
@@ -4519,6 +4520,21 @@
                     <h3>Small rules.<br>Collective behavior.</h3>
                     <p class="project-deck">Boolean networks, attractor states, and sensitivity to change.</p>
                     <span class="project-open-cue">Explore the model <span aria-hidden="true">↗</span></span>
+                </div>
+
+                <div class="project-card reveal" data-categories="neuro ml python" data-project="motor">
+                    <p class="project-context">Neuromatch Academy / Neural decoding</p>
+                    <h3>Can cortical activity predict a left-or-right choice before the movement?</h3>
+                    <dl class="project-brief">
+                        <div><dt>Approach</dt><dd>A three-stage LSTM decoder on 567-dimensional MOp/MOs activity aligned to three behavioral events.</dd></div>
+                        <div><dt>My contribution</dt><dd>Spike-train alignment and binning, raster plots and PSTHs, and model-ready inputs in a four-person team.</dd></div>
+                    </dl>
+                    <span class="project-open-cue">Explore the question <span aria-hidden="true">↗</span></span>
+                    <div class="project-tags">
+                        <span class="tag">Neuro</span>
+                        <span class="tag">LSTM</span>
+                        <span class="tag">PyTorch</span>
+                    </div>
                 </div>
             </div>
             </div>
@@ -5735,6 +5751,6 @@
         })();
     </script>
     <script src="assets/research-explorers.js?v=20260928-visuals" defer></script>
-    <script src="assets/trajectory.js?v=20260928-atlas3" defer></script>
+    <script src="assets/trajectory.js?v=20261202-motor" defer></script>
 </body>
 </html>
