@@ -4455,8 +4455,8 @@
                     <p class="project-context">AI4ALL Ignite / Respiratory audio</p>
                     <h3>Can cough recordings support COVID-19 classification?</h3>
                     <dl class="project-brief">
-                        <div><dt>Approach</dt><dd>CNN-BiGRU classification with five-fold evaluation.</dd></div>
-                        <div><dt>My contribution</dt><dd>Multi-dataset audio preprocessing and classifier development.</dd></div>
+                        <div><dt>Approach</dt><dd>CNN-BiGRU classification on pooled acoustic features and metadata.</dd></div>
+                        <div><dt>My contribution</dt><dd>Feature pipeline, class-imbalance handling, and honest evaluation.</dd></div>
                     </dl>
                     <span class="project-open-cue">Explore the question <span aria-hidden="true">↗</span></span>
                     <div class="project-tags">
@@ -4473,6 +4473,7 @@
                     <dl class="project-brief">
                         <div><dt>Approach</dt><dd>Combine behavioral assays with oxidative-stress measurements.</dd></div>
                         <div><dt>My contribution</dt><dd>A chronic-stress model, behavioral testing, and ROS fluorescence analysis.</dd></div>
+                        <div><dt>Result</dt><dd>Capsaicin reduced anxiety-like behavior in chronically stressed mice.</dd></div>
                     </dl>
                     <span class="project-open-cue">Explore the question <span aria-hidden="true">↗</span></span>
                     <div class="project-tags">
@@ -4503,7 +4504,7 @@
                 </div>
 
                 <div class="project-card project-card--visual reveal" data-categories="python compbio" data-project="boolean">
-                    <p class="project-context">Genetic networks</p>
+                    <p class="project-context">Genetic networks / Course project</p>
                     <figure class="project-plate project-plate--network">
                         <svg viewBox="0 0 480 230" role="img" aria-label="A three-node copy-rule cycle used in the interactive toy example">
                             <defs><marker id="network-arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="#7a8c70"/></marker></defs>
@@ -4530,32 +4531,37 @@
                             Research
                         </summary>
                         <div class="timeline">
-                            <details class="timeline-node" data-node="16">
+                            <details class="timeline-node" data-node="17">
+<summary class="node-header"><span class="node-year"><span class="node-year-large">2026</span><span class="node-date">Sep 2026 to Present</span></span><span class="node-heading"><strong class="node-title">Thayer Lab</strong><span class="node-institution">Wesleyan University</span><span class="node-summary">Senior thesis: computational mutagenesis of p53 compared against cancer mutation frequencies.</span></span><span class="node-toggle" aria-hidden="true"></span></summary>
+<div class="node-detail"><div class="node-detail-inner"><strong>Thesis Candidate · Energetic Constraints on the p53 Cancer Mutational Landscape</strong><br>
+                                        Completed the MUMBO scan of all 3,686 p53 substitutions by running ~2,460 remaining calculations on HPC in one week, and fixed a missing-Cβ bug that blocked 72 glycine calculations (verified by byte-identical regression tests). Built a pipeline that normalizes each substitution to wild-type energy, producing a 194 × 20 energy-change matrix across residues 96–289 for direct comparison with IARC cancer mutation frequencies. Comparing predicted stability changes with 2 experimental datasets and IARC records, the stability–frequency association tracked residue burial.</div></div>
+</details>
+<details class="timeline-node" data-node="16">
 <summary class="node-header"><span class="node-year"><span class="node-year-large">2026</span><span class="node-date">Jun to Aug 2026</span></span><span class="node-heading"><strong class="node-title">Talmo Lab</strong><span class="node-institution">Salk Institute for Biological Studies</span><span class="node-summary">Reinforcement-learning models of gap crossing and stopping behavior in a physically simulated rodent.</span></span><span class="node-toggle" aria-hidden="true"></span></summary>
 <div class="node-detail"><div class="node-detail-inner"><strong>Summer Undergraduate Research Fellow, Center for AI and Research Computing</strong><br>
-                                        Selected as 1 of 10 Salk SURF fellows. Trained and diagnosed reinforcement-learning policies across 237 experimental runs, varied crossing conditions across 17 gap widths, and designed reward schedules for uncrossable-gap trials. Used Gaussian noise added to visual observations and starting-position experiments to test visual sensitivity and positional memorization. Presented “Eliciting Deliberation Before a Gap Jump in a Virtual Rat” at the Salk SURF Capstone and Talmo Lab research meeting.</div></div>
+                                        Selected as 1 of 10 Salk SURF fellows from 500 applicants. Trained and diagnosed reinforcement-learning policies across 237 experimental runs and mapped behavior across 17 gap widths (12–28 cm), identifying reliable crossings up to 21 cm. Designed a correct-rejection reward that raised correct rejections on uncrossable gaps to 84% (vs. 2% at lower bonus weights). Designed visual-ablation and starting-position experiments to test visual control versus positional memorization. Presented “Eliciting Deliberation Before a Gap Jump in a Virtual Rat” at the Salk SURF Capstone and Talmo Lab research meeting.</div></div>
 </details>
 <details class="timeline-node" data-node="11">
 <summary class="node-header"><span class="node-year"><span class="node-year-large">2025</span><span class="node-date">Sept 2025 to Present</span></span><span class="node-heading"><strong class="node-title">Machine Psychometrics &amp; Computational Creativity Lab</strong><span class="node-institution">Wesleyan University</span><span class="node-summary">Token-level SHAP analysis on HPC systems to examine what automated creativity-scoring models treat as original.</span></span><span class="node-toggle" aria-hidden="true"></span></summary>
-<div class="node-detail"><div class="node-detail-inner">Analyzed 3 transformer-based models across 5,510 responses and 162,686 tokens. Independently developed an HPC-based SHAP pipeline using up to 500 model evaluations per response, then tested associations with token frequency, semantic distance, length, and spelling. Found that rarity alone did not explain originality attributions; semantic distance and token length also correlated with SHAP scores across creativity domains. Contributed analyses and figures to a manuscript in preparation and presented the work at Data Insights in March 2026.</div></div>
+<div class="node-detail"><div class="node-detail-inner">Analyzed 3 transformer-based models across 5,510 responses and 162,686 tokens. Independently developed an HPC-based SHAP pipeline using up to 500 model evaluations per response, then tested associations with token rarity, semantic distance, length, and spelling. Semantic distance and token length correlated with SHAP attributions, while rarity was non-monotonic. Presented at Data Insights (March 2026) and as a first-author talk at the Society for the Neuroscience of Creativity (June 2026); first-author manuscript in preparation.</div></div>
 </details>
 <details class="timeline-node" data-node="10">
 <summary class="node-header"><span class="node-year"><span class="node-year-large">2025</span><span class="node-date">Mar to Dec 2025</span></span><span class="node-heading"><strong class="node-title">Melón Lab</strong><span class="node-institution">Wesleyan University</span><span class="node-summary">LFP pipeline-building across PSD, PAC, coherence, and Granger causality to study social behavior and ethanol effects.</span></span><span class="node-toggle" aria-hidden="true"></span></summary>
 <div class="node-detail"><div class="node-detail-inner"><strong>Project: Statistical Approaches for Neural Oscillation and Social Behavior Analysis in the VTA</strong><br>
-                                        Analyzed approximately 8 hours of VTA-PFC local field potential recordings from 24 mice using MATLAB and R. Integrated coherence, phase-amplitude coupling, Granger causality, and mixed-effects modeling to quantify ethanol-related changes in directional circuit communication. Identified reduced theta-band (4–12 Hz) VTA→PFC Granger causality while PFC→VTA connectivity remained comparatively stable. Presented this work at the Wesleyan Summer Experience Presentation in July 2025 and Research Pathways Showcase in January 2026.</div></div>
+                                        Analyzed approximately 8 hours of VTA-PFC local field potential recordings from 24 mice using MATLAB and R. Integrated coherence, phase-amplitude coupling, Granger causality, and mixed-effects modeling to quantify ethanol-related changes in directional circuit communication. Identified reduced theta-band (4–12 Hz) VTA→PFC Granger causality while PFC→VTA connectivity remained comparatively stable. Presented posters at the Wesleyan Summer Science Symposium in July 2025 and the Wesleyan Research Pathways Program in January 2026.</div></div>
 </details>
 <details class="timeline-node" data-node="9">
 <summary class="node-header"><span class="node-year"><span class="node-year-large">2024</span><span class="node-date">Mar to Jul 2024</span></span><span class="node-heading"><strong class="node-title">Mandalaywala CAD Lab</strong><span class="node-institution">Boston University</span><span class="node-summary">Participant interviews and mixed qualitative-quantitative data work for developmental social cognition research.</span></span><span class="node-toggle" aria-hidden="true"></span></summary>
-<div class="node-detail"><div class="node-detail-inner">Contributed to a cross-cultural developmental study of how children in the United States and China perceive social hierarchy and mobility. Recruited and conducted 10-minute structured interviews with 50+ Chinese children ages 3–6.</div></div>
+<div class="node-detail"><div class="node-detail-inner">Contributed to a cross-cultural developmental study of how children in the United States and China perceive social hierarchy and mobility. Recruited and conducted 10-minute structured interviews with 50+ Chinese children ages 3–6, then coded their responses for quantitative analysis.</div></div>
 </details>
 <details class="timeline-node" data-node="8">
-<summary class="node-header"><span class="node-year"><span class="node-year-large">2023</span><span class="node-date">Jul to Aug 2023</span></span><span class="node-heading"><strong class="node-title">Pu Lab</strong><span class="node-institution">Chinese Academy of Sciences</span><span class="node-summary">Wet-lab training in gene editing workflows, including plasmid construction and purification.</span></span><span class="node-toggle" aria-hidden="true"></span></summary>
-<div class="node-detail"><div class="node-detail-inner">Interned at the Gene Editing &amp; Functional Screening Lab in Shanghai. Assisted in conducting experiments and acquiring laboratory techniques, including plasmid construction and purification, which enhanced my understanding of gene editing.</div></div>
+<summary class="node-header"><span class="node-year"><span class="node-year-large">2023</span><span class="node-date">Jul to Aug 2023</span></span><span class="node-heading"><strong class="node-title">Poo Lab</strong><span class="node-institution">Chinese Academy of Sciences</span><span class="node-summary">Plasmid construction for neural-plasticity gene-editing and functional-screening experiments.</span></span><span class="node-toggle" aria-hidden="true"></span></summary>
+<div class="node-detail"><div class="node-detail-inner">Research Assistant in Mu-ming Poo’s lab in Shanghai, contributing to neural-plasticity research using molecular genetic approaches. Constructed plasmids by Gibson assembly, transformed DH5α <em>E. coli</em>, purified DNA by miniprep, and verified constructs by restriction digestion and agarose gel electrophoresis.</div></div>
 </details>
 <details class="timeline-node" data-node="7">
 <summary class="node-header"><span class="node-year"><span class="node-year-large">2022</span><span class="node-date">Mar 2022 to Oct 2022</span></span><span class="node-heading"><strong class="node-title">Zhuang Lab</strong><span class="node-institution">Nanjing University</span><span class="node-summary">Mouse stress model, behavioral assays, and ROS analysis linking capsaicin treatment to reduced anxiety-like behavior.</span></span><span class="node-toggle" aria-hidden="true"></span></summary>
 <div class="node-detail"><div class="node-detail-inner"><strong>Project: Remission of Anxiety by Capsaicin Treatment</strong><br>
-                                        Investigated whether capsaicin could mitigate anxiety-like behavior and oxidative stress in a chronic-stress mouse model. Established a 21-day restraint-stress paradigm and evaluated treatment effects using Elevated Plus Maze and Open Field assays alongside ROS fluorescence measurements. Presented the work at the Jiangsu High School Students’ Science Symposium in October 2023.</div></div>
+                                        Investigated whether capsaicin could mitigate anxiety-like behavior and oxidative stress in a chronic-stress mouse model. Established a 21-day restraint-stress paradigm and evaluated treatment effects using Elevated Plus Maze and Open Field assays alongside ROS fluorescence measurements. Found that capsaicin treatment reduced anxiety-like behavior in chronically stressed mice, and presented the results as a poster at the Jiangsu High School Students’ Science Symposium in October 2023.</div></div>
 </details>
                         </div>
                     </details>
@@ -4569,16 +4575,16 @@
 <div class="node-detail"><div class="node-detail-inner">Graduating in May 2027. I am interested in graduate work that keeps neural data, behavior, and interpretability in the same frame.</div></div>
 </details>
 <details class="timeline-node" data-node="14">
-<summary class="node-header"><span class="node-year"><span class="node-year-large">2025</span><span class="node-date">Sep 2025 to Mar 2026</span></span><span class="node-heading"><strong class="node-title">AI4ALL Ignite</strong><span class="node-institution">Student Trainee</span><span class="node-summary">CNN-BiGRU cough-audio classification with multi-dataset preprocessing, five-fold evaluation, and class-imbalance analysis.</span></span><span class="node-toggle" aria-hidden="true"></span></summary>
-<div class="node-detail"><div class="node-detail-inner">Developed a 430K-parameter CNN-BiGRU classifier for COVID-19 detection from respiratory audio. Integrated 3 public datasets and built a Python pipeline for audio-quality filtering, augmentation, and spectral feature extraction. Across 5 folds and 6,624 samples, the model achieved 0.926 PR-AUC, 90.6% COVID-positive recall, and 0.892 F1 despite substantial class imbalance.</div></div>
+<summary class="node-header"><span class="node-year"><span class="node-year-large">2025</span><span class="node-date">Sep 2025 to Mar 2026</span></span><span class="node-heading"><strong class="node-title">AI4ALL Ignite</strong><span class="node-institution">Student Trainee</span><span class="node-summary">CNN-BiGRU cough-audio classification under severe class imbalance, with documented evaluation limits.</span></span><span class="node-toggle" aria-hidden="true"></span></summary>
+<div class="node-detail"><div class="node-detail-inner">Developed a CNN-BiGRU classifier for COVID-19 detection from respiratory audio, using 29 pooled acoustic features (MFCC, chroma, spectral) combined with metadata. Addressed class imbalance (45 positives vs. 1,880 negatives in the test set) with focal loss, SMOTE, and class weighting, reaching ROC-AUC 0.94 and PR-AUC 0.25, and documented evaluation limitations in a reproducible repository.</div></div>
 </details>
 <details class="timeline-node" data-node="13">
 <summary class="node-header"><span class="node-year"><span class="node-year-large">2025</span><span class="node-date">Aug 2025</span></span><span class="node-heading"><strong class="node-title">Neuromatch Academy</strong><span class="node-institution">Deep Learning Scholar</span><span class="node-summary">Intensive deep learning training culminating in LSTM-based motor-intention decoding on cortical recordings.</span></span><span class="node-toggle" aria-hidden="true"></span></summary>
 <div class="node-detail"><div class="node-detail-inner">Collaborated in a 4-person team to develop a 3-stage LSTM decoder using 567-dimensional MOp/MOs neural activity aligned to 3 behavioral events. Preprocessed cortical spike trains and generated raster plots and PSTHs to characterize neural dynamics and create model inputs for left-versus-right movement classification.</div></div>
 </details>
 <details class="timeline-node" data-node="12">
-<summary class="node-header"><span class="node-year"><span class="node-year-large">2024</span><span class="node-date">Sep 2024 to May 2027</span></span><span class="node-heading"><strong class="node-title">Started at Wesleyan University</strong><span class="node-summary">Majors in Biology, Mathematics, and Integrative Sciences, with a senior thesis on energetic constraints in the p53 cancer mutational landscape.</span></span><span class="node-toggle" aria-hidden="true"></span></summary>
-<div class="node-detail"><div class="node-detail-inner">Bachelor of Arts with majors in Biology, Mathematics, and Integrative Sciences, expected May 2027. GPA: 3.65/4.00. <strong>Senior thesis:</strong> <em>Energetic Constraints on the p53 Cancer Mutational Landscape</em>, advised by Kelly M. Thayer. <strong>Selected coursework:</strong> Real Analysis, Abstract Algebra, Discrete Mathematics, Bioinformatics, Genetics, Neurobiology of Neurological Disorders, and Developmental Biology of the Nervous System. <strong>Honors and funding:</strong> Kevin Sanborn Summer Research Grant, Salk SURF, Hazel QAC Summer Research Apprenticeship, Dean’s List (Fall 2024, Spring 2025, Fall 2025), AFS Global STEM Academies Full Scholarship, and YINGCAIJIHUA.</div></div>
+<summary class="node-header"><span class="node-year"><span class="node-year-large">2024</span><span class="node-date">Aug 2024 to May 2027</span></span><span class="node-heading"><strong class="node-title">Started at Wesleyan University</strong><span class="node-summary">Majors in Biology, Mathematics, and Integrative Sciences, with a senior thesis on energetic constraints in the p53 cancer mutational landscape.</span></span><span class="node-toggle" aria-hidden="true"></span></summary>
+<div class="node-detail"><div class="node-detail-inner">Bachelor of Arts (accelerated, three years) with majors in Biology, Mathematics, and the College of Integrative Sciences, expected May 2027. GPA: 3.65/4.00. <strong>Senior thesis:</strong> <em>Energetic Constraints on the p53 Cancer Mutational Landscape</em>, advised by Kelly M. Thayer. <strong>Selected coursework:</strong> Real Analysis, Abstract Algebra, Discrete Mathematics, Vectors and Matrices, Multivariable Calculus, Bioinformatics, Genetics, Behavioral Neuroscience, Neurobiology of Neurological Disorders, and Developmental Biology of the Nervous System. <strong>Honors and funding:</strong> Kevin Sanborn Summer Research Grant (2026), Salk SURF (2026), Hazel Quantitative Analysis Center Summer Research Apprenticeship (2025), Dean’s List (Fall 2024, Spring 2025, Fall 2025), Principal’s Award at the High School Affiliated to Nanjing Normal University (2023), AFS Global STEM Academies Full Scholarship (2022), and YINGCAIJIHUA Youth Talent Program (2022).</div></div>
 </details>
                         </div>
                     </details>
@@ -4592,7 +4598,7 @@
                     <div class="method-spectrum" aria-label="Methods positioned from biology to computation">
                         <div class="spectrum-axis"><span>BIOLOGY</span><i></i><span>COMPUTATION</span></div>
                         <div class="spectrum-stages">
-                            <article><span>01</span><h4>Molecular &amp; experimental</h4><p>Immunohistochemistry, fluorescence assays, plasmid work, rodent behavioral assays</p></article>
+                            <article><span>01</span><h4>Molecular &amp; experimental</h4><p>Computational mutagenesis (MUMBO), protein stability, IARC mutation data, plasmid cloning, ROS fluorescence, rodent behavioral assays</p></article>
                             <article><span>02</span><h4>Neural systems</h4><p>Spike trains, spectral analysis, coherence, PAC, Granger causality</p></article>
                             <article><span>03</span><h4>Statistical modeling</h4><p>Regression, mixed-effects models, ANOVA, cross-validation</p></article>
                             <article><span>04</span><h4>Machine learning</h4><p>Reinforcement learning, CNNs, LSTMs/BiGRUs, transformers, SHAP</p></article>
@@ -4628,6 +4634,7 @@
             <div class="highlight-box">
                 <p><strong>Question:</strong> What does a reinforcement-learning policy use to cross gaps, and can it learn when not to jump?</p>
                 <p><strong>Approach:</strong> Varied rewards, visual input, gap width, starting position, and evaluation conditions in a physically simulated rodent.</p>
+                <p><strong>Result:</strong> Reliable crossings up to 21 cm; a correct-rejection reward raised correct rejections on uncrossable gaps to 84% (vs. 2% at lower bonus weights).</p>
             </div>
 
             <figure class="project-photo-figure project-photo-figure--lead">
@@ -4651,20 +4658,18 @@
                 <p id="rat-gap-help" class="explorer-footnote">The 12–28 cm range matches the project’s gap settings. Geometry is schematic, not to scale.</p>
                 <div class="explorer-reading"><span class="explorer-kicker">What this manipulation asks</span><p id="rat-condition-question">How sensitive is gap-crossing behavior to Gaussian noise added to the visual observations?</p><p id="rat-condition-limit">The visual scene remains present; its pixel values are perturbed. This illustration shows the input manipulation, not the policy’s response.</p></div>
                 <div class="explorer-bottom"><p>For a visual comparison, keep the gap fixed and change the noise strength.</p><button type="button" id="rat-reset">Reset illustration ↺</button></div>
-                <noscript><p>Enable JavaScript to view the synthetic images and adjust the illustrative Gaussian noise. This demonstration does not show study data.</p></noscript>
             </section>
 
             <h4>My Contribution</h4>
             <ul>
-                <li>Trained and diagnosed reinforcement-learning policies across 237 experimental runs</li>
-                <li>Systematically varied 17 gap widths from 12 to 28 cm to characterize the task boundary</li>
-                <li>Designed a correct-rejection reward and dense-to-sparse reward schedules for uncrossable-gap trials</li>
-                <li>Added Gaussian noise to visual observations and varied starting positions; evaluations covered 6 noise levels, 3 visual conditions, and 3 starting distances</li>
-                <li>Used controlled evaluation changes to distinguish learning failures from evaluation artifacts</li>
+                <li>Trained and diagnosed reinforcement-learning policies across 237 experimental runs, using controlled changes to rewards, environments, and evaluation settings to distinguish learning failures from evaluation artifacts</li>
+                <li>Mapped the policy’s capability across 17 gap widths (12–28 cm), identifying reliable crossings up to 21 cm and a quantitative boundary between crossable and uncrossable gaps</li>
+                <li>Designed a correct-rejection reward that raised correct rejections on uncrossable gaps to 84% (vs. 2% at lower bonus weights); tested annealing schedules and found policy collapse after removing the forward-velocity reward</li>
+                <li>Designed visual-ablation and starting-position experiments to test visual control versus positional memorization, across 6 Gaussian-noise levels, 3 visual conditions, and 3 starting distances</li>
             </ul>
 
             <h4>Research Context</h4>
-            <p class="mono">Summer Undergraduate Research Fellow in the Talmo Lab and Salk Center for AI and Research Computing, June–August 2026. Selected as 1 of 10 Salk SURF fellows.</p>
+            <p class="mono">Summer Undergraduate Research Fellow in the Talmo Lab (P.I. Talmo Pereira) and Salk Center for AI and Research Computing, June–August 2026. Selected as 1 of 10 Salk SURF fellows from 500 applicants.</p>
             <p>The project shifted the question from whether the virtual rat could cross a gap to what information and reward structure supported the behavior. Gaussian visual-noise tests, starting-position changes, and uncrossable-gap conditions were used to investigate the strategy behind successful performance.</p>
 
             <h4>Presentation</h4>
@@ -4730,7 +4735,7 @@
             </ul>
 
             <h4>Key Findings</h4>
-            <p class="mono">Identified reduced theta-band VTA→PFC Granger causality under ethanol exposure while PFC→VTA connectivity remained comparatively stable. Presented at the Wesleyan Summer Experience Presentation in July 2025 and Research Pathways Showcase in January 2026.</p>
+            <p class="mono">Identified reduced theta-band VTA→PFC Granger causality under ethanol exposure while PFC→VTA connectivity remained comparatively stable. Presented as posters at the Wesleyan Summer Science Symposium in July 2025 and the Wesleyan Research Pathways Program in January 2026.</p>
             <p>What made this work especially interesting was that integrating behavior with neural analyses required more than stacking methods together; I had to keep revising the pipeline so the metrics remained interpretable in the context of the experiment rather than drifting into abstraction.</p>
 
             <embed src="images/projects/VTA/poster.pdf"
@@ -4741,7 +4746,7 @@
             <h4>Reproducibility</h4>
             <ul>
                 <li><strong>Data:</strong> Internal lab dataset (Melón Lab, Wesleyan University)</li>
-                <li><strong>Code:</strong> Available upon request / private GitHub</li>
+                <li><strong>Code:</strong> MATLAB and R analysis scripts (lab-internal)</li>
                 <li><strong>Environment:</strong> MATLAB, Brainstorm, and R</li>
             </ul>
 
@@ -4758,15 +4763,15 @@
             <div class="highlight-box">
                 <p><strong>Question:</strong> Are creativity prediction models capturing genuine linguistic patterns or statistical artifacts?</p>
                 <p><strong>Approach:</strong> Developed an HPC-based token-level SHAP pipeline for three transformer-based originality-scoring models.</p>
-                <p><strong>Result:</strong> Found that token rarity alone did not explain originality attributions; semantic distance and token length also correlated with SHAP scores.</p>
+                <p><strong>Result:</strong> Semantic distance and token length correlated with SHAP attributions, while token rarity had a non-monotonic relationship with attribution.</p>
             </div>
 
             <h4>My Contribution</h4>
             <ul>
                 <li>Analyzed 5,510 responses and 162,686 tokens across 3 creativity domains</li>
                 <li>Independently developed an HPC-based SHAP pipeline using up to 500 model evaluations per response</li>
-                <li>Tested associations between SHAP attributions and token frequency, semantic distance, length, and spelling</li>
-                <li>Contributed analyses and figures to a manuscript in preparation</li>
+                <li>Tested associations between SHAP attributions and 4 linguistic features: rarity, semantic distance, length, and spelling</li>
+                <li>Preparing a first-author manuscript based on this work</li>
             </ul>
 
             <h4>Illustrative token-importance snapshot</h4>
@@ -4829,11 +4834,15 @@
                 <li><strong>Models:</strong> 3 transformer-based automated originality-scoring models</li>
                 <li><strong>Data:</strong> 5,510 responses and 162,686 tokens across 3 creativity domains</li>
                 <li><strong>Tools:</strong> Python, SHAP, and HPC/Slurm</li>
-                <li><strong>Analysis:</strong> Associations with frequency, semantic distance, token length, and spelling</li>
+                <li><strong>Analysis:</strong> Associations with rarity, semantic distance, token length, and spelling</li>
             </ul>
 
             <h4>Impact</h4>
-            <p class="mono">Presented “An Analysis of Automated Creativity Scoring Models Using Explainable AI” with A. Tran at the Data Insights Student Speaker Series in March 2026.</p>
+            <ul>
+                <li>“An Analysis of Automated Creativity Scoring Models Using Explainable AI” (with A. Tran and A. Laverghetta): Data Insights Student Speaker Series, Wesleyan University, March 2026; first-author talk at the Annual Meeting of the Society for the Neuroscience of Creativity, Philadelphia, June 2026 (presented by Dr. A. Laverghetta)</li>
+                <li>“Interpreting and Manipulating Automated Creativity Scoring Models”: accepted for the Student Showcase, 2027 Annual Conference of the Society for Psychology of Aesthetics, Creativity, and the Arts</li>
+                <li>First-author manuscript in preparation</li>
+            </ul>
             <p>What changed in my thinking during this project was that interpretability stopped feeling like a secondary add-on; it became the main way to tell whether the model was actually learning something meaningful.</p>
 
             <h4>Reproducibility</h4>
@@ -4855,16 +4864,16 @@
             
             <div class="highlight-box">
                 <p><strong>Question:</strong> How far can cough-audio features support exploratory classification of COVID-19 status in a research setting?</p>
-                <p><strong>Approach:</strong> A 430K-parameter CNN-BiGRU classifier with audio-quality filtering, augmentation, and spectral feature extraction across three public datasets.</p>
-                <p><strong>Result:</strong> Across 5 folds and 6,624 samples, the model achieved 0.926 PR-AUC, 90.6% COVID-positive recall, and 0.892 F1.</p>
+                <p><strong>Approach:</strong> A CNN-BiGRU classifier using 29 pooled acoustic features (MFCC, chroma, spectral) combined with metadata, with focal loss, SMOTE, and class weighting for imbalance.</p>
+                <p><strong>Result:</strong> ROC-AUC 0.94 and PR-AUC 0.25 on a test set with 45 positives vs. 1,880 negatives. The gap between the two metrics is the point: under this imbalance, ROC-AUC alone overstates usefulness.</p>
             </div>
 
             <h4>My Contribution</h4>
             <ul>
-                <li>Integrated 3 public respiratory-audio datasets</li>
-                <li>Built a Python pipeline for audio-quality filtering, augmentation, and spectral feature extraction</li>
-                <li>Developed a 430K-parameter CNN-BiGRU classifier</li>
-                <li>Evaluated the model across 5 folds and 6,624 samples under substantial class imbalance</li>
+                <li>Built a feature pipeline producing 29 pooled acoustic features (MFCC, chroma, spectral) combined with metadata</li>
+                <li>Developed a CNN-BiGRU classifier for COVID-19 detection from respiratory audio</li>
+                <li>Addressed severe class imbalance (45 positives vs. 1,880 negatives in the test set) with focal loss, SMOTE, and class weighting</li>
+                <li>Documented evaluation limitations in a reproducible repository</li>
             </ul>
 
             <img src="images/projects/cough_classification/coding_scene.jpg"
@@ -4874,10 +4883,11 @@
 
             <h4>Methods & Tools</h4>
             <ul>
-                <li><strong>Preprocessing:</strong> Audio-quality filtering, augmentation, and spectral feature extraction</li>
-                <li><strong>Model:</strong> CNN-BiGRU with approximately 430K parameters</li>
-                <li><strong>Validation:</strong> Five-fold evaluation using PR-AUC, recall, and F1</li>
-                <li><strong>Tools:</strong> Python and TensorFlow</li>
+                <li><strong>Features:</strong> 29 pooled acoustic features (MFCC, chroma, spectral) plus metadata</li>
+                <li><strong>Model:</strong> CNN-BiGRU</li>
+                <li><strong>Imbalance handling:</strong> Focal loss, SMOTE, and class weighting</li>
+                <li><strong>Evaluation:</strong> ROC-AUC and PR-AUC</li>
+                <li><strong>Tools:</strong> Python and TensorFlow/Keras</li>
                 <li><strong>Focus area:</strong> Classification under substantial class imbalance</li>
             </ul>
 
@@ -4896,13 +4906,13 @@
             </div>
 
             <h4>Key Learnings</h4>
-            <p class="mono">Achieved 0.926 PR-AUC, 90.6% COVID-positive recall, and 0.892 F1 across five folds and 6,624 samples.</p>
+            <p class="mono">Reached ROC-AUC 0.94 but PR-AUC 0.25 on a test set with 45 positives and 1,880 negatives.</p>
             <p>One challenge here was learning not to trust aggregate performance at face value when the underlying data were substantially imbalanced.</p>
 
             <h4>Reproducibility</h4>
             <ul>
                 <li><strong>Training:</strong> AI4ALL Ignite AI Accelerator (Sep 2025 to Mar 2026)</li>
-                <li><strong>Code:</strong> GitHub repository with version control</li>
+                <li><strong>Code:</strong> Reproducible GitHub repository with documented evaluation limitations</li>
                 <li><strong>Environment:</strong> Python 3.10, TensorFlow, librosa</li>
             </ul>
 
@@ -4948,9 +4958,9 @@
                  data-story="High-level view of the LSTM decoder that links spike trains to left and right movement choices.">
             <p class="reflection-caption">Overview of the LSTM decoding pipeline linking cortical spike trains to left/right movement decisions.</p>
 
-            <video class="project-media" controls>
+            <video class="project-media" controls muted playsinline preload="metadata" aria-label="Raster plot animation of neural population activity around movement initiation">
                 <source src="images/projects/LSTM/eventRasters-ezgif.com-gif-to-mp4-converter.mp4" type="video/mp4">
-                Your browser does not support the video tag.
+                <a href="images/projects/LSTM/eventRasters-ezgif.com-gif-to-mp4-converter.mp4">Download the raster animation (MP4)</a>
             </video>
             <p class="reflection-caption">Raster plot animation illustrating neural population activity around movement initiation.</p>
 
@@ -4974,7 +4984,7 @@
             <div class="highlight-box">
                 <p><strong>Question:</strong> Can capsaicin treatment reduce anxiety-like behavior in chronically stressed mice?</p>
                 <p><strong>Approach:</strong> 21-day chronic restraint stress model with behavioral assays and oxidative stress markers.</p>
-                <p><strong>Result:</strong> The study examined whether capsaicin treatment was associated with reduced anxiety-like behavior and oxidative stress markers.</p>
+                <p><strong>Result:</strong> Capsaicin treatment reduced anxiety-like behavior in chronically stressed mice.</p>
             </div>
 
             <h4>My Contribution</h4>
@@ -4982,6 +4992,7 @@
                 <li>Established 21-day chronic restraint stress mouse model</li>
                 <li>Conducted behavioral assays: Elevated Plus Maze (EPM) and Open Field Test</li>
                 <li>Performed ROS fluorescence analysis of brain tissue</li>
+                <li>Analyzed group differences with ANOVA and t-tests (GraphPad Prism)</li>
                 <li>Integrated behavioral and molecular readouts to assess capsaicin effects</li>
             </ul>
 
@@ -4990,16 +5001,17 @@
                 <li><strong>Animal model:</strong> 21-day chronic restraint stress in mice</li>
                 <li><strong>Behavioral assays:</strong> Elevated Plus Maze (EPM), Open Field Test</li>
                 <li><strong>Biochemical analysis:</strong> ROS (Reactive Oxygen Species) fluorescence</li>
-                <li><strong>Study design:</strong> Comparison across stress, treatment, and control conditions</li>
+                <li><strong>Study design:</strong> Treated, stressed, and control groups</li>
+                <li><strong>Statistics:</strong> ANOVA and t-tests in GraphPad Prism</li>
             </ul>
 
             <h4>Key Findings</h4>
-            <p class="mono">Combined behavioral assays with ROS fluorescence measurements to evaluate whether capsaicin could mitigate anxiety-like behavior and oxidative stress in a chronic-stress mouse model.</p>
+            <p class="mono">Capsaicin treatment reduced anxiety-like behavior in chronically stressed mice, measured with elevated-plus-maze and open-field assays alongside ROS fluorescence measurements of oxidative stress.</p>
             <p>This project taught me early that careful experimental design matters most when the result is not guaranteed to be clean; the interpretation only became convincing when the behavioral and biochemical pieces could speak to each other.</p>
 
             <h4>Dissemination</h4>
             <ul>
-                <li>Presented at the Jiangsu High School Students’ Science Symposium</li>
+                <li>Liu, K., Xu, J., Zhuang, H. “Remission of Anxiety by Capsaicin Treatment.” Poster, Jiangsu High School Students’ Science Symposium, Nanjing, October 2023</li>
                 <li>Communicated findings to provincial-level audience through poster presentation</li>
                 <li>Audience included high school students and university faculty</li>
             </ul>
@@ -5029,18 +5041,28 @@
 
             <div class="highlight-box">
                 <p><strong>Question:</strong> How do energetic constraints shape which p53 mutations appear in cancer?</p>
-                <p><strong>Approach:</strong> Integrating computational mutagenesis with cancer mutation data.</p>
-                <p><strong>Status:</strong> Senior thesis in progress at Wesleyan University.</p>
+                <p><strong>Approach:</strong> A complete MUMBO computational-mutagenesis scan of p53, compared against IARC cancer mutation records and experimental stability data.</p>
+                <p><strong>Status:</strong> Senior thesis in progress in the Thayer Lab, Wesleyan University. Early comparisons suggest the stability–frequency association tracks residue burial.</p>
             </div>
+
+            <h4>My Contribution</h4>
+            <ul>
+                <li>Completed the MUMBO scan of all 3,686 p53 substitutions by running ~2,460 remaining calculations on HPC in one week</li>
+                <li>Fixed a missing-Cβ bug that blocked 72 glycine calculations, verified by byte-identical regression tests</li>
+                <li>Built an analysis pipeline normalizing each substitution to wild-type energy, producing a 194 × 20 energy-change matrix and heatmaps of residues 96–289</li>
+                <li>Compared predicted stability changes with 2 experimental datasets and IARC cancer records; the stability–frequency association tracked residue burial</li>
+                <li>Found that 3 mutations at 2 DNA-contacting positions account for over 50% of IARC cancer records at those sites, framing analyses that separate mutation rate from selection pressure</li>
+            </ul>
 
             <h4>Thesis Context</h4>
             <ul>
                 <li><strong>Advisor:</strong> Kelly M. Thayer</li>
                 <li><strong>Degree:</strong> Bachelor of Arts, expected May 2027</li>
+                <li><strong>Next:</strong> Extending the analysis to the R273 hotspot and known mutations with the lab’s MD and electrostatics analyses</li>
                 <li><strong>Focus:</strong> Energetic constraints on the p53 cancer mutational landscape</li>
             </ul>
 
-            <p>This project brings together my interests in computational modeling and biological mechanism. The analysis is ongoing, so the site describes the research question and approach without presenting preliminary results as conclusions.</p>
+            <p>This project brings together my interests in computational modeling and biological mechanism. The thesis is still in progress, so these are working results rather than final conclusions.</p>
         </div>
     </div>
 
@@ -5050,17 +5072,17 @@
             <h1>Boolean Genetic Networks</h1>
             
             <div class="highlight-box">
-                <p><strong>Question:</strong> How sensitive are genetic regulatory networks to mutations across different attractor states?</p>
-                <p><strong>Approach:</strong> Simulated Kauffman Boolean networks with mutation sensitivity analysis on local machines.</p>
-                <p><strong>Result:</strong> Explored attractor-dependent vulnerability patterns and the computational trade-offs involved in scaling the simulations.</p>
+                <p><strong>Question:</strong> How often does a single-node rule replacement change the long-run attractors of a random Boolean network?</p>
+                <p><strong>Approach:</strong> A seeded Python simulation of synchronous Kauffman-style random Boolean networks (N = 10–20), with the network as the unit of replication.</p>
+                <p><strong>Result:</strong> 69–75% of sampled mutations altered the attractors, reported with approximate 95% intervals.</p>
             </div>
 
             <h4>My Contribution</h4>
             <ul>
-                <li>Designed and implemented Boolean network simulations (Kauffman nets)</li>
-                <li>Developed mutation sensitivity analysis across different attractor states</li>
-                <li>Optimized memory usage and computational performance for larger local runs</li>
-                <li>Experimented with basic parallelization strategies on local hardware</li>
+                <li>Built a seeded simulation of synchronous Kauffman-style random Boolean networks (N = 10–20)</li>
+                <li>Tested how single-node rule replacements affect long-run attractors</li>
+                <li>Reported approximate 95% intervals with the network as the unit of replication, stating statistical assumptions explicitly</li>
+                <li>Found and corrected an attractor-comparison bug, adding regression tests and a fully reproducible pipeline</li>
             </ul>
             <section class="research-explorer boolean-explorer" aria-labelledby="boolean-demo-title">
                 <header class="explorer-heading"><span class="explorer-kicker">Interactive / A minimal state cycle</span><h2 id="boolean-demo-title">Three nodes.<br><em>Follow one change.</em></h2></header>
@@ -5071,27 +5093,27 @@
                 <p class="boolean-status explorer-footnote" role="status"></p>
                 <p class="explorer-footnote">This changes an initial state, not a gene or update rule. It illustrates an attractor cycle—not biological propagation.</p>
             </section>
-            <p>What I found compelling here was how quickly a simple model can become difficult to reason about at scale, which made computational efficiency and conceptual clarity feel like part of the same problem.</p>
+            <p>What I found compelling here was how quickly a simple model can become difficult to reason about, which made careful bookkeeping and conceptual clarity feel like part of the same problem.</p>
 
             <h4>Methods & Tools</h4>
             <ul>
                 <li><strong>Model:</strong> Boolean genetic regulatory networks (Kauffman networks)</li>
-                <li><strong>Analysis:</strong> Attractor identification, mutation sensitivity, robustness measures</li>
-                <li><strong>Optimization:</strong> Memory-efficient data structures and exploratory parallel processing on local machines</li>
-                <li><strong>Tools:</strong> Python, NumPy, computational biology modeling</li>
+                <li><strong>Analysis:</strong> Attractor identification and single-node mutation sensitivity</li>
+                <li><strong>Statistics:</strong> Approximate 95% intervals, network as the unit of replication</li>
+                <li><strong>Tools:</strong> Python, NumPy, regression tests</li>
             </ul>
 
             <h4>Key Findings</h4>
-            <p class="mono">Different attractor states showed varying degrees of sensitivity to mutations, suggesting that network topology and current state jointly determine robustness. Some attractors were remarkably stable, while others were highly vulnerable to single-node perturbations. This has implications for understanding biological robustness and evolvability.</p>
+            <p class="mono">Across sampled networks, 69–75% of single-node rule replacements altered the long-run attractors.</p>
 
             <h4>Reproducibility</h4>
             <ul>
-                <li><strong>Code:</strong> Python simulation framework with configurable network parameters</li>
-                <li><strong>Environment:</strong> Python 3.10, NumPy, local development environment</li>
+                <li><strong>Context:</strong> Bioinformatics course project, Wesleyan University (Sep to Dec 2025)</li>
+                <li><strong>Code:</strong> Seeded Python simulation with regression tests</li>
             </ul>
 
             <h4>Next Steps & Reflection</h4>
-            <p>This project taught me the importance of computational efficiency in large-scale simulations, even when running on local machines. What started as a straightforward modeling question became an exercise in thinking about optimization and potential future scaling. I'm interested in extending this approach to more realistic network topologies informed by empirical gene regulatory data, and exploring how network structure shapes evolutionary dynamics.</p>
+            <p>Finding a bug in my own attractor comparison taught me that a reproducible pipeline is only as trustworthy as its tests. I'm interested in extending this approach to more realistic network topologies informed by empirical gene regulatory data.</p>
         </div>
     </div>
 
@@ -5145,10 +5167,6 @@
                 <div class="contact-item">
                     <span class="mono">Email:</span>
                     <a href="mailto:kliu02@wesleyan.edu">kliu02@wesleyan.edu</a>
-                </div>
-                <div class="contact-item">
-                    <span class="mono">Phone:</span>
-                    <span>Available upon request</span>
                 </div>
                 <div class="contact-item">
                     <span class="mono">LinkedIn:</span>
@@ -5653,70 +5671,6 @@
                 token.addEventListener('mouseenter', () => selectToken(token));
                 token.addEventListener('focus', () => selectToken(token));
                 token.setAttribute('tabindex', '0');
-            });
-        })();
-
-        (function setupAboutStory() {
-            const portraitBtn = document.getElementById('about-story-portrait');
-            const portraitImg = document.getElementById('about-story-image');
-            const textEl = document.getElementById('about-story-text');
-            const titleEl = document.getElementById('about-story-title');
-            const dotsEl = document.getElementById('about-story-dots');
-            const navButtons = Array.from(document.querySelectorAll('[data-story-step]'));
-            if (!portraitBtn || !portraitImg || !textEl || !titleEl || !dotsEl || !navButtons.length) return;
-
-            const stories = [
-                {
-                    title: '01 / start here',
-                    text: 'Hi, this is Keming~ If this is our first time meeting, I think I make more sense in layers than in labels.',
-                    image: 'assets/cartoon-keming-start.png'
-                },
-                {
-                    title: '02 / lab brain',
-                    text: 'Lab mode is usually me making friends with noisy signals, stubborn figures, and questions that need a second pass.',
-                    image: 'assets/cartoon-keming-lab.png'
-                },
-                {
-                    title: '03 / teaching lens',
-                    text: 'I teach a lot, partly because I like people, and partly because explaining something is still one of my favorite ways to find out whether I really understand it.',
-                    image: 'assets/cartoon-keming-mentor.png'
-                },
-                {
-                    title: '04 / other textures',
-                    text: 'And yes, there is also drawing, music, and design. They keep teaching me about rhythm, proportion, and how not to crowd a good idea.',
-                    image: 'assets/cartoon-keming-studio.png'
-                }
-            ];
-
-            let storyIndex = 0;
-
-            function renderStory(index) {
-                storyIndex = (index + stories.length) % stories.length;
-                const story = stories[storyIndex];
-                titleEl.textContent = story.title;
-                textEl.textContent = story.text;
-                portraitImg.src = story.image;
-                Array.from(dotsEl.children).forEach((dot, idx) => {
-                    dot.classList.toggle('active', idx === storyIndex);
-                    dot.setAttribute('aria-pressed', idx === storyIndex ? 'true' : 'false');
-                });
-            }
-
-            stories.forEach((story, idx) => {
-                const dot = document.createElement('button');
-                dot.type = 'button';
-                dot.className = 'about-story-dot' + (idx === 0 ? ' active' : '');
-                dot.setAttribute('aria-label', `Go to story ${idx + 1}`);
-                dot.setAttribute('aria-pressed', idx === 0 ? 'true' : 'false');
-                dot.addEventListener('click', () => renderStory(idx));
-                dotsEl.appendChild(dot);
-            });
-
-            portraitBtn.addEventListener('click', () => renderStory(storyIndex + 1));
-            navButtons.forEach(btn => {
-                btn.addEventListener('click', () => {
-                    renderStory(storyIndex + Number(btn.dataset.storyStep || '1'));
-                });
             });
         })();
 

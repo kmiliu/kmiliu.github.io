@@ -85,7 +85,7 @@
         const disclosureTitle=make('summary','','Experience details');
         disclosure.append(disclosureTitle,copy);
         panel.append(make('p','trajectory-summary',entry.summary),disclosure);
-        const projects = {'16':'salk','11':'creativity','10':'vta-pfc','14':'covid','7':'capsaicin','12':'p53'};
+        const projects = {'17':'p53','16':'salk','11':'creativity','10':'vta-pfc','14':'covid','7':'capsaicin','12':'p53'};
         if (projects[entry.id] && typeof openProjectModal === 'function') {
             const related=make('button','trajectory-related','Explore the research ↗');related.type='button';
             related.addEventListener('click',()=>openProjectModal(projects[entry.id],related));
