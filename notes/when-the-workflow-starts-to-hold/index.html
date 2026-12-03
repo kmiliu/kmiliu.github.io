@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>When the Workflow Starts to Hold | Keming Liu</title>
-    <meta name="description" content="Making an analysis repeatable is not the same as making its interpretation right.">
+    <meta name="description" content="Making an analysis repeatable is not the same as knowing whether it answers the right question.">
     <meta name="theme-color" content="#f5f1e7">
     <link rel="canonical" href="https://kmiliu.github.io/notes/when-the-workflow-starts-to-hold/">
     <meta property="og:type" content="article">
     <meta property="og:title" content="When the Workflow Starts to Hold">
-    <meta property="og:description" content="Making an analysis repeatable is not the same as making its interpretation right.">
+    <meta property="og:description" content="Making an analysis repeatable is not the same as knowing whether it answers the right question.">
     <meta property="og:url" content="https://kmiliu.github.io/notes/when-the-workflow-starts-to-hold/">
     <meta property="og:image" content="https://kmiliu.github.io/images/reflections/mastering-machine-2.jpg">
     <meta property="og:image:alt" content="Keming presenting a neuroscience research poster">
@@ -36,35 +36,39 @@
             <header class="note-header">
                 <p class="note-meta">02 / Research practice <span aria-hidden="true">/</span> 3 min read</p>
                 <h1 id="note-title">When the Workflow <em>Starts to Hold</em></h1>
-                <p class="note-deck">Making an analysis repeatable is not the same as making its interpretation right.</p>
+                <p class="note-deck">Making an analysis repeatable is not the same as knowing whether it answers the right question.</p>
                 <p class="note-byline">By Keming Liu</p>
             </header>
             <div class="note-body">
                 <section class="note-chapter" aria-labelledby="work-chapter-one">
-                    <div class="note-margin"><span>01 / A structure</span><h2 id="work-chapter-one">What a workflow can hold.</h2></div>
+                    <div class="note-margin"><span>01 / A structure</span><h2 id="work-chapter-one">Making sense of the mess.</h2></div>
                     <div class="note-prose">
-                <p>I usually know a workflow is improving when I stop being afraid to touch it. At the beginning of an analysis, one change can break something three steps later, and part of the logic may still live only in my memory. I like finding those fragile points and slowly making the path easier to follow, rerun, and revise.</p>
-                <p>In my neuroscience work, an analysis can move through Brainstorm, MATLAB, Python, and R before it becomes a figure. The difficult part is keeping track of what changed between steps and whether the final result still answers the biological question that started the analysis. When I revise a pipeline, I keep returning to that thread.</p>
-                <p>There is a kind of relief in making the procedure explicit. A decision that lives only in my memory is difficult for someone else to examine, and surprisingly difficult for me to question later. Once the steps are visible, I can return to a choice without reconstructing everything around it.</p>
-                <p>But that relief has a limit. Repeating an analysis tells me that the procedure holds together. It does not, by itself, tell me that I have chosen the right thing to measure. A well-organized workflow can carry an assumption just as efficiently as it carries data.</p>
+                <p>One of my favorite parts of working on a research project is reaching the point where an analysis that once seemed overwhelming begins to make sense.</p>
+                <p>In my neuroscience research, I often work across Brainstorm, MATLAB, Python, and R before arriving at a final figure. Early in a project, I sometimes find myself changing a script without remembering exactly how that change might affect a later analysis. As I become more familiar with the data, I enjoy figuring out how to organize these steps so that I can rerun the analysis, make adjustments, and understand what happened along the way.</p>
+                <p>Initially, I saw this mostly as a way to save time and avoid mistakes. Over time, however, I began to appreciate another benefit. When I can easily return to an earlier step, I find myself more willing to question the decisions I made there.</p>
+                <p>Interestingly, the more organized my analyses became, the more I noticed questions that organization alone could not resolve. I could reproduce a result without necessarily understanding what it meant. I could also develop an efficient way of measuring something without knowing whether it was the most relevant thing to measure.</p>
                     </div>
                 </section>
-                <blockquote class="note-pullquote"><p>A workflow can hold.<br><em>An explanation<br>still has to earn it.</em></p></blockquote>
+                <blockquote class="note-pullquote"><p>Being able to reproduce a result<br><em>does not necessarily mean<br>I understand it.</em></p></blockquote>
                 <section class="note-chapter" aria-labelledby="work-chapter-two">
-                    <div class="note-margin"><span>02 / A revision</span><h2 id="work-chapter-two">Keeping the question, not the answer.</h2></div>
+                    <div class="note-margin"><span>02 / A revision</span><h2 id="work-chapter-two">Going back to the question.</h2></div>
                     <div class="note-prose">
-                <p>At the Melón Lab, I had to reconsider whether activity in a single brain region could explain the behavioral differences I was interested in. My original analysis was not giving me the explanation I expected. I began to ask whether the relationship between regions might matter more than either region considered alone.</p>
-                <p>That was not simply another step to add to a pipeline. It changed what I was asking the analysis to do. The question was still worth pursuing, but pursuing it meant becoming less attached to the form I had first given it.</p>
-                <p>I approach machine-learning results in a similar way. A score alone does not tell me enough; I want to know what the model seems to be using, how stable that pattern is, and what the figure might tempt a reader to conclude too quickly. In creativity scoring, examining a model’s judgments led me back to a question about the task itself: what had the model learned to recognize as creativity?</p>
-                <p>Interpretation, then, is not only something I add after an analysis is finished. It can send me backward: to a comparison, a measurement, or a definition I had treated as settled.</p>
+                <p>At the Melón Lab, I initially focused on activity within individual brain regions to investigate the effects of alcohol. When the analysis did not provide the explanation I was looking for, I began to wonder whether examining each region independently was enough. What if the relationships between brain regions were more informative than activity within either region alone?</p>
+                <p>I enjoyed this shift in perspective. Rather than simply improving the analysis I had initially designed, I had an opportunity to approach the biological question differently.</p>
+                <p>I encountered a similar problem while studying how machine-learning models evaluate human creativity. Although examining feature attributions helped me understand which aspects of a response contributed to a model’s prediction, I was still left wondering why those aspects should indicate creativity in the first place.</p>
+                <p>What had the model actually learned to recognize as creativity?</p>
+                <p>In both projects, trying to understand the results led me to reconsider some of the decisions I had made before obtaining them. I am increasingly interested in this part of research, when an unexpected result makes me realize that there may be another way to approach a question I thought I understood.</p>
                     </div>
                 </section>
                 <figure class="note-wide-figure"><img src="../../images/reflections/mastering-machine-2.jpg" alt="Keming presenting a neuroscience research poster" width="1100" height="825" loading="lazy" data-expand-image><figcaption>Presenting my work on neural oscillations and social behavior at Wesleyan University.</figcaption></figure>
                 <section class="note-chapter" aria-labelledby="work-chapter-three">
-                    <div class="note-margin"><span>03 / A figure</span><h2 id="work-chapter-three">Clarity is also a responsibility.</h2></div>
+                    <div class="note-margin"><span>03 / A figure</span><h2 id="work-chapter-three">Helping others see what I see.</h2></div>
                     <div class="note-prose">
-                <p>Making the final figure brings these questions together. I ask what someone will notice first, which comparison should be easy, and where I still owe them an explanation. A figure has to simplify, but the simplification is a choice. What does its neatness help a reader see, and what might it make too easy to believe?</p>
-                <p>This is what I want a workflow to make possible: not an uninterrupted path to a conclusion, but a way to retrace the path when the conclusion needs questioning. I want the analysis to be sturdy enough that changing my mind does not mean starting from nothing.</p>
+                <p>I also enjoy turning the results of an analysis into figures. Coming from a background in both art and science, I find it interesting to consider how visual choices influence the way someone understands information.</p>
+                <p>When designing a figure, I think about which comparisons I want readers to notice, whether they can follow my reasoning, and whether the figure might suggest something beyond what the data actually support.</p>
+                <p>I sometimes spend a considerable amount of time adjusting a figure, only to realize that the difficulty is not in how I am presenting the result, but in how I am interpreting it.</p>
+                <p>This is one reason I value building workflows that are easy to revisit. I want to be able to return to the data when I encounter a new question, reconsider an earlier assumption, or hear an interpretation I had not thought of.</p>
+                <p>I enjoy reaching a point where everything finally runs. But what excites me even more is discovering what else I can ask once it does.</p>
                     </div>
                 </section>
             </div>
