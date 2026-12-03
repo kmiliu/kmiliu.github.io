@@ -1636,7 +1636,7 @@ h3 {
     }
 }
 
-/* Scroll-driven ambient orb — drifts and shifts hue as you scroll */
+/* Scroll-driven ambient orb: drifts and shifts hue as you scroll */
 .scroll-orb {
     position: fixed;
     top: 0;
@@ -1657,7 +1657,7 @@ h3 {
     .scroll-orb { transition: none; }
 }
 
-/* Hero scroll cue — a quiet line with a drifting tracer */
+/* Hero scroll cue: a quiet line with a drifting tracer */
 .scroll-cue {
     align-self: center;
     margin-top: calc(var(--spacing) * 7);

@@ -43,10 +43,9 @@
     <link rel="stylesheet" href="assets/site.css?v=20261202-pages">
     <link rel="stylesheet" href="assets/site-refinements.css?v=20261202-pages">
     <link rel="stylesheet" href="assets/field-notes-index.css?v=20260928-font-restore">
-    <link rel="stylesheet" href="assets/research-explorers.css?v=20261202-pages">
+    <link rel="stylesheet" href="assets/research-explorers.css?v=20261203-covers">
     <link rel="stylesheet" href="assets/site-system.css?v=20260928-name-spacing">
-    <link rel="stylesheet" href="assets/trajectory.css?v=20260928-readable">
-    <link rel="stylesheet" href="assets/specimen-plate.css?v=20261203-type">
+    <link rel="stylesheet" href="assets/specimen-plate.css?v=20261203-fix">
 </head>
 <body>
     <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
@@ -74,7 +73,7 @@
                     <span class="editorial-index">COMPUTATIONAL SYSTEMS BIOLOGY &nbsp;/&nbsp; WESLEYAN 2027</span>
                     <h1>Keming Liu</h1>
                     <p class="hero-thesis">Computational models for <em>biological systems.</em></p>
-                    <p class="hero-summary">I build models that ask how biological systems respond to perturbation—across molecules, neural circuits, and behavior—and what mechanisms sit behind what we observe.</p>
+                    <p class="hero-summary">I build models that ask how biological systems respond to perturbation across molecules, neural circuits, and behavior, and what mechanisms sit behind what we observe.</p>
                     <div class="cta-buttons">
                         <a href="#projects" class="btn btn-primary" data-page="projects">Explore the research</a>
                         <a href="#reflections" class="btn" data-page="reflections">Read field notes</a>
@@ -138,7 +137,7 @@
 
             <section class="editorial-about reveal">
                 <img src="assets/profile-photo.png" alt="Keming Liu" class="editorial-about-photo">
-                <div><span class="editorial-index">ABOUT</span><h2>I like problems that refuse to stay inside one discipline.</h2><p>I am a senior at Wesleyan University studying Biology, Mathematics, and Integrative Sciences. Biology gives me systems worth understanding; mathematics gives me ways to formalize them; computation gives me another way to experiment.</p><p>Outside the analysis, drawing, teaching, and travel keep changing what I notice—and how I explain it to someone else.</p><div class="cta-buttons"><a href="#contact" class="btn btn-primary" data-page="contact">Start a conversation</a><a href="#reflections" class="text-link" data-page="reflections">Field notes ↗</a></div></div>
+                <div><span class="editorial-index">ABOUT</span><h2>I like problems that refuse to stay inside one discipline.</h2><p>I am a senior at Wesleyan University studying Biology, Mathematics, and Integrative Sciences. Biology gives me systems worth understanding; mathematics gives me ways to formalize them; computation gives me another way to experiment.</p><p>Outside the analysis, drawing, teaching, and travel keep changing what I notice and how I explain it to someone else.</p><div class="cta-buttons"><a href="#contact" class="btn btn-primary" data-page="contact">Start a conversation</a><a href="#reflections" class="text-link" data-page="reflections">Field notes ↗</a></div></div>
             </section>
         </div>
     </section>
@@ -147,7 +146,7 @@
     <section id="projects" class="page-section">
         <div class="container">
             <h2>Research</h2>
-            <p class="section-intro">Across molecules, neural circuits, and behavior, I use computational models to ask what observed patterns can—and cannot—tell us about biological systems.</p>
+            <p class="section-intro">Across molecules, neural circuits, and behavior, I use computational models to ask what observed patterns can, and cannot, tell us about biological systems.</p>
 
             <div class="academic-layout">
                 <div class="academic-main">
@@ -161,18 +160,46 @@
             </div>
 
             <figure class="sp" id="specimen-plate" aria-labelledby="sp-title">
-                <svg width="0" height="0" class="sp-defs" aria-hidden="true" focusable="false">
-                    <filter id="sp-chalk" x="-10%" y="-10%" width="120%" height="120%">
-                        <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" result="n"/>
-                        <feDisplacementMap in="SourceGraphic" in2="n" scale="7"/>
-                    </filter>
-                </svg>
-                <div class="sp-spread">
-                    <svg class="sp-page sp-page--mouse" viewBox="0 0 1536 1024" role="group" aria-labelledby="sp-title sp-desc">
+                <div class="sp-stage">
+                    <svg class="sp-canvas" viewBox="0 0 2134 1024" preserveAspectRatio="xMidYMid meet" role="group" aria-labelledby="sp-title sp-desc">
                         <title id="sp-title">Plate I: systems studied, 2022 to 2026</title>
-                        <desc id="sp-desc">An ink study of a mouse, with its brain magnified, and of a human head and lungs. Lettered keys mark where each research project sits. Locations are approximate.</desc>
-                        <defs><clipPath id="sp-brain-clip"><circle cx="262" cy="250" r="176"/></clipPath></defs>
+                        <desc id="sp-desc">An ink study of a mouse, with its brain magnified, beside a human head and lungs. Lettered keys mark where each research project sits. Locations are approximate.</desc>
+                        <defs>
+                            <filter id="sp-chalk" x="-10%" y="-10%" width="120%" height="120%">
+                                <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" result="n"/>
+                                <feDisplacementMap in="SourceGraphic" in2="n" scale="7"/>
+                            </filter>
+                            <clipPath id="sp-brain-clip"><circle cx="262" cy="250" r="176"/></clipPath>
+                            <clipPath id="sp-cell-clip"><circle cx="1150" cy="806" r="112"/></clipPath>
+                            <linearGradient id="sp-fade" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="272" y2="0">
+                                <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+                                <stop offset=".2" stop-color="#fff" stop-opacity=".08"/>
+                                <stop offset=".44" stop-color="#fff" stop-opacity=".35"/>
+                                <stop offset=".72" stop-color="#fff" stop-opacity=".75"/>
+                                <stop offset="1" stop-color="#fff" stop-opacity="1"/>
+                            </linearGradient>
+                            <linearGradient id="sp-fe-t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ebdcc2"/><stop offset="1" stop-color="#ebdcc2" stop-opacity="0"/></linearGradient>
+                            <linearGradient id="sp-fe-b" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ebdcc2"/><stop offset="1" stop-color="#ebdcc2" stop-opacity="0"/></linearGradient>
+                            <linearGradient id="sp-fe-l" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ebdcc2"/><stop offset="1" stop-color="#ebdcc2" stop-opacity="0"/></linearGradient>
+                            <linearGradient id="sp-fe-r" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#ebdcc2"/><stop offset="1" stop-color="#ebdcc2" stop-opacity="0"/></linearGradient>
+                            <mask id="sp-human-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1086" height="1448">
+                                <rect width="1086" height="1448" fill="url(#sp-fade)"/>
+                            </mask>
+                        </defs>
+
+                        <!-- The two studies, joined across blank parchment -->
                         <image class="sp-art" href="images/plate/mouse.webp" x="0" y="0" width="1536" height="1024"/>
+                        <g transform="translate(1366 0) scale(.7072)">
+                            <image class="sp-art sp-art--human" href="images/plate/human.webp" x="0" y="0" width="1086" height="1448" mask="url(#sp-human-mask)"/>
+                        </g>
+
+                        <!-- Feather the canvas edges into the stage -->
+                        <g class="sp-feather" aria-hidden="true">
+                            <rect x="0" y="0" width="2134" height="70" fill="url(#sp-fe-t)"/>
+                            <rect x="0" y="954" width="2134" height="70" fill="url(#sp-fe-b)"/>
+                            <rect x="0" y="0" width="70" height="1024" fill="url(#sp-fe-l)"/>
+                            <rect x="2064" y="0" width="70" height="1024" fill="url(#sp-fe-r)"/>
+                        </g>
 
                         <!-- Brain, magnified -->
                         <g class="sp-fig" aria-hidden="true">
@@ -181,7 +208,7 @@
                             <g clip-path="url(#sp-brain-clip)"><image class="sp-art sp-art--lens" href="images/plate/mouse.webp" x="-2048" y="-275" width="4608" height="3072"/></g>
                             <circle class="sp-draw sp-lens" cx="262" cy="250" r="176"/>
                             <circle class="sp-draw sp-lens sp-lens--outer" cx="262" cy="250" r="184"/>
-                            <text class="sp-caption" x="262" y="468" text-anchor="middle">BRAIN ×3</text>
+                            <text class="sp-caption" x="262" y="466" text-anchor="middle">BRAIN ×3</text>
                             <ellipse class="sp-ring" data-slug="vta-pfc" cx="262" cy="124" rx="40" ry="26"/>
                             <ellipse class="sp-ring" data-slug="vta-pfc" cx="262" cy="340" rx="34" ry="22"/>
                             <path class="sp-ring" data-slug="vta-pfc" d="M262 318C252 260 252 196 262 150"/>
@@ -189,8 +216,22 @@
                             <ellipse class="sp-ring" data-slug="neural-decoding" cx="331" cy="182" rx="34" ry="30"/>
                         </g>
 
+                        <!-- Cell, magnified -->
+                        <g class="sp-fig" aria-hidden="true">
+                            <g clip-path="url(#sp-cell-clip)"><image class="sp-art sp-art--cell" href="images/plate/cell.webp" x="1012" y="668" width="276" height="276"/></g>
+                            <circle class="sp-lens" cx="1150" cy="806" r="112"/>
+                            <circle class="sp-lens sp-lens--outer" cx="1150" cy="806" r="119"/>
+                            <ellipse class="sp-ring" data-slug="p53" cx="1158" cy="795" rx="26" ry="18"/>
+                            <ellipse class="sp-ring" data-slug="boolean-networks" cx="1150" cy="806" rx="128" ry="126"/>
+                        </g>
+
                         <ellipse class="sp-ring" data-slug="capsaicin" cx="768" cy="440" rx="124" ry="160" aria-hidden="true"/>
                         <ellipse class="sp-ring" data-slug="salk" cx="814" cy="150" rx="22" ry="18" aria-hidden="true"/>
+                        <g transform="translate(1366 0) scale(.7072)" aria-hidden="true">
+                            <ellipse class="sp-ring sp-ring--h" data-slug="creativity" cx="540" cy="306" rx="150" ry="92"/>
+                            <path class="sp-ring sp-ring--h" data-slug="covid-cough" d="M520 740C450 720 380 760 340 860C305 950 300 1060 320 1140C360 1180 440 1170 490 1140C520 1100 522 980 520 850Z"/>
+                            <path class="sp-ring sp-ring--h" data-slug="covid-cough" d="M560 740C630 720 700 760 740 860C775 950 780 1060 760 1140C720 1180 640 1170 590 1140C560 1100 558 980 560 850Z"/>
+                        </g>
 
                         <g class="sp-head" aria-hidden="true">
                             <text class="sp-plate-title" x="1320" y="76" text-anchor="end">Plate I</text>
@@ -198,324 +239,213 @@
                         </g>
 
                         <!-- Keys and captions -->
-                        <a class="sp-label" href="research/salk/" data-slug="salk" data-era="2026">
-                            <text class="sp-key" x="838" y="140">a</text>
+                        <a class="sp-label" href="research/salk/" data-slug="salk">
+                            <text class="sp-key" x="838" y="140">g</text>
                             <path class="sp-leader sp-draw" d="M862 148Q960 176 1040 212"/>
                             <text class="sp-name" x="1052" y="222">Virtual-rat behavior</text>
                             <text class="sp-year" x="1052" y="254">SIMULATION · 2026</text>
                         </a>
-                        <a class="sp-label" href="research/vta-pfc/" data-slug="vta-pfc" data-era="2025">
-                            <text class="sp-key sp-key--lens" x="300" y="364">b</text>
+                        <a class="sp-label" href="research/vta-pfc/" data-slug="vta-pfc">
+                            <text class="sp-key" x="300" y="364">b</text>
                             <path class="sp-leader sp-draw" d="M232 352Q140 430 104 520"/>
                             <text class="sp-name" x="60" y="560">VTA–PFC coordination</text>
                             <text class="sp-year" x="60" y="592">LFP RECORDINGS · 2025</text>
                         </a>
-                        <a class="sp-label" href="research/capsaicin/" data-slug="capsaicin" data-era="2022">
-                            <text class="sp-key" x="704" y="470">e</text>
+                        <a class="sp-label" href="research/capsaicin/" data-slug="capsaicin">
+                            <text class="sp-key" x="704" y="470">a</text>
                             <path class="sp-leader sp-draw" d="M690 470Q420 560 330 690"/>
                             <text class="sp-name" x="60" y="728">Capsaicin &amp; stress</text>
                             <text class="sp-year" x="60" y="760">BENCH · 2022</text>
                         </a>
-                        <a class="sp-label" href="research/neural-decoding/" data-slug="neural-decoding" data-era="2025">
-                            <text class="sp-key sp-key--lens" x="150" y="150">h</text>
-                            <path class="sp-leader sp-draw" d="M352 170Q420 130 470 96"/>
+                        <a class="sp-label" href="research/neural-decoding/" data-slug="neural-decoding">
+                            <text class="sp-key" x="402" y="116">c</text>
+                            <path class="sp-leader sp-draw" d="M434 98Q456 88 474 84"/>
                             <text class="sp-name" x="482" y="72">Motor-cortex decoding</text>
                             <text class="sp-year" x="482" y="104">SPIKE TRAINS · 2025</text>
                         </a>
-                        <a class="sp-label" href="research/p53/" data-slug="p53" data-era="2026">
-                            <text class="sp-key" x="1192" y="760">f</text>
-                            <path class="sp-leader sp-draw" d="M1206 748Q1250 706 1270 684"/>
+                        <a class="sp-label" href="research/p53/" data-slug="p53">
+                            <text class="sp-key" x="1262" y="716">h</text>
+                            <path class="sp-leader sp-draw" d="M1276 690L1284 682"/>
                             <text class="sp-name" x="1330" y="640" text-anchor="end">p53 energetics</text>
                             <text class="sp-year" x="1330" y="672" text-anchor="end">THESIS · 2026–</text>
                         </a>
-                        <a class="sp-label" href="research/boolean-networks/" data-slug="boolean-networks" data-era="2025">
-                            <text class="sp-key" x="1192" y="850">g</text>
-                            <path class="sp-leader sp-draw" d="M1206 862Q1240 896 1250 918"/>
+                        <a class="sp-label" href="research/boolean-networks/" data-slug="boolean-networks">
+                            <text class="sp-key" x="1274" y="908">d</text>
+                            <path class="sp-leader sp-draw" d="M1290 914L1296 922"/>
                             <text class="sp-name" x="1330" y="950" text-anchor="end">Boolean networks</text>
                             <text class="sp-year" x="1330" y="982" text-anchor="end">MODEL · 2025</text>
                         </a>
+                        <g transform="translate(1366 0) scale(.7072)" class="sp-h">
+                            <a class="sp-label" href="research/creativity/" data-slug="creativity">
+                                <text class="sp-key" x="374" y="296">e</text>
+                                <path class="sp-leader sp-draw" d="M376 266Q356 232 340 200"/>
+                                <text class="sp-name" x="300" y="96">Creativity-score</text>
+                                <text class="sp-name" x="300" y="142">attribution</text>
+                                <text class="sp-year" x="300" y="182">LANGUAGE MODELS · 2025–</text>
+                            </a>
+                            <a class="sp-label" href="research/covid-cough/" data-slug="covid-cough">
+                                <text class="sp-key" x="318" y="1040">f</text>
+                                <path class="sp-leader sp-draw" d="M326 1060Q330 1180 336 1262"/>
+                                <text class="sp-name" x="300" y="1310">Cough audio</text>
+                                <text class="sp-year" x="300" y="1350">AUDIO · 2025–26</text>
+                            </a>
+                            <text class="sp-foot" x="1030" y="1400" text-anchor="end" aria-hidden="true">LOCATIONS APPROXIMATE</text>
+                        </g>
                     </svg>
 
-                    <svg class="sp-page sp-page--human" viewBox="0 0 1086 1448" role="group" aria-label="Human: brain and lungs">
-                        <image class="sp-art" href="images/plate/human.webp" x="0" y="0" width="1086" height="1448"/>
-                        <ellipse class="sp-ring" data-slug="creativity" cx="540" cy="306" rx="150" ry="92" aria-hidden="true"/>
-                        <path class="sp-ring" data-slug="covid-cough" d="M520 740C450 720 380 760 340 860C305 950 300 1060 320 1140C360 1180 440 1170 490 1140C520 1100 522 980 520 850Z" aria-hidden="true"/>
-                        <path class="sp-ring" data-slug="covid-cough" d="M560 740C630 720 700 760 740 860C775 950 780 1060 760 1140C720 1180 640 1170 590 1140C560 1100 558 980 560 850Z" aria-hidden="true"/>
-                        <a class="sp-label" href="research/creativity/" data-slug="creativity" data-era="2025">
-                            <text class="sp-key" x="374" y="296">c</text>
-                            <path class="sp-leader sp-draw" d="M376 266Q356 232 340 200"/>
-                            <text class="sp-name" x="300" y="96">Creativity-score</text>
-                            <text class="sp-name" x="300" y="142">attribution</text>
-                            <text class="sp-year" x="300" y="182">LANGUAGE MODELS · 2025–</text>
-                        </a>
-                        <a class="sp-label" href="research/covid-cough/" data-slug="covid-cough" data-era="2025">
-                            <text class="sp-key" x="318" y="1040">d</text>
-                            <path class="sp-leader sp-draw" d="M326 1060Q330 1180 336 1262"/>
-                            <text class="sp-name" x="300" y="1310">Cough audio</text>
-                            <text class="sp-year" x="300" y="1350">AUDIO · 2025–26</text>
-                        </a>
-                        <text class="sp-foot" x="1030" y="1400" text-anchor="end" aria-hidden="true">LOCATIONS APPROXIMATE</text>
-                    </svg>
+                    <div class="sp-cover" aria-hidden="true">
+                        <p class="sp-cover-title">Plate I</p>
+                        <p class="sp-cover-sub">Systems studied · 2022–2026</p>
+                    </div>
+                    <p class="sp-hint" aria-hidden="true"><span>Plate I</span>Scroll to walk through the work, 2022 → 2026 <b>↓</b></p>
+                    <button class="sp-skip" type="button">Skip tour ↓</button>
+
+                    <div class="sp-card" aria-live="polite" hidden>
+                        <p class="sp-card-meta"><span class="sp-card-key"></span><span class="sp-card-year"></span><span class="sp-card-step"></span></p>
+                        <p class="sp-card-name"></p>
+                        <p class="sp-card-q"></p>
+                        <p class="sp-card-r"></p>
+                        <a class="sp-card-link" href="#">Open project <span aria-hidden="true">→</span></a>
+                    </div>
+
+                    <div class="sp-timeline" role="group" aria-label="Tour stops by year" hidden>
+                        <button type="button" class="sp-whole" aria-pressed="false" title="See the whole plate">Whole plate</button>
+                        <span class="sp-tl-year">2022</span>
+                        <button type="button" data-stop="0" aria-label="Capsaicin and stress, 2022">a</button>
+                        <span class="sp-tl-year">2025</span>
+                        <button type="button" data-stop="1" aria-label="VTA–PFC coordination, 2025">b</button>
+                        <button type="button" data-stop="2" aria-label="Motor-cortex decoding, 2025">c</button>
+                        <button type="button" data-stop="3" aria-label="Boolean networks, 2025">d</button>
+                        <button type="button" data-stop="4" aria-label="Creativity-score attribution, 2025">e</button>
+                        <button type="button" data-stop="5" aria-label="Cough audio, 2025 to 2026">f</button>
+                        <span class="sp-tl-year">2026</span>
+                        <button type="button" data-stop="6" aria-label="Virtual-rat behavior, 2026">g</button>
+                        <button type="button" data-stop="7" aria-label="p53 energetics, 2026">h</button>
+                    </div>
                 </div>
 
-                <figcaption class="sp-note" aria-live="polite">
-                    <span class="sp-note-num" aria-hidden="true">❦</span>
-                    <span class="sp-note-body">
-                        <span class="sp-note-kicker">FIELD NOTE</span>
-                        <span class="sp-note-q">Hover a lettered key to read what each project asked, and what came of it.</span>
-                        <span class="sp-note-r"></span>
-                    </span>
-                    <a class="sp-note-link" href="#" hidden>Open project <span aria-hidden="true">→</span></a>
-                </figcaption>
-
                 <ol class="sp-legend" aria-label="Key to the plate">
-                    <li data-slug="salk" data-q="What does a reinforcement-learning policy use to cross gaps, and can it learn when not to jump?" data-r="A correct-rejection reward raised correct rejections on uncrossable gaps to 84% (vs. 2%)."><a href="research/salk/"><b>a</b> Virtual-rat behavior <i>2026</i></a></li>
+                    <li data-slug="capsaicin" data-q="Can capsaicin reduce anxiety-like behavior in chronically stressed mice?" data-r="Treated mice fell between control and stress-model groups on anxiety measures."><a href="research/capsaicin/"><b>a</b> Capsaicin &amp; stress <i>2022</i></a></li>
                     <li data-slug="vta-pfc" data-q="How does ethanol alter VTA–PFC neural coordination during social interaction?" data-r="Ethanol was associated with reduced theta-band VTA→PFC Granger causality."><a href="research/vta-pfc/"><b>b</b> VTA–PFC coordination <i>2025</i></a></li>
-                    <li data-slug="creativity" data-q="Are creativity prediction models capturing genuine linguistic patterns or statistical artifacts?" data-r="Attributions tracked semantic distance and token length; rarity was non-monotonic."><a href="research/creativity/"><b>c</b> Creativity-score attribution <i>2025–</i></a></li>
-                    <li data-slug="covid-cough" data-q="How far can cough-audio features support exploratory COVID-19 classification?" data-r="ROC-AUC 0.94 but PR-AUC 0.25 at 45 vs. 1,880: under imbalance, ROC-AUC alone overstates usefulness."><a href="research/covid-cough/"><b>d</b> Cough audio <i>2025–26</i></a></li>
-                    <li data-slug="capsaicin" data-q="Can capsaicin reduce anxiety-like behavior in chronically stressed mice?" data-r="Treated mice fell between control and stress-model groups on anxiety measures."><a href="research/capsaicin/"><b>e</b> Capsaicin &amp; stress <i>2022</i></a></li>
-                    <li data-slug="p53" data-q="How do energetic constraints shape which p53 mutations appear in cancer?" data-r="Senior thesis in progress; early comparisons suggest the stability–frequency link tracks residue burial."><a href="research/p53/"><b>f</b> p53 energetics <i>2026–</i></a></li>
-                    <li data-slug="boolean-networks" data-q="How often does replacing one node's rule change a random Boolean network's attractors?" data-r="69–75% of sampled single-rule mutations altered the attractors."><a href="research/boolean-networks/"><b>g</b> Boolean networks <i>2025</i></a></li>
-                    <li data-slug="neural-decoding" data-q="Can left-versus-right movement choices be decoded from motor-cortex activity?" data-r="My part: aligning and binning spike trains, rasters and PSTHs that fed the team's decoder."><a href="research/neural-decoding/"><b>h</b> Motor-cortex decoding <i>2025</i></a></li>
+                    <li data-slug="neural-decoding" data-q="Can left-versus-right movement choices be decoded from motor-cortex activity?" data-r="My part: aligning and binning spike trains, rasters and PSTHs that fed the team's decoder."><a href="research/neural-decoding/"><b>c</b> Motor-cortex decoding <i>2025</i></a></li>
+                    <li data-slug="boolean-networks" data-q="How often does replacing one node's rule change a random Boolean network's attractors?" data-r="69–75% of sampled single-rule mutations altered the attractors."><a href="research/boolean-networks/"><b>d</b> Boolean networks <i>2025</i></a></li>
+                    <li data-slug="creativity" data-q="Are creativity prediction models capturing genuine linguistic patterns or statistical artifacts?" data-r="Attributions tracked semantic distance and token length; rarity was non-monotonic."><a href="research/creativity/"><b>e</b> Creativity-score attribution <i>2025–</i></a></li>
+                    <li data-slug="covid-cough" data-q="How far can cough-audio features support exploratory COVID-19 classification?" data-r="ROC-AUC 0.94 but PR-AUC 0.25 at 45 vs. 1,880: under imbalance, ROC-AUC alone overstates usefulness."><a href="research/covid-cough/"><b>f</b> Cough audio <i>2025–26</i></a></li>
+                    <li data-slug="salk" data-q="What does a reinforcement-learning policy use to cross gaps, and can it learn when not to jump?" data-r="A correct-rejection reward raised correct rejections on uncrossable gaps to 84% (vs. 2%)."><a href="research/salk/"><b>g</b> Virtual-rat behavior <i>2026</i></a></li>
+                    <li data-slug="p53" data-q="How do energetic constraints shape which p53 mutations appear in cancer?" data-r="Senior thesis in progress; early comparisons suggest the stability–frequency link tracks residue burial."><a href="research/p53/"><b>h</b> p53 energetics <i>2026–</i></a></li>
                 </ol>
             </figure>
 
             <div class="projects-grid">
-                <a href="research/salk/" class="project-card reveal" data-categories="neuro ml python" data-project="salk">
+                <a href="research/salk/" class="project-card project-card--visual reveal" data-categories="neuro ml python" data-project="salk">
                     <p class="project-context">Salk Institute / Virtual-rat behavior</p>
-                    <h3>Is the virtual rat using vision to cross the gap?</h3>
-                    <dl class="project-brief">
-                        <div><dt>Approach</dt><dd>Vary visual input, gap geometry, rewards, and evaluation conditions.</dd></div>
-                        <div><dt>My contribution</dt><dd>Policy training, Gaussian visual-noise tests, and reward-design experiments.</dd></div>
-                    </dl>
-                    <span class="project-open-cue">Explore the question &amp; task design <span aria-hidden="true">↗</span></span>
-                    <div class="project-tags">
-                        <span class="tag">RL</span>
-                        <span class="tag">Behavior</span>
-                        <span class="tag">Python</span>
-                    </div>
+                    <figure class="project-plate">
+                        <svg class="cover" data-cover="salk" viewBox="0 0 480 230" role="img" aria-label="Schematic of a virtual rodent at a gap; moving across widens the gap"></svg>
+                        <figcaption><span class="cover-hint"><span aria-hidden="true">↔</span> gap width</span><span>Schematic · not results</span></figcaption>
+                    </figure>
+                    <h3>Visual dependence of gap crossing in a virtual rodent</h3>
+                    <p class="project-deck">Vision, gap geometry, and reward shaping in a reinforcement-learning rat that must learn when not to jump.</p>
+                    <span class="project-open-cue">View research <span aria-hidden="true">↗</span></span>
                 </a>
 
                 <a href="research/vta-pfc/" class="project-card project-card--visual reveal" data-categories="neuro python" data-project="vta-pfc">
-                    <p class="project-context">Neural dynamics</p>
-                    <figure class="project-plate project-plate--signals">
-                        <svg viewBox="0 0 480 230" role="img" aria-label="Illustrative VTA and PFC waveforms, not recorded neural data">
-                            <g class="plate-guides" fill="none" stroke="currentColor">
-                                <path d="M54 68H462M54 158H462M112 32V192M202 32V192M292 32V192M382 32V192"/>
-                            </g>
-                            <rect class="signal-window" x="225" y="30" width="60" height="164" rx="2"/>
-                            <g class="plate-labels"><text x="0" y="72">VTA</text><text x="0" y="162">PFC</text></g>
-                            <path class="signal-trace signal-trace--vta" d="M54 68C64 68 66 42 75 44S87 100 97 91S108 48 120 53S135 90 145 78S158 28 171 46S184 112 197 87S210 34 223 57S237 96 249 68S261 25 274 48S287 112 300 86S313 40 326 58S339 93 352 73S365 41 378 53S391 98 404 79S418 42 431 58S447 83 462 68"/>
-                            <path class="signal-trace signal-trace--pfc" d="M54 158C67 158 70 142 82 146S96 181 108 173S121 130 134 143S148 184 161 163S174 130 187 149S200 189 213 169S226 127 239 145S252 185 265 163S278 126 291 146S304 192 317 172S330 137 343 149S356 180 369 165S382 134 395 145S408 184 421 172S444 146 462 158"/>
-                            <path class="plate-axis" d="M54 207H462"/><text class="plate-labels" x="54" y="224">TIME →</text>
-                        </svg>
-                        <figcaption>Signal study <span>Illustration · not data</span></figcaption>
+                    <p class="project-context">Wesleyan University / Neural dynamics</p>
+                    <figure class="project-plate">
+                        <svg class="cover" data-cover="vta-pfc" viewBox="0 0 480 230" role="img" aria-label="Two illustrative rhythms with a moving analysis window"></svg>
+                        <figcaption><span class="cover-hint"><span aria-hidden="true">↔</span> analysis window</span><span>Illustration · not data</span></figcaption>
                     </figure>
-                    <h3>Reading neural <br>coordination.</h3>
-                    <p class="project-deck">VTA–PFC activity during social interaction and ethanol exposure.</p>
+                    <h3>Ethanol and theta-band VTA–PFC coordination</h3>
+                    <p class="project-deck">LFP coherence, phase-amplitude coupling, and Granger causality during social interaction.</p>
                     <span class="project-open-cue">View research <span aria-hidden="true">↗</span></span>
                 </a>
 
                 <a href="research/creativity/" class="project-card project-card--visual reveal" data-categories="ml python" data-project="creativity">
-                    <p class="project-context">Model interpretation</p>
-                    <figure class="project-plate project-plate--tokens">
-                        <svg viewBox="0 0 480 230" role="img" aria-label="Conceptual token-to-attribution graphic; colors are illustrative, not model scores">
-                            <text class="plate-labels" x="0" y="23">TEXT / TOKENS</text>
-                            <g class="token-source" fill="none" stroke="currentColor">
-                                <rect x="0" y="43" width="62" height="30" rx="3"/><rect x="72" y="43" width="94" height="30" rx="3"/><rect x="176" y="43" width="45" height="30" rx="3"/><rect x="231" y="43" width="78" height="30" rx="3"/><rect x="319" y="43" width="47" height="30" rx="3"/><rect x="376" y="43" width="104" height="30" rx="3"/>
-                            </g>
-                            <g class="token-links" fill="none" stroke="currentColor"><path d="M31 80V137M119 80V137M198 80V137M270 80V137M342 80V137M428 80V137"/></g>
-                            <g class="token-attribution">
-                                <rect x="0" y="145" width="62" height="30" rx="3" fill="#b8c8b6"/><rect x="72" y="145" width="94" height="30" rx="3" fill="#315944"/><rect x="176" y="145" width="45" height="30" rx="3" fill="#d5c9b6"/><rect x="231" y="145" width="78" height="30" rx="3" fill="#a97851"/><rect x="319" y="145" width="47" height="30" rx="3" fill="#879f85"/><rect x="376" y="145" width="104" height="30" rx="3" fill="#496b50"/>
-                            </g>
-                            <text class="plate-labels" x="0" y="224">TOKEN-LEVEL ATTRIBUTION</text>
-                        </svg>
-                        <figcaption>Looking inside a score <span>Illustration · not data</span></figcaption>
+                    <p class="project-context">Wesleyan University / Model interpretation</p>
+                    <figure class="project-plate">
+                        <svg class="cover" data-cover="creativity" viewBox="0 0 480 230" role="img" aria-label="An example sentence with illustrative token attributions"></svg>
+                        <figcaption><span class="cover-hint"><span aria-hidden="true">↔</span> token</span><span>Illustrative values · not model output</span></figcaption>
                     </figure>
-                    <h3>What shapes a <br>creativity score?</h3>
-                    <p class="project-deck">Token-level SHAP analysis across three transformer models.</p>
+                    <h3>Token-level attribution in automated creativity scoring</h3>
+                    <p class="project-deck">SHAP analysis of what three transformer scoring models treat as original.</p>
                     <span class="project-open-cue">View research <span aria-hidden="true">↗</span></span>
                 </a>
 
-                <a href="research/covid-cough/" class="project-card reveal" data-categories="ml python" data-project="covid">
+                <a href="research/covid-cough/" class="project-card project-card--visual reveal" data-categories="ml python" data-project="covid">
                     <p class="project-context">AI4ALL Ignite / Respiratory audio</p>
-                    <h3>Can cough recordings support COVID-19 classification?</h3>
-                    <dl class="project-brief">
-                        <div><dt>Approach</dt><dd>CNN-BiGRU classification on pooled acoustic features and metadata.</dd></div>
-                        <div><dt>My contribution</dt><dd>Feature pipeline, class-imbalance handling, and honest evaluation.</dd></div>
-                    </dl>
-                    <span class="project-open-cue">Explore the question <span aria-hidden="true">↗</span></span>
-                    <div class="project-tags">
-                        <span class="tag">ML</span>
-                        <span class="tag">Audio</span>
-                        <span class="tag">CNN-BiGRU</span>
-                        <span class="tag">Python</span>
-                    </div>
+                    <figure class="project-plate">
+                        <svg class="cover" data-cover="covid" viewBox="0 0 480 230" role="img" aria-label="An illustrative cough waveform cut into spectral frames"></svg>
+                        <figcaption><span class="cover-hint"><span aria-hidden="true">↔</span> audio frame</span><span>Illustration · not data</span></figcaption>
+                    </figure>
+                    <h3>Cough-audio classification of COVID-19 under class imbalance</h3>
+                    <p class="project-deck">A CNN-BiGRU on pooled acoustic features, evaluated with PR-AUC as well as ROC-AUC.</p>
+                    <span class="project-open-cue">View research <span aria-hidden="true">↗</span></span>
                 </a>
 
-                <a href="research/capsaicin/" class="project-card reveal" data-categories="neuro" data-project="capsaicin">
+                <a href="research/capsaicin/" class="project-card project-card--visual reveal" data-categories="neuro" data-project="capsaicin">
                     <p class="project-context">Nanjing University / Experimental biology</p>
-                    <h3>Can capsaicin reduce anxiety-like behavior in stressed mice?</h3>
-                    <dl class="project-brief">
-                        <div><dt>Approach</dt><dd>Combine behavioral assays with oxidative-stress measurements.</dd></div>
-                        <div><dt>My contribution</dt><dd>A chronic-stress model, behavioral testing, and ROS fluorescence analysis.</dd></div>
-                        <div><dt>Result</dt><dd>Capsaicin reduced anxiety-like behavior in chronically stressed mice.</dd></div>
-                    </dl>
-                    <span class="project-open-cue">Explore the question <span aria-hidden="true">↗</span></span>
-                    <div class="project-tags">
-                        <span class="tag">Neuro</span>
-                        <span class="tag">Behavior</span>
-                        <span class="tag">ANOVA</span>
-                    </div>
+                    <figure class="project-plate">
+                        <svg class="cover" data-cover="capsaicin" viewBox="0 0 480 230" role="img" aria-label="Schematic of the three-group stress and treatment protocol"></svg>
+                        <figcaption><span class="cover-hint"><span aria-hidden="true">↔</span> protocol time</span><span>Schematic · not results</span></figcaption>
+                    </figure>
+                    <h3>Capsaicin and anxiety-like behavior under chronic stress</h3>
+                    <p class="project-deck">A 21-day restraint-stress mouse model with behavioral assays and ROS measurements.</p>
+                    <span class="project-open-cue">View research <span aria-hidden="true">↗</span></span>
                 </a>
 
                 <a href="research/p53/" class="project-card project-card--visual reveal" data-categories="compbio" data-project="p53">
-                    <p class="project-context">Molecular mechanisms / Thesis in progress</p>
-                    <figure class="project-plate project-plate--mutation">
-                        <svg viewBox="0 0 480 230" role="img" aria-label="Conceptual comparison of an unchanged sequence and a single-site substitution, not an actual p53 sequence or structure">
-                            <text class="plate-labels" x="0" y="24">ONE SITE / A DIFFERENT RESIDUE</text>
-                            <path class="plate-axis" d="M20 85H460M20 157H460M244 94V145"/>
-                            <g class="residue-chain" fill="#96a88b" stroke="#ede9de" stroke-width="5">
-                                <circle cx="28" cy="85" r="10"/><circle cx="100" cy="85" r="10"/><circle cx="172" cy="85" r="10"/><circle cx="244" cy="85" r="10"/><circle cx="316" cy="85" r="10"/><circle cx="388" cy="85" r="10"/><circle cx="460" cy="85" r="10"/>
-                                <circle cx="28" cy="157" r="10"/><circle cx="100" cy="157" r="10"/><circle cx="172" cy="157" r="10"/><circle cx="316" cy="157" r="10"/><circle cx="388" cy="157" r="10"/><circle cx="460" cy="157" r="10"/>
-                            </g>
-                            <circle class="mutation-ring" cx="244" cy="157" r="24" fill="none" stroke="#a97851" opacity=".4"/><circle cx="244" cy="157" r="10" fill="#a97851"/>
-                            <text class="plate-labels" x="0" y="224">SEQUENCE → ENERGETIC QUESTIONS</text>
-                        </svg>
-                        <figcaption>Computational mutagenesis <span>Schematic · not a structure</span></figcaption>
+                    <p class="project-context">Wesleyan University / Senior thesis</p>
+                    <figure class="project-plate">
+                        <svg class="cover" data-cover="p53" viewBox="0 0 480 230" role="img" aria-label="A schematic residue chain with an illustrative stability profile"></svg>
+                        <figcaption><span class="cover-hint"><span aria-hidden="true">↔</span> residue</span><span>Schematic · not a structure</span></figcaption>
                     </figure>
-                    <h3>A mutation.<br>A molecular question.</h3>
-                    <p class="project-deck">Energetic constraints on the p53 cancer mutational landscape.</p>
-                    <span class="project-open-cue">View thesis <span aria-hidden="true">↗</span></span>
+                    <h3>Energetic constraints on the p53 mutational landscape</h3>
+                    <p class="project-deck">Computational mutagenesis of every substitution, compared with cancer mutation frequencies.</p>
+                    <span class="project-open-cue">View research <span aria-hidden="true">↗</span></span>
                 </a>
 
                 <a href="research/boolean-networks/" class="project-card project-card--visual reveal" data-categories="python compbio" data-project="boolean">
-                    <p class="project-context">Genetic networks / Course project</p>
-                    <figure class="project-plate project-plate--network">
-                        <svg viewBox="0 0 480 230" role="img" aria-label="A three-node copy-rule cycle used in the interactive toy example">
-                            <defs><marker id="network-arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="#7a8c70"/></marker></defs>
-                            <g fill="none" stroke="#7a8c70" stroke-width="1.2" marker-end="url(#network-arrow)"><path d="M255 55Q338 55 340 131"/><path d="M316 163Q240 206 166 163"/><path d="M143 131Q146 56 224 53"/></g>
-                            <g stroke="#4e6b50" stroke-width="1.3"><circle cx="240" cy="48" r="21" fill="#315944"/><circle cx="340" cy="154" r="21" fill="#e9ede2"/><circle cx="140" cy="154" r="21" fill="#e9ede2"/></g>
-                            <g font-family="IBM Plex Mono, monospace" font-size="13" text-anchor="middle"><text x="240" y="53" fill="#fff">1</text><text x="340" y="159" fill="#315944">0</text><text x="140" y="159" fill="#315944">0</text></g>
-                            <text class="plate-labels" x="0" y="224">LOCAL RULES / COLLECTIVE STATES</text>
-                        </svg>
-                        <figcaption>Explore a state cycle <span>Toy model · not results</span></figcaption>
+                    <p class="project-context">Wesleyan University / Course project</p>
+                    <figure class="project-plate">
+                        <svg class="cover" data-cover="boolean" viewBox="0 0 480 230" role="img" aria-label="A three-node Boolean copy cycle stepping through time"></svg>
+                        <figcaption><span class="cover-hint"><span aria-hidden="true">↔</span> time step</span><span>Toy model · not results</span></figcaption>
                     </figure>
-                    <h3>Small rules.<br>Collective behavior.</h3>
-                    <p class="project-deck">Boolean networks, attractor states, and sensitivity to change.</p>
-                    <span class="project-open-cue">Explore the model <span aria-hidden="true">↗</span></span>
+                    <h3>Attractor sensitivity to rule mutations in random Boolean networks</h3>
+                    <p class="project-deck">Seeded simulations of how one rule change alters long-run network states.</p>
+                    <span class="project-open-cue">View research <span aria-hidden="true">↗</span></span>
                 </a>
 
-                <a href="research/neural-decoding/" class="project-card reveal" data-categories="neuro ml python" data-project="motor">
+                <a href="research/neural-decoding/" class="project-card project-card--visual reveal" data-categories="neuro ml python" data-project="motor">
                     <p class="project-context">Neuromatch Academy / Neural decoding</p>
-                    <h3>Can a left-or-right choice be decoded from motor-cortex activity?</h3>
-                    <dl class="project-brief">
-                        <div><dt>Approach</dt><dd>A team-built three-stage LSTM decoder on 567-dimensional MOp/MOs activity aligned to three behavioral events.</dd></div>
-                        <div><dt>My contribution</dt><dd>Spike-train alignment and binning, raster plots, and PSTHs that became the decoder’s inputs.</dd></div>
-                    </dl>
-                    <span class="project-open-cue">Explore the question <span aria-hidden="true">↗</span></span>
-                    <div class="project-tags">
-                        <span class="tag">Neuro</span>
-                        <span class="tag">LSTM</span>
-                        <span class="tag">PyTorch</span>
-                    </div>
+                    <figure class="project-plate">
+                        <svg class="cover" data-cover="motor" viewBox="0 0 480 230" role="img" aria-label="An illustrative spike raster with a sliding decoder window"></svg>
+                        <figcaption><span class="cover-hint"><span aria-hidden="true">↔</span> decoder window</span><span>Illustration · not data</span></figcaption>
+                    </figure>
+                    <h3>Decoding movement direction from motor-cortex spiking</h3>
+                    <p class="project-deck">Spike-train preprocessing for a team LSTM decoder of left versus right choices.</p>
+                    <span class="project-open-cue">View research <span aria-hidden="true">↗</span></span>
                 </a>
             </div>
             </div>
 
-            <div id="academic-background" class="timeline-section reveal academic-anchor" style="margin-top: calc(var(--spacing) * 6);">
-                <h3>Research &amp; training</h3>
-                <p class="section-intro" style="margin-bottom: calc(var(--spacing) * 4); max-width: 62ch;">Explore the labs and training behind the work. Select an experience to follow its story.</p>
-                <div class="timeline-themes">
-                    <details class="timeline-theme reveal" open>
-                        <summary class="timeline-theme-title">
-                            Research
-                        </summary>
-                        <div class="timeline">
-                            <details class="timeline-node" data-node="17">
-<summary class="node-header"><span class="node-year"><span class="node-year-large">2026</span><span class="node-date">Sep 2026 to Present</span></span><span class="node-heading"><strong class="node-title">Thayer Lab</strong><span class="node-institution">Wesleyan University</span><span class="node-summary">Senior thesis: computational mutagenesis of p53 compared against cancer mutation frequencies.</span></span><span class="node-toggle" aria-hidden="true"></span></summary>
-<div class="node-detail"><div class="node-detail-inner"><strong>Thesis Candidate · Energetic Constraints on the p53 Cancer Mutational Landscape</strong><br>
-                                        Completed the MUMBO scan of all 3,686 p53 substitutions by running ~2,460 remaining calculations on HPC in one week, and fixed a missing-Cβ bug that blocked 72 glycine calculations (verified by byte-identical regression tests). Built a pipeline that normalizes each substitution to wild-type energy, producing a 194 × 20 energy-change matrix across residues 96–289 for direct comparison with IARC cancer mutation frequencies. Comparing predicted stability changes with 2 experimental datasets and IARC records, the stability–frequency association tracked residue burial.</div></div>
-</details>
-<details class="timeline-node" data-node="16">
-<summary class="node-header"><span class="node-year"><span class="node-year-large">2026</span><span class="node-date">Jun to Aug 2026</span></span><span class="node-heading"><strong class="node-title">Talmo Lab</strong><span class="node-institution">Salk Institute for Biological Studies</span><span class="node-summary">Reinforcement-learning models of gap crossing and stopping behavior in a physically simulated rodent.</span></span><span class="node-toggle" aria-hidden="true"></span></summary>
-<div class="node-detail"><div class="node-detail-inner"><strong>Summer Undergraduate Research Fellow, Center for AI and Research Computing</strong><br>
-                                        Selected as 1 of 10 Salk SURF fellows from 500 applicants. Trained and diagnosed reinforcement-learning policies across 237 experimental runs and mapped behavior across 17 gap widths (12–28 cm), identifying reliable crossings up to 21 cm. Designed a correct-rejection reward that raised correct rejections on uncrossable gaps to 84% (vs. 2% at lower bonus weights). Designed visual-ablation and starting-position experiments to test visual control versus positional memorization. Presented “Eliciting Deliberation Before a Gap Jump in a Virtual Rat” at the Salk SURF Capstone and Talmo Lab research meeting.</div></div>
-</details>
-<details class="timeline-node" data-node="11">
-<summary class="node-header"><span class="node-year"><span class="node-year-large">2025</span><span class="node-date">Sept 2025 to Present</span></span><span class="node-heading"><strong class="node-title">Machine Psychometrics &amp; Computational Creativity Lab</strong><span class="node-institution">Wesleyan University</span><span class="node-summary">Token-level SHAP analysis on HPC systems to examine what automated creativity-scoring models treat as original.</span></span><span class="node-toggle" aria-hidden="true"></span></summary>
-<div class="node-detail"><div class="node-detail-inner">Analyzed 3 transformer-based models across 5,510 responses and 162,686 tokens. Independently developed an HPC-based SHAP pipeline using up to 500 model evaluations per response, then tested associations with token rarity, semantic distance, length, and spelling. Semantic distance and token length correlated with SHAP attributions, while rarity was non-monotonic. Presented at Data Insights (March 2026); first-author talk at the Society for the Neuroscience of Creativity (June 2026, presented by Dr. A. Laverghetta); talk accepted at SPACA 2027; first-author manuscript in preparation.</div></div>
-</details>
-<details class="timeline-node" data-node="10">
-<summary class="node-header"><span class="node-year"><span class="node-year-large">2025</span><span class="node-date">Mar to Dec 2025</span></span><span class="node-heading"><strong class="node-title">Melón Lab</strong><span class="node-institution">Wesleyan University</span><span class="node-summary">LFP pipeline-building across PSD, PAC, coherence, and Granger causality to study social behavior and ethanol effects.</span></span><span class="node-toggle" aria-hidden="true"></span></summary>
-<div class="node-detail"><div class="node-detail-inner"><strong>Project: Statistical Approaches for Neural Oscillation and Social Behavior Analysis in the VTA</strong><br>
-                                        Analyzed approximately 8 hours of VTA-PFC local field potential recordings from 24 mice using MATLAB and R. Integrated coherence, phase-amplitude coupling, Granger causality, and mixed-effects modeling to quantify ethanol-related changes in directional circuit communication. Identified an ethanol-associated reduction in theta-band (4–12 Hz) VTA→PFC Granger causality, while PFC→VTA connectivity remained comparatively stable. Presented posters at the Wesleyan Summer Science Symposium in July 2025 and the Wesleyan Research Pathways Program in January 2026.</div></div>
-</details>
-<details class="timeline-node" data-node="9">
-<summary class="node-header"><span class="node-year"><span class="node-year-large">2024</span><span class="node-date">Mar to Jul 2024</span></span><span class="node-heading"><strong class="node-title">Mandalaywala CAD Lab</strong><span class="node-institution">Boston University</span><span class="node-summary">Participant interviews and mixed qualitative-quantitative data work for developmental social cognition research.</span></span><span class="node-toggle" aria-hidden="true"></span></summary>
-<div class="node-detail"><div class="node-detail-inner">Contributed to a cross-cultural developmental study of how children in the United States and China perceive social hierarchy and mobility. Recruited and conducted 10-minute structured interviews with 50+ Chinese children ages 3–6, then coded their responses for quantitative analysis.</div></div>
-</details>
-<details class="timeline-node" data-node="8">
-<summary class="node-header"><span class="node-year"><span class="node-year-large">2023</span><span class="node-date">Jul to Aug 2023</span></span><span class="node-heading"><strong class="node-title">Poo Lab</strong><span class="node-institution">Chinese Academy of Sciences</span><span class="node-summary">Plasmid construction for neural-plasticity gene-editing and functional-screening experiments.</span></span><span class="node-toggle" aria-hidden="true"></span></summary>
-<div class="node-detail"><div class="node-detail-inner">Research Assistant in Mu-ming Poo’s lab in Shanghai, contributing to neural-plasticity research using molecular genetic approaches. Constructed plasmids by Gibson assembly, transformed DH5α <em>E. coli</em>, purified DNA by miniprep, and verified constructs by restriction digestion and agarose gel electrophoresis.</div></div>
-</details>
-<details class="timeline-node" data-node="7">
-<summary class="node-header"><span class="node-year"><span class="node-year-large">2022</span><span class="node-date">Mar 2022 to Oct 2022</span></span><span class="node-heading"><strong class="node-title">Zhuang Lab</strong><span class="node-institution">Nanjing University</span><span class="node-summary">Mouse stress model, behavioral assays, and ROS analysis linking capsaicin treatment to reduced anxiety-like behavior.</span></span><span class="node-toggle" aria-hidden="true"></span></summary>
-<div class="node-detail"><div class="node-detail-inner"><strong>Project: Remission of Anxiety by Capsaicin Treatment</strong><br>
-                                        Investigated whether capsaicin could mitigate anxiety-like behavior and oxidative stress in a chronic-stress mouse model. Established a 21-day restraint-stress paradigm and evaluated treatment effects using Elevated Plus Maze and Open Field assays alongside ROS fluorescence measurements. Found that capsaicin treatment reduced anxiety-like behavior in chronically stressed mice, and presented the results as a poster at the Jiangsu High School Students’ Science Symposium in October 2023.</div></div>
-</details>
-                        </div>
-                    </details>
-                    <details class="timeline-theme reveal">
-                        <summary class="timeline-theme-title">
-                            Training &amp; Education
-                        </summary>
-                        <div class="timeline">
-                            <details class="timeline-node" data-node="15">
-<summary class="node-header"><span class="node-year"><span class="node-year-large">2027</span><span class="node-date">May 2027</span></span><span class="node-heading"><strong class="node-title">Graduation & Beyond</strong><span class="node-summary">Applying to PhD programs in computational systems biology for Fall 2027.</span></span><span class="node-toggle" aria-hidden="true"></span></summary>
-<div class="node-detail"><div class="node-detail-inner">Graduating in May 2027. I want to build experimentally grounded models of how biological networks respond to perturbation, including cellular signaling and therapeutic response, so that models and experiments keep sharpening one another.</div></div>
-</details>
-<details class="timeline-node" data-node="14">
-<summary class="node-header"><span class="node-year"><span class="node-year-large">2025</span><span class="node-date">Sep 2025 to Mar 2026</span></span><span class="node-heading"><strong class="node-title">AI4ALL Ignite</strong><span class="node-institution">Student Trainee</span><span class="node-summary">CNN-BiGRU cough-audio classification under severe class imbalance, with documented evaluation limits.</span></span><span class="node-toggle" aria-hidden="true"></span></summary>
-<div class="node-detail"><div class="node-detail-inner">Developed a CNN-BiGRU classifier for COVID-19 detection from respiratory audio, using 29 pooled acoustic features (MFCC, chroma, spectral) combined with metadata. Addressed class imbalance (45 positives vs. 1,880 negatives in the test set) with focal loss, SMOTE, and class weighting, reaching ROC-AUC 0.94 and PR-AUC 0.25, and documented evaluation limitations in a reproducible repository.</div></div>
-</details>
-<details class="timeline-node" data-node="13">
-<summary class="node-header"><span class="node-year"><span class="node-year-large">2025</span><span class="node-date">Aug 2025</span></span><span class="node-heading"><strong class="node-title">Neuromatch Academy</strong><span class="node-institution">Deep Learning Scholar</span><span class="node-summary">Intensive deep learning training culminating in LSTM-based motor-intention decoding on cortical recordings.</span></span><span class="node-toggle" aria-hidden="true"></span></summary>
-<div class="node-detail"><div class="node-detail-inner">Collaborated in a 4-person team to develop a 3-stage LSTM decoder using 567-dimensional MOp/MOs neural activity aligned to 3 behavioral events. Preprocessed cortical spike trains and generated raster plots and PSTHs to characterize neural dynamics and create model inputs for left-versus-right movement classification.</div></div>
-</details>
-<details class="timeline-node" data-node="12">
-<summary class="node-header"><span class="node-year"><span class="node-year-large">2024</span><span class="node-date">Aug 2024 to May 2027</span></span><span class="node-heading"><strong class="node-title">Started at Wesleyan University</strong><span class="node-summary">Majors in Biology, Mathematics, and Integrative Sciences, with a senior thesis on energetic constraints in the p53 cancer mutational landscape.</span></span><span class="node-toggle" aria-hidden="true"></span></summary>
-<div class="node-detail"><div class="node-detail-inner">Bachelor of Arts (accelerated, three years) with majors in Biology, Mathematics, and the College of Integrative Sciences, expected May 2027. GPA: 3.65/4.00. <strong>Senior thesis:</strong> <em>Energetic Constraints on the p53 Cancer Mutational Landscape</em>, advised by Kelly M. Thayer. <strong>Selected coursework:</strong> Real Analysis, Abstract Algebra, Discrete Mathematics, Vectors and Matrices, Multivariable Calculus, Bioinformatics, Genetics, Behavioral Neuroscience, Neurobiology of Neurological Disorders, and Developmental Biology of the Nervous System. <strong>Honors and funding:</strong> Kevin Sanborn Summer Research Grant (2026), Salk SURF (2026), Hazel Quantitative Analysis Center Summer Research Apprenticeship (2025), Dean’s List (Fall 2024, Spring 2025, Fall 2025), Principal’s Award at the High School Affiliated to Nanjing Normal University (2023), AFS Global STEM Academies Full Scholarship (2022), and YINGCAIJIHUA Youth Talent Program (2022).</div></div>
-</details>
-                        </div>
-                    </details>
-                </div>
-            </div>
-
-            <div id="academic-publications" class="publications-section reveal section-block academic-anchor">
-                <h3>Publications &amp; presentations</h3>
-                <div class="pub-group">
-                    <h4>Publications</h4>
-                    <ol class="pub-list">
-                        <li><span class="pub-year">2024</span><p><strong>Liu, K.</strong> “Study on the Progress of Three Pathways in Anxiety Disorders.” <em>Transactions on Materials, Biotechnology and Life Sciences</em>, vol. 3, pp. 539–547 (BLSME 2024 proceedings). Peer-reviewed. <a href="https://doi.org/10.62051/b13xpe52" target="_blank" rel="noopener noreferrer">doi:10.62051/b13xpe52 ↗</a></p></li>
-                        <li><span class="pub-year">In prep.</span><p><strong>Liu, K.</strong>, et al. First-author manuscript on automated creativity scoring models and token-level attribution.</p></li>
-                    </ol>
-                </div>
-                <div class="pub-group">
-                    <h4>Talks</h4>
-                    <ol class="pub-list">
-                        <li><span class="pub-year">2027</span><p><strong>Liu, K.</strong>, Doğaç, A., Tran, A., Reiter-Palmon, R., Beaty, R. E., &amp; Laverghetta, A., Jr. “Interpreting and Manipulating Automated Creativity Scoring Models.” Student Showcase, Annual Conference of the Society for Psychology of Aesthetics, Creativity, and the Arts, Salt Lake City, UT. <span class="pub-note">Accepted</span></p></li>
-                        <li><span class="pub-year">2026</span><p><strong>Liu, K.</strong> “Eliciting Deliberation Before a Gap Jump in a Virtual Rat.” Salk SURF Capstone, Salk Institute for Biological Studies, La Jolla, CA, and Talmo Lab Research Meeting, August 2026.</p></li>
-                        <li><span class="pub-year">2026</span><p><strong>Liu, K.</strong>, Tran, A., Laverghetta, A. “An Analysis of Automated Creativity Scoring Models Using Explainable AI.” Annual Meeting of the Society for the Neuroscience of Creativity, Philadelphia, PA, June 2026 (first author; presented by Dr. A. Laverghetta); Data Insights Student Speaker Series, Wesleyan University, March 2026.</p></li>
-                    </ol>
-                </div>
-                <div class="pub-group">
-                    <h4>Posters</h4>
-                    <ol class="pub-list">
-                        <li><span class="pub-year">2025–26</span><p><strong>Liu, K.</strong>, Han, T., Aweda, Z., Melón, L. “Statistical Approaches for Neural Oscillation and Social Behavior Analysis in the Ventral Tegmental Area.” Wesleyan Summer Science Symposium, July 2025; Wesleyan Research Pathways Program, January 2026.</p></li>
-                        <li><span class="pub-year">2023</span><p><strong>Liu, K.</strong>, Xu, J., Zhuang, H. “Remission of Anxiety by Capsaicin Treatment.” Jiangsu High School Students’ Science Symposium, Nanjing, China, October 2023.</p></li>
-                    </ol>
-                </div>
+            <div id="academic-labs" class="labs-section reveal academic-anchor">
+                <h3 class="home-panel-title">Labs &amp; training</h3>
+                <p class="section-intro labs-intro">Where the work above was done, and with whom.</p>
+                <h4 class="labs-group">Research labs</h4>
+                <ol class="labs-list">
+                    <li><a class="lab-row" href="research/p53/" data-slug="p53"><span class="lab-years">2026–</span><span class="lab-name">Thayer Lab<span class="lab-inst">Wesleyan University</span></span><span class="lab-focus">Senior thesis: energetic constraints on the p53 mutational landscape</span><span class="lab-cue" aria-hidden="true">↗</span></a></li>
+                    <li><a class="lab-row" href="research/salk/" data-slug="salk"><span class="lab-years">2026</span><span class="lab-name">Talmo Lab<span class="lab-inst">Salk Institute for Biological Studies</span></span><span class="lab-focus">SURF fellow: reinforcement learning in a simulated rodent</span><span class="lab-cue" aria-hidden="true">↗</span></a></li>
+                    <li><a class="lab-row" href="research/creativity/" data-slug="creativity"><span class="lab-years">2025–</span><span class="lab-name">Machine Psychometrics &amp; Computational Creativity Lab<span class="lab-inst">Wesleyan University</span></span><span class="lab-focus">Interpretability of automated creativity scoring</span><span class="lab-cue" aria-hidden="true">↗</span></a></li>
+                    <li><a class="lab-row" href="research/vta-pfc/" data-slug="vta-pfc"><span class="lab-years">2025</span><span class="lab-name">Melón Lab<span class="lab-inst">Wesleyan University</span></span><span class="lab-focus">LFP analysis of VTA–PFC coordination</span><span class="lab-cue" aria-hidden="true">↗</span></a></li>
+                    <li><div class="lab-row"><span class="lab-years">2024</span><span class="lab-name">Mandalaywala CAD Lab<span class="lab-inst">Boston University</span></span><span class="lab-focus">Interviews and coding for a cross-cultural study of children’s social cognition</span><span class="lab-cue" aria-hidden="true"></span></div></li>
+                    <li><div class="lab-row"><span class="lab-years">2023</span><span class="lab-name">Poo Lab<span class="lab-inst">Chinese Academy of Sciences, Shanghai</span></span><span class="lab-focus">Plasmid construction for neural-plasticity experiments</span><span class="lab-cue" aria-hidden="true"></span></div></li>
+                    <li><a class="lab-row" href="research/capsaicin/" data-slug="capsaicin"><span class="lab-years">2022</span><span class="lab-name">Zhuang Lab<span class="lab-inst">Nanjing University</span></span><span class="lab-focus">Chronic-stress mouse model, behavior, and ROS assays</span><span class="lab-cue" aria-hidden="true">↗</span></a></li>
+                </ol>
+                <h4 class="labs-group">Training</h4>
+                <ol class="labs-list">
+                    <li><div class="lab-row"><span class="lab-years">2024–27</span><span class="lab-name">Wesleyan University<span class="lab-inst">B.A., accelerated</span></span><span class="lab-focus">Biology, Mathematics, and Integrative Sciences; GPA 3.65/4.00</span><span class="lab-cue" aria-hidden="true"></span></div></li>
+                    <li><a class="lab-row" href="research/covid-cough/" data-slug="covid-cough"><span class="lab-years">2025–26</span><span class="lab-name">AI4ALL Ignite<span class="lab-inst">Student trainee</span></span><span class="lab-focus">Respiratory-audio classification under class imbalance</span><span class="lab-cue" aria-hidden="true">↗</span></a></li>
+                    <li><a class="lab-row" href="research/neural-decoding/" data-slug="neural-decoding"><span class="lab-years">2025</span><span class="lab-name">Neuromatch Academy<span class="lab-inst">Deep learning scholar</span></span><span class="lab-focus">Team LSTM decoding of motor-cortex activity</span><span class="lab-cue" aria-hidden="true">↗</span></a></li>
+                </ol>
             </div>
 
             <div id="academic-methods" class="about-block thread reveal section-block academic-anchor">
@@ -906,7 +836,8 @@
             requestRender();
         })();
     </script>
-    <script src="assets/specimen-plate.js?v=20261203-fell" defer></script>
-    <script src="assets/trajectory.js?v=20261202-pages" defer></script>
+    <script src="assets/specimen-plate.js?v=20261203-fix" defer></script>
+    <script src="assets/project-covers.js?v=20261203" defer></script>
+    <script src="assets/return-nav.js?v=20261203" defer></script>
 </body>
 </html>
