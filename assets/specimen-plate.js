@@ -61,10 +61,12 @@
     const INK = 1.3;                         // the opening: ink spreads over the first 1.0, then a short hold
     const UNITS = INK + STOPS.length + 1;    // opening + 8 stops + return to the panorama
     const STEP_VH = 1.0;                     // scroll length per stop, in viewport heights
-    const MOVE = 0.78;                       // share of each step spent travelling; the rest is a short hold
+    const MOVE = 0.78;                       // tour units: share of each step spent travelling
+    const TRAVEL = 0.75;                     // mean scroll per move, in viewport heights
+    const HOLD = 0.7;                        // scroll spent paused at each stop, in viewport heights
 
     function size() {
-        root.style.height = `calc(${(UNITS * STEP_VH * 100).toFixed(1)}vh + 100vh)`;
+        root.style.height = `calc(${(scrollUnits() * STEP_VH * 100).toFixed(1)}vh + 100vh)`;
     }
     // The visible window is the stage below the nav; the svg itself is drawn larger (OVER) so the
     // camera can move with a cheap CSS transform and only redraw (commit a new viewBox) now and then.
@@ -95,9 +97,10 @@
     const lerp = (a, b, t) => a + (b - a) * t;
 
     // Each leg gets scroll length in proportion to how far the camera travels on screen,
-    // so long jumps are not rushed and short hops do not crawl. Total length stays UNITS.
+    // so long jumps are not rushed and short hops do not crawl, then a fixed pause at the stop.
     let legs = null, legsA = 0;
     function legLengths(a) {
+        if (!(a > 0)) a = innerWidth / Math.max(innerHeight - NAV, 1);   // stage not laid out yet
         if (legs && legsA === a) return legs;
         const keys = [overview(a), ...STOPS.map(s => frame(s, a)), overview(a)];
         const cost = [];
@@ -108,7 +111,8 @@
         const mean = cost.reduce((x, y) => x + y, 0) / cost.length;
         const raw = cost.map(c => Math.min(Math.max(c / mean, 0.6), 1.6));
         const sum = raw.reduce((x, y) => x + y, 0);
-        legs = raw.map(r => r * cost.length / sum);
+        // travel scales with distance; every stop then gets the same fixed pause
+        legs = raw.map((r, i) => ({ go: TRAVEL * r * cost.length / sum, hold: i < cost.length - 1 ? HOLD : 0.15 }));
         legsA = a;
         return legs;
     }
@@ -117,18 +121,27 @@
         if (u <= INK) return u;
         const L = legLengths(aspect());
         let q = u - INK;
-        for (let i = 0; i < L.length; i++) { if (q < L[i] || i === L.length - 1) return INK + i + Math.min(q / L[i], 1); q -= L[i]; }
-        return u;
+        for (let i = 0; i < L.length; i++) {
+            const { go, hold } = L[i];
+            if (q < go) return INK + i + MOVE * q / go;
+            if (q < go + hold || i === L.length - 1) return INK + i + MOVE + (1 - MOVE) * Math.min((q - go) / hold, 1);
+            q -= go + hold;
+        }
+        return INK + L.length;
     }
     function toScroll(t) {
         if (t <= INK) return t;
-        const L = legLengths(aspect()), q = t - INK, i = Math.min(Math.floor(q), L.length - 1);
-        return INK + L.slice(0, i).reduce((x, y) => x + y, 0) + (q - i) * L[i];
+        const L = legLengths(aspect()), q = t - INK, i = Math.min(Math.floor(q), L.length - 1), f = q - i;
+        const before = L.slice(0, i).reduce((x, l) => x + l.go + l.hold, 0);
+        return INK + before + (f < MOVE ? f / MOVE * L[i].go : L[i].go + (f - MOVE) / (1 - MOVE) * L[i].hold);
+    }
+    function scrollUnits() {
+        return INK + legLengths(aspect()).reduce((x, l) => x + l.go + l.hold, 0);
     }
     function progress() {
         const top = root.getBoundingClientRect().top;
         const run = root.offsetHeight - innerHeight;
-        return toTour(Math.min(Math.max(-top / Math.max(run, 1), 0), 1) * UNITS);
+        return toTour(Math.min(Math.max(-top / Math.max(run, 1), 0), 1) * scrollUnits());
     }
     function target() {
         const a = aspect();
@@ -258,7 +271,7 @@
 
     function scrollToUnit(u) {
         const run = root.offsetHeight - innerHeight;
-        const y = root.getBoundingClientRect().top + scrollY + (toScroll(u) / UNITS) * run;
+        const y = root.getBoundingClientRect().top + scrollY + (toScroll(u) / scrollUnits()) * run;
         scrollTo({ top: y, behavior: 'smooth' });
     }
     // "Whole plate": step back to the full view from any stop; scrolling or picking a stop resumes the tour.
