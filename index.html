@@ -46,6 +46,7 @@
     <link rel="stylesheet" href="assets/research-explorers.css?v=20261202-pages">
     <link rel="stylesheet" href="assets/site-system.css?v=20260928-name-spacing">
     <link rel="stylesheet" href="assets/trajectory.css?v=20260928-readable">
+    <link rel="stylesheet" href="assets/research-map.css?v=20261203-map">
 </head>
 <body>
     <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
@@ -158,6 +159,55 @@
                     <h3 class="home-panel-title">Questions behind the work.</h3>
                 </div>
             </div>
+
+            <figure class="research-map reveal" aria-labelledby="research-map-title">
+                <figcaption class="research-map-head">
+                    <span class="editorial-index" id="research-map-title">RESEARCH MAP</span>
+                    <p>Each project placed by biological scale and by how I worked on it. Darker points are more recent.</p>
+                    <span class="research-map-legend" aria-hidden="true"><i data-era="2022"></i>2022<i data-era="2025"></i>2025<i data-era="2026"></i>2026</span>
+                </figcaption>
+                <div class="research-map-grid">
+                    <span class="rmap-axis rmap-axis--method" aria-hidden="true">Method ↑</span>
+                    <span class="rmap-label rmap-label--method" style="--m:3">Modeling &amp; ML</span>
+                    <span class="rmap-label rmap-label--method" style="--m:2">Recorded-data analysis</span>
+                    <span class="rmap-label rmap-label--method" style="--m:1">Bench experiments</span>
+                    <span class="rmap-label rmap-label--scale" style="--s:1">Molecule</span>
+                    <span class="rmap-label rmap-label--scale" style="--s:2">Gene network</span>
+                    <span class="rmap-label rmap-label--scale" style="--s:3">Neural circuit</span>
+                    <span class="rmap-label rmap-label--scale" style="--s:4">Organism</span>
+                    <span class="rmap-label rmap-label--scale" style="--s:5">Human</span>
+                    <span class="rmap-axis rmap-axis--scale" aria-hidden="true">Scale →</span>
+                    <ul class="rmap-cell" style="--s:1;--m:3" aria-label="Molecule scale, Modeling and ML">
+                        <li><a class="rmap-item" href="research/p53/" data-era="2026"><span class="rmap-dot" aria-hidden="true"></span><span class="rmap-name">p53 mutational energetics</span><span class="rmap-year">2026–</span></a></li>
+                    </ul>
+                    <ul class="rmap-cell" style="--s:2;--m:3" aria-label="Gene network scale, Modeling and ML">
+                        <li><a class="rmap-item" href="research/boolean-networks/" data-era="2025"><span class="rmap-dot" aria-hidden="true"></span><span class="rmap-name">Boolean gene networks</span><span class="rmap-year">2025</span></a></li>
+                    </ul>
+                    <div class="rmap-cell" style="--s:3;--m:3" aria-hidden="true"></div>
+                    <ul class="rmap-cell" style="--s:4;--m:3" aria-label="Organism scale, Modeling and ML">
+                        <li><a class="rmap-item" href="research/salk/" data-era="2026"><span class="rmap-dot" aria-hidden="true"></span><span class="rmap-name">Virtual-rat behavior</span><span class="rmap-year">2026</span></a></li>
+                    </ul>
+                    <ul class="rmap-cell" style="--s:5;--m:3" aria-label="Human scale, Modeling and ML">
+                        <li><a class="rmap-item" href="research/covid-cough/" data-era="2025"><span class="rmap-dot" aria-hidden="true"></span><span class="rmap-name">Cough audio classifier</span><span class="rmap-year">2025–26</span></a></li>
+                        <li><a class="rmap-item" href="research/creativity/" data-era="2025"><span class="rmap-dot" aria-hidden="true"></span><span class="rmap-name">Creativity-score attribution</span><span class="rmap-year">2025–</span></a></li>
+                    </ul>
+                    <div class="rmap-cell" style="--s:1;--m:2" aria-hidden="true"></div>
+                    <div class="rmap-cell" style="--s:2;--m:2" aria-hidden="true"></div>
+                    <ul class="rmap-cell" style="--s:3;--m:2" aria-label="Neural circuit scale, Recorded-data analysis">
+                        <li><a class="rmap-item" href="research/vta-pfc/" data-era="2025"><span class="rmap-dot" aria-hidden="true"></span><span class="rmap-name">VTA–PFC coordination</span><span class="rmap-year">2025</span></a></li>
+                        <li><a class="rmap-item" href="research/neural-decoding/" data-era="2025"><span class="rmap-dot" aria-hidden="true"></span><span class="rmap-name">Motor-cortex decoding</span><span class="rmap-year">2025</span></a></li>
+                    </ul>
+                    <div class="rmap-cell" style="--s:4;--m:2" aria-hidden="true"></div>
+                    <div class="rmap-cell" style="--s:5;--m:2" aria-hidden="true"></div>
+                    <div class="rmap-cell" style="--s:1;--m:1" aria-hidden="true"></div>
+                    <div class="rmap-cell" style="--s:2;--m:1" aria-hidden="true"></div>
+                    <div class="rmap-cell" style="--s:3;--m:1" aria-hidden="true"></div>
+                    <ul class="rmap-cell" style="--s:4;--m:1" aria-label="Organism scale, Bench experiments">
+                        <li><a class="rmap-item" href="research/capsaicin/" data-era="2022"><span class="rmap-dot" aria-hidden="true"></span><span class="rmap-name">Capsaicin &amp; stress</span><span class="rmap-year">2022</span></a></li>
+                    </ul>
+                    <div class="rmap-cell" style="--s:5;--m:1" aria-hidden="true"></div>
+                </div>
+            </figure>
 
             <div class="projects-grid">
                 <a href="research/salk/" class="project-card reveal" data-categories="neuro ml python" data-project="salk">
