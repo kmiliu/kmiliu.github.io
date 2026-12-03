@@ -1,0 +1,134 @@
+/* Plate I: a field-guide drawing that places each project in the body. */
+.sp {
+    --ink: #1f5a38;
+    --ink-soft: rgba(31, 90, 56, .42);
+    --ochre: #af7a42;
+    --paper: #f5f1ea;
+    margin: 0 0 calc(var(--spacing) * 7);
+    padding: 0;
+}
+.sp-svg { display: block; width: 100%; height: auto; overflow: visible; }
+
+.sp-frame rect { fill: rgba(255, 255, 255, .32); stroke: rgba(29, 32, 29, .16); stroke-width: 1; }
+.sp-plate-title { font: 600 22px 'Fraunces', serif; fill: var(--ink); letter-spacing: .06em; }
+.sp-plate-sub, .sp-plate-foot, .sp-tiny, .sp-year {
+    font-family: 'IBM Plex Mono', monospace;
+    letter-spacing: .1em;
+    fill: #6d756e;
+}
+.sp-plate-sub { font-size: 11px; }
+.sp-plate-foot { font-size: 10px; }
+.sp-tiny { font-size: 10px; }
+.sp-tiny--lens { fill: var(--ink); }
+
+.sp-draw { fill: none; stroke: var(--ink); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.sp-fine { stroke-width: 1; }
+.sp-body, .sp-ear, .sp-lens, .sp-nucleus { fill: var(--paper); }
+.sp-lens { stroke-width: 1.3; }
+.sp-nucleus { fill: rgba(31, 90, 56, .035); stroke-dasharray: none; }
+.sp-guide { fill: none; stroke: var(--ink-soft); stroke-width: 1; stroke-dasharray: 3 4; }
+.sp-dot, .sp-vertex circle { fill: var(--ink); }
+.sp-node { fill: var(--paper); stroke: var(--ink); stroke-width: 1.3; }
+.sp-token { fill: rgba(31, 90, 56, .08); stroke: var(--ink); stroke-width: 1; }
+.sp-region:not(.sp-draw) { fill: rgba(175, 122, 66, .16); stroke: var(--ochre); stroke-width: 1.2; }
+.sp-mutation { fill: var(--ochre) !important; }
+
+/* Labels */
+.sp-label { cursor: pointer; text-decoration: none; }
+.sp-leader { fill: none; stroke: var(--ink); stroke-width: 1; opacity: .55; }
+.sp-badge circle { fill: var(--ink); stroke: var(--paper); stroke-width: 3; }
+.sp-label[data-era="2025"] .sp-badge circle { fill: #6f8f78; }
+.sp-label[data-era="2022"] .sp-badge circle { fill: #c9d3c3; }
+.sp-badge text { font: 500 11px 'IBM Plex Mono', monospace; fill: #fff; text-anchor: middle; }
+.sp-label[data-era="2022"] .sp-badge text { fill: var(--ink); }
+.sp-badge { transform-box: fill-box; transform-origin: center; transition: transform .25s ease; }
+.sp-name { font: 500 15px 'Inter', sans-serif; fill: #214f3a; }
+.sp-year { font-size: 10px; }
+.sp-name, .sp-year, .sp-tiny { paint-order: stroke; stroke: var(--paper); stroke-width: 5px; stroke-linejoin: round; }
+.sp-label:focus { outline: none; }
+.sp-label:focus-visible .sp-badge circle { stroke: var(--ochre); }
+
+/* Active state: one project lit, the rest recede */
+.sp-region, .sp-region-group, .sp-region-line, .sp-label, .sp-fig { transition: opacity .3s ease, fill .3s ease, stroke .3s ease; }
+.sp.has-active .sp-label:not(.is-active) { opacity: .28; }
+.sp.has-active .sp-fig { opacity: .55; }
+.sp .is-active.sp-region { fill: rgba(175, 122, 66, .34); stroke: var(--ochre); }
+.sp .is-active.sp-region-line { stroke: var(--ochre); opacity: 1; }
+.sp .is-active.sp-region-group .sp-node,
+.sp .is-active.sp-region-group .sp-token { fill: rgba(175, 122, 66, .4); stroke: var(--ochre); }
+.sp .is-active.sp-region-group .sp-arrow { stroke: var(--ochre); }
+.sp-label.is-active .sp-leader { opacity: 1; stroke: var(--ochre); stroke-width: 1.4; }
+.sp-label.is-active .sp-badge { transform: scale(1.18); }
+.sp-label.is-active .sp-name { fill: #163f29; }
+.sp-fig:has(.is-active) { opacity: 1 !important; }
+
+/* Field note */
+.sp-note {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 1rem;
+    min-height: 4.6rem;
+    margin-top: .9rem;
+    padding: .9rem 1.1rem;
+    border-left: 2px solid var(--ochre);
+    background: rgba(255, 255, 255, .45);
+}
+.sp-note-num { font: 600 1.4rem 'Fraunces', serif; color: var(--ochre); min-width: 1.8rem; }
+.sp-note-body { display: grid; gap: .2rem; }
+.sp-note-kicker { font: .62rem 'IBM Plex Mono', monospace; letter-spacing: .12em; color: #6d756e; }
+.sp-note-q { font: 400 1.05rem/1.35 'Fraunces', serif; color: #1d201d; }
+.sp-note-r { font-size: .86rem; line-height: 1.45; color: var(--text-secondary); }
+.sp-note-r:empty { display: none; }
+.sp-note-link { font: .7rem 'IBM Plex Mono', monospace; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); white-space: nowrap; }
+
+.sp-legend { display: none; }
+
+/* Draw-on animation (only when JS opts in and motion is allowed) */
+.sp.sp-anim .sp-draw { stroke-dasharray: 1 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1.8s cubic-bezier(.4, .1, .2, 1), fill .6s ease 1.4s, stroke .3s ease; }
+.sp.sp-anim .sp-body, .sp.sp-anim .sp-ear, .sp.sp-anim .sp-lens, .sp.sp-anim .sp-nucleus { fill-opacity: 0; }
+.sp.sp-anim .sp-guide, .sp.sp-anim .sp-dot, .sp.sp-anim .sp-vertex, .sp.sp-anim .sp-node, .sp.sp-anim .sp-token,
+.sp.sp-anim .sp-region:not(.sp-draw), .sp.sp-anim .sp-tiny, .sp.sp-anim .sp-label, .sp.sp-anim .sp-frame text { opacity: 0; transition: opacity .7s ease; }
+.sp.sp-anim.is-drawn .sp-draw { stroke-dashoffset: 0; }
+.sp.sp-anim.is-drawn .sp-body, .sp.sp-anim.is-drawn .sp-ear, .sp.sp-anim.is-drawn .sp-lens, .sp.sp-anim.is-drawn .sp-nucleus { fill-opacity: 1; }
+.sp.sp-anim.is-drawn .sp-guide, .sp.sp-anim.is-drawn .sp-dot, .sp.sp-anim.is-drawn .sp-vertex, .sp.sp-anim.is-drawn .sp-node,
+.sp.sp-anim.is-drawn .sp-token, .sp.sp-anim.is-drawn .sp-region:not(.sp-draw), .sp.sp-anim.is-drawn .sp-tiny,
+.sp.sp-anim.is-drawn .sp-frame text { opacity: 1; transition-delay: 1.1s; }
+.sp.sp-anim.is-drawn .sp-label { opacity: 1; transition-delay: calc(1.5s + var(--i, 0) * .09s); }
+.sp.sp-anim.is-drawn.has-active .sp-label:not(.is-active) { opacity: .28; transition-delay: 0s; }
+.sp.sp-anim.is-drawn .sp-fig--brain .sp-draw, .sp.sp-anim.is-drawn .sp-fig--cell .sp-draw { transition-delay: .5s; }
+.sp.sp-anim.is-drawn .sp-fig--human .sp-draw { transition-delay: .25s; }
+.sp.sp-anim.is-drawn .sp-fig--sim .sp-draw { transition-delay: .8s; }
+
+/* Phones: numbers on the drawing, names in a list below */
+@media (max-width: 720px) {
+    .sp-name, .sp-year, .sp-plate-sub, .sp-plate-foot, .sp-tiny { display: none; }
+    .sp-badge { transform: scale(2.1); }
+    .sp-label.is-active .sp-badge { transform: scale(2.4); }
+    .sp-plate-title { font-size: 34px; }
+    .sp-note { display: none; }
+    .sp-legend {
+        display: grid;
+        gap: .1rem;
+        margin: .8rem 0 0;
+        padding: 0;
+        list-style: none;
+    }
+    .sp-legend li { margin: 0; padding: 0; }
+    .sp-legend li::before { content: none; }
+    .sp-legend a {
+        display: grid;
+        grid-template-columns: 2rem 1fr auto;
+        align-items: baseline;
+        padding: .55rem 0;
+        border-bottom: 1px solid rgba(29, 32, 29, .08);
+        color: #214f3a;
+        text-decoration: none;
+        font: 500 .9rem 'Inter', sans-serif;
+    }
+    .sp-legend b { font: 500 .72rem 'IBM Plex Mono', monospace; color: var(--ochre); }
+    .sp-legend i { font: normal .66rem 'IBM Plex Mono', monospace; color: #6d756e; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .sp *, .sp-badge { transition: none !important; }
+}
