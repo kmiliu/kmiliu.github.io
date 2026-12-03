@@ -1,9 +1,9 @@
 /* Plate I: an ink-study spread, annotated like a Renaissance anatomical plate. */
 .sp {
-    --ink: #3d2412;
-    --ink-soft: rgba(61, 36, 18, .38);
-    --sanguine: #9c3f22;
-    --parchment: #efd9b0;
+    --ink: #6b3f1d;
+    --ink-soft: rgba(90, 58, 31, .35);
+    --sanguine: #2f744a;
+    --parchment: #f5e8cf;
     margin: 0 0 calc(var(--spacing) * 7);
     padding: 0;
 }
@@ -12,7 +12,9 @@
     display: flex;
     align-items: stretch;
     background: var(--parchment);
-    box-shadow: 0 1px 0 rgba(61, 36, 18, .1), 0 18px 40px -26px rgba(61, 36, 18, .5);
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: inset 0 0 0 1px rgba(90, 58, 31, .1);
 }
 .sp-page { display: block; height: auto; }
 .sp-page--mouse { width: 68%; }
@@ -28,7 +30,7 @@
     font-family: 'IM Fell English', 'Crimson Pro', serif;
     fill: var(--ink);
     paint-order: stroke;
-    stroke: rgba(241, 220, 178, .9);
+    stroke: rgba(245, 232, 207, .92);
     stroke-linejoin: round;
 }
 .sp-plate-title { font-size: 52px; stroke-width: 6px; }
@@ -36,7 +38,7 @@
 .sp-caption { font-size: 22px; font-style: italic; stroke-width: 6px; opacity: .85; }
 .sp-name { font-size: 31px; font-style: italic; stroke-width: 7px; }
 .sp-year { font-size: 21px; font-style: italic; stroke-width: 6px; opacity: .78; }
-.sp-key { font-size: 36px; font-style: italic; stroke-width: 8px; }
+.sp-key { font-size: 36px; stroke-width: 8px; }
 .sp-page--human .sp-name { font-size: 44px; stroke-width: 9px; }
 .sp-page--human .sp-year { font-size: 30px; stroke-width: 8px; }
 .sp-page--human .sp-key { font-size: 50px; stroke-width: 10px; }
@@ -84,7 +86,7 @@
     border-left: 2px solid var(--sanguine);
     background: rgba(255, 255, 255, .45);
 }
-.sp-note-num { font: italic 1.9rem/1 'IM Fell English', serif; color: var(--sanguine); min-width: 1.8rem; text-align: center; }
+.sp-note-num { font: 1.9rem/1 'IM Fell English', serif; color: var(--sanguine); min-width: 1.8rem; text-align: center; }
 .sp-note-body { display: grid; gap: .2rem; }
 .sp-note-kicker { font: .62rem 'IBM Plex Mono', monospace; letter-spacing: .12em; color: #6d756e; }
 .sp-note-q { font: 400 1.05rem/1.35 'Fraunces', serif; color: #1d201d; }
@@ -112,7 +114,7 @@
 @media (max-width: 720px) {
     .sp-spread { flex-direction: column; gap: 0; }
     .sp-page--mouse, .sp-page--human { width: 100%; margin: 0; -webkit-mask-image: none; mask-image: none; }
-    .sp-page--human { border-top: 1px solid rgba(61, 36, 18, .18); }
+    .sp-page--human { border-top: 1px solid rgba(90, 58, 31, .12); }
     .sp-name, .sp-year, .sp-leader, .sp-caption, .sp-plate-sub, .sp-foot { display: none; }
     .sp-page--mouse .sp-key { font-size: 88px; stroke-width: 18px; }
     .sp-page--human .sp-key { font-size: 64px; stroke-width: 12px; }
@@ -124,7 +126,7 @@
         padding: .4rem 1rem .8rem;
         list-style: none;
         background: var(--parchment);
-        border-top: 1px solid rgba(61, 36, 18, .18);
+        border-top: 1px solid rgba(90, 58, 31, .12);
     }
     .sp-legend li { margin: 0; padding: 0; }
     .sp-legend li::before { content: none; }
@@ -133,13 +135,13 @@
         grid-template-columns: 1.6rem 1fr auto;
         align-items: baseline;
         padding: .45rem 0;
-        border-bottom: 1px solid rgba(61, 36, 18, .12);
+        border-bottom: 1px solid rgba(90, 58, 31, .1);
         color: var(--ink);
         text-decoration: none;
         font: italic 1.05rem 'IM Fell English', serif;
     }
     .sp-legend li:last-child a { border-bottom: 0; }
-    .sp-legend b { font: italic 1.15rem 'IM Fell English', serif; color: var(--sanguine); }
+    .sp-legend b { font: 1.15rem 'IM Fell English', serif; color: var(--sanguine); }
     .sp-legend i { font: italic .85rem 'IM Fell English', serif; opacity: .75; }
 }
 @media (prefers-reduced-motion: reduce) {
