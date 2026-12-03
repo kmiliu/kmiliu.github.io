@@ -8,7 +8,6 @@
     const q = plate.querySelector('.sp-note-q');
     const r = plate.querySelector('.sp-note-r');
     const link = plate.querySelector('.sp-note-link');
-    const defaults = { num: num.textContent, q: q.textContent };
     let timer;
 
     function activate(slug) {
@@ -21,7 +20,7 @@
         const li = legend[slug];
         const label = labels.find(l => l.dataset.slug === slug);
         if (!li || !label) return;
-        num.textContent = label.querySelector('.sp-badge text').textContent;
+        num.textContent = label.querySelector('.sp-key').textContent;
         q.textContent = li.dataset.q;
         r.textContent = li.dataset.r;
         link.href = label.getAttribute('href');
@@ -41,16 +40,9 @@
         label.addEventListener('mouseleave', clear);
         label.addEventListener('blur', clear);
     });
-    plate.querySelectorAll('.sp-region[data-slug], .sp-region-group[data-slug]').forEach(el => {
-        el.style.cursor = 'pointer';
-        el.addEventListener('mouseenter', () => activate(el.dataset.slug));
-        el.addEventListener('mouseleave', clear);
-        el.addEventListener('click', () => { location.href = `research/${el.dataset.slug}/`; });
-    });
     link.addEventListener('mouseenter', () => clearTimeout(timer));
     plate.querySelector('.sp-note').addEventListener('mouseenter', () => clearTimeout(timer));
     plate.querySelector('.sp-note').addEventListener('mouseleave', clear);
-    void defaults;
 
     // Draw-on: give every stroke a unit length, then reveal when the plate scrolls into view.
     if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;

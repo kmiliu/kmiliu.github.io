@@ -1,19 +1,18 @@
-/* Plate I: an ink-study spread that places each project in the body. */
+/* Plate I: an ink-study spread, annotated like a Renaissance anatomical plate. */
 .sp {
-    --ink: #4f321b;
-    --ink-soft: rgba(79, 50, 27, .45);
-    --sanguine: #a2462a;
-    --parchment: #e9cb9d;
+    --ink: #3d2412;
+    --ink-soft: rgba(61, 36, 18, .38);
+    --sanguine: #9c3f22;
+    --parchment: #efd9b0;
     margin: 0 0 calc(var(--spacing) * 7);
     padding: 0;
 }
+.sp-defs { position: absolute; width: 0; height: 0; }
 .sp-spread {
     display: flex;
     align-items: stretch;
-    border-radius: 4px;
-    overflow: hidden;
     background: var(--parchment);
-    box-shadow: 0 1px 0 rgba(79, 50, 27, .12), 0 18px 40px -24px rgba(79, 50, 27, .45);
+    box-shadow: 0 1px 0 rgba(61, 36, 18, .1), 0 18px 40px -26px rgba(61, 36, 18, .5);
 }
 .sp-page { display: block; height: auto; }
 .sp-page--mouse { width: 68%; }
@@ -24,74 +23,54 @@
     mask-image: linear-gradient(to right, transparent, #000 7%);
 }
 
-/* Type */
-.sp-plate-title { font: 400 50px 'Fraunces', serif; fill: var(--ink); letter-spacing: .02em; }
-.sp-plate-sub, .sp-tiny, .sp-year, .sp-foot {
-    font-family: 'IBM Plex Mono', monospace;
-    letter-spacing: .12em;
+/* Annotation type: italic hand, letter keys, old-style numerals */
+.sp-plate-title, .sp-plate-sub, .sp-caption, .sp-name, .sp-year, .sp-key, .sp-foot {
+    font-family: 'IM Fell English', 'Crimson Pro', serif;
     fill: var(--ink);
-}
-.sp-plate-sub { font-size: 17px; opacity: .8; }
-.sp-tiny { font-size: 17px; opacity: .85; }
-.sp-tiny--h, .sp-foot { font-size: 24px; }
-.sp-foot { opacity: .7; }
-.sp-name { font: 500 29px 'Fraunces', serif; fill: var(--ink); }
-.sp-year { font-size: 17px; opacity: .8; }
-.sp-page--human .sp-name { font-size: 40px; }
-.sp-page--human .sp-year { font-size: 24px; }
-.sp-name, .sp-year, .sp-tiny, .sp-plate-sub, .sp-foot {
     paint-order: stroke;
-    stroke: rgba(240, 222, 186, .92);
-    stroke-width: 7px;
+    stroke: rgba(241, 220, 178, .9);
     stroke-linejoin: round;
 }
+.sp-plate-title { font-size: 52px; stroke-width: 6px; }
+.sp-plate-sub { font-size: 24px; font-style: italic; stroke-width: 6px; }
+.sp-caption { font-size: 22px; font-style: italic; stroke-width: 6px; opacity: .85; }
+.sp-name { font-size: 31px; font-style: italic; stroke-width: 7px; }
+.sp-year { font-size: 21px; font-style: italic; stroke-width: 6px; opacity: .78; }
+.sp-key { font-size: 36px; font-style: italic; stroke-width: 8px; }
+.sp-page--human .sp-name { font-size: 44px; stroke-width: 9px; }
+.sp-page--human .sp-year { font-size: 30px; stroke-width: 8px; }
+.sp-page--human .sp-key { font-size: 50px; stroke-width: 10px; }
+.sp-foot { font-size: 28px; font-style: italic; stroke-width: 6px; opacity: .7; }
 
-/* Ink drawing */
-.sp-draw { fill: none; stroke: var(--ink); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
-.sp-fine { stroke-width: 1.3; }
-.sp-lens { stroke-width: 2; }
-.sp-lens-bg { fill: rgba(246, 230, 198, .55); }
-.sp-guide { fill: none; stroke: var(--ink-soft); stroke-width: 1.4; stroke-dasharray: 4 6; }
-.sp-hatch path { stroke: var(--ink); stroke-width: 1; opacity: .3; }
-.sp-vertex circle { fill: var(--ink); }
-.sp-node { fill: rgba(244, 228, 196, .9); stroke: var(--ink); stroke-width: 1.8; }
+/* Ink linework */
+.sp-draw { fill: none; stroke: var(--ink); stroke-linecap: round; }
+.sp-lens { stroke-width: 2.2; }
+.sp-lens--outer { stroke-width: 1; }
+.sp-guide { fill: none; stroke: var(--ink-soft); stroke-width: 1.2; }
+.sp-guide--ring { stroke-dasharray: 2 5; }
+.sp-leader { stroke-width: 1.2; opacity: .75; }
+.sp-page--human .sp-leader { stroke-width: 1.7; }
 
-/* Hotspots: faint sanguine ink, stronger when active */
-.sp-region:not(.sp-draw) { fill: rgba(162, 70, 42, .12); stroke: var(--sanguine); stroke-width: 2; stroke-dasharray: 5 5; }
-.sp-region--body { fill: none !important; stroke-opacity: .55; }
-.sp-region--lung { fill: rgba(162, 70, 42, .06) !important; stroke-opacity: .6; }
-.sp-region--deep { stroke-dasharray: 2 4; }
-.sp-region-line { fill: none; stroke: var(--sanguine); stroke-width: 2; stroke-dasharray: 3 5; opacity: .7; }
-.sp-mutation { fill: var(--sanguine) !important; stroke: none !important; }
+/* Red-chalk rings appear only for the project in hand */
+.sp-ring {
+    fill: none;
+    stroke: var(--sanguine);
+    stroke-width: 3.2;
+    stroke-linecap: round;
+    filter: url(#sp-chalk);
+    opacity: 0;
+    transition: opacity .35s ease;
+}
+.sp-page--human .sp-ring { stroke-width: 4.5; }
 
-/* Labels */
 .sp-label { cursor: pointer; text-decoration: none; }
-.sp-leader { fill: none; stroke: var(--ink); stroke-width: 1.4; opacity: .6; }
-.sp-page--human .sp-leader { stroke-width: 2; }
-.sp-badge circle { fill: var(--ink); stroke: rgba(240, 222, 186, .95); stroke-width: 4; }
-.sp-label[data-era="2025"] .sp-badge circle { fill: #8a5a33; }
-.sp-label[data-era="2022"] .sp-badge circle { fill: #d9bd8c; }
-.sp-badge text { font: 500 19px 'IBM Plex Mono', monospace; fill: #fbf3e3; text-anchor: middle; }
-.sp-page--human .sp-badge text { font-size: 27px; }
-.sp-label[data-era="2022"] .sp-badge text { fill: var(--ink); }
-.sp-badge { transform-box: fill-box; transform-origin: center; transition: transform .25s ease; }
 .sp-label:focus { outline: none; }
-.sp-label:focus-visible .sp-badge circle { stroke: var(--sanguine); }
-
-/* Active: one project lit, the rest recede */
-.sp-region, .sp-region-group, .sp-region-line, .sp-label, .sp-fig, .sp-art { transition: opacity .3s ease, fill .3s ease, stroke .3s ease; }
-.sp.has-active .sp-label:not(.is-active) { opacity: .3; }
-.sp.has-active .sp-region:not(.is-active), .sp.has-active .sp-region-line:not(.is-active) { opacity: .25; }
-.sp .is-active.sp-region:not(.sp-draw) { fill: rgba(162, 70, 42, .3); stroke-dasharray: none; opacity: 1; }
-.sp .is-active.sp-region--body { fill: rgba(162, 70, 42, .12) !important; }
-.sp .is-active.sp-region.sp-draw { stroke: var(--sanguine); fill: rgba(162, 70, 42, .15); }
-.sp .is-active.sp-region-line { opacity: 1; stroke-dasharray: none; }
-.sp .is-active.sp-region-group .sp-node { fill: rgba(162, 70, 42, .35); stroke: var(--sanguine); }
-.sp .is-active.sp-region-group .sp-arrow { stroke: var(--sanguine); }
-.sp-label.is-active .sp-leader { opacity: 1; stroke: var(--sanguine); }
-.sp-label.is-active .sp-badge { transform: scale(1.18); }
-.sp-label.is-active .sp-badge circle { fill: var(--sanguine); }
-.sp-label.is-active .sp-badge text { fill: #fbf3e3; }
+.sp-label text, .sp-leader { transition: fill .3s ease, stroke .3s ease, opacity .3s ease; }
+.sp-label, .sp-art { transition: opacity .3s ease; }
+.sp.has-active .sp-label:not(.is-active) { opacity: .32; }
+.sp .sp-ring.is-active { opacity: .9; }
+.sp-label.is-active .sp-key, .sp-label.is-active .sp-name, .sp-label:focus-visible .sp-key { fill: var(--sanguine); }
+.sp-label.is-active .sp-leader { stroke: var(--sanguine); opacity: 1; }
 
 /* Field note */
 .sp-note {
@@ -105,7 +84,7 @@
     border-left: 2px solid var(--sanguine);
     background: rgba(255, 255, 255, .45);
 }
-.sp-note-num { font: 600 1.4rem 'Fraunces', serif; color: var(--sanguine); min-width: 1.8rem; }
+.sp-note-num { font: italic 1.9rem/1 'IM Fell English', serif; color: var(--sanguine); min-width: 1.8rem; text-align: center; }
 .sp-note-body { display: grid; gap: .2rem; }
 .sp-note-kicker { font: .62rem 'IBM Plex Mono', monospace; letter-spacing: .12em; color: #6d756e; }
 .sp-note-q { font: 400 1.05rem/1.35 'Fraunces', serif; color: #1d201d; }
@@ -114,50 +93,55 @@
 .sp-note-link { font: .7rem 'IBM Plex Mono', monospace; letter-spacing: .08em; text-transform: uppercase; color: var(--forest); white-space: nowrap; }
 .sp-legend { display: none; }
 
-/* Draw-on: ink lines are drawn, the studies fade up like ink soaking into paper */
-.sp.sp-anim .sp-draw { stroke-dasharray: 1 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1.8s cubic-bezier(.4, .1, .2, 1), fill .3s ease, stroke .3s ease; }
+/* Reveal: the studies soak into the paper, then the hand annotates them */
 .sp.sp-anim .sp-art { opacity: 0; transition: opacity 1.6s ease; }
-.sp.sp-anim .sp-guide, .sp.sp-anim .sp-lens-bg, .sp.sp-anim .sp-hatch, .sp.sp-anim .sp-vertex, .sp.sp-anim .sp-node,
-.sp.sp-anim .sp-region:not(.sp-draw), .sp.sp-anim .sp-region-line, .sp.sp-anim .sp-tiny, .sp.sp-anim .sp-label,
-.sp.sp-anim .sp-head, .sp.sp-anim .sp-foot { opacity: 0; transition: opacity .8s ease; }
+.sp.sp-anim .sp-draw { stroke-dasharray: 1 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1.4s cubic-bezier(.4, .1, .2, 1), stroke .3s ease, opacity .3s ease; }
+.sp.sp-anim .sp-guide, .sp.sp-anim .sp-caption, .sp.sp-anim .sp-head, .sp.sp-anim .sp-foot,
+.sp.sp-anim .sp-label text { opacity: 0; transition: opacity .8s ease, fill .3s ease; }
 .sp.sp-anim.is-drawn .sp-art { opacity: 1; }
+.sp.sp-anim.is-drawn .sp-page--human .sp-art { transition-delay: .3s; }
 .sp.sp-anim.is-drawn .sp-art--lens { transition-delay: .9s; }
-.sp.sp-anim.is-drawn .sp-page--human .sp-art { transition-delay: .35s; }
-.sp.sp-anim.is-drawn .sp-draw { stroke-dashoffset: 0; transition-delay: .6s; }
-.sp.sp-anim.is-drawn .sp-guide, .sp.sp-anim.is-drawn .sp-lens-bg, .sp.sp-anim.is-drawn .sp-hatch, .sp.sp-anim.is-drawn .sp-vertex,
-.sp.sp-anim.is-drawn .sp-node, .sp.sp-anim.is-drawn .sp-region:not(.sp-draw), .sp.sp-anim.is-drawn .sp-region-line,
-.sp.sp-anim.is-drawn .sp-tiny, .sp.sp-anim.is-drawn .sp-head, .sp.sp-anim.is-drawn .sp-foot { opacity: 1; transition-delay: 1.3s; }
-.sp.sp-anim.is-drawn .sp-label { opacity: 1; transition-delay: calc(1.8s + var(--i, 0) * .1s); }
-.sp.sp-anim.is-drawn.has-active .sp-label:not(.is-active) { opacity: .3; transition-delay: 0s; }
-.sp.sp-anim.is-drawn.has-active .sp-region:not(.is-active),
-.sp.sp-anim.is-drawn.has-active .sp-region-line:not(.is-active) { opacity: .25; transition-delay: 0s; }
-.sp.sp-anim.is-drawn.has-active .is-active { transition-delay: 0s; }
+.sp.sp-anim.is-drawn .sp-draw { stroke-dashoffset: 0; transition-delay: calc(1.1s + var(--i, 0) * .12s); }
+.sp.sp-anim.is-drawn .sp-guide, .sp.sp-anim.is-drawn .sp-caption, .sp.sp-anim.is-drawn .sp-head,
+.sp.sp-anim.is-drawn .sp-foot { opacity: 1; transition-delay: 1.2s; }
+.sp.sp-anim.is-drawn .sp-label text { opacity: 1; transition-delay: calc(1.6s + var(--i, 0) * .12s); }
+.sp.sp-anim.is-drawn .sp-label { transition-delay: 0s; }
+.sp.sp-anim.is-drawn.has-active .sp-label text, .sp.sp-anim.is-drawn.has-active .sp-draw { transition-delay: 0s; }
 
-/* Phones: the two pages stack, numbers stay on the drawing, names move to a list */
+/* Phones: two equal-width pages, keys stay on the drawing, captions move to the key below */
 @media (max-width: 720px) {
-    .sp-spread { flex-direction: column; align-items: center; }
-    .sp-page--mouse { width: 100%; }
-    .sp-page--human { width: 78%; margin: -4% 0 0; -webkit-mask-image: linear-gradient(to bottom, transparent, #000 6%); mask-image: linear-gradient(to bottom, transparent, #000 6%); }
-    .sp-name, .sp-year, .sp-plate-sub, .sp-foot, .sp-tiny { display: none; }
-    .sp-page--mouse .sp-badge { transform: scale(2.2); }
-    .sp-page--human .sp-badge { transform: scale(1.8); }
+    .sp-spread { flex-direction: column; gap: 0; }
+    .sp-page--mouse, .sp-page--human { width: 100%; margin: 0; -webkit-mask-image: none; mask-image: none; }
+    .sp-page--human { border-top: 1px solid rgba(61, 36, 18, .18); }
+    .sp-name, .sp-year, .sp-leader, .sp-caption, .sp-plate-sub, .sp-foot { display: none; }
+    .sp-page--mouse .sp-key { font-size: 88px; stroke-width: 18px; }
+    .sp-page--human .sp-key { font-size: 64px; stroke-width: 12px; }
+    .sp-page--mouse .sp-plate-title { font-size: 80px; }
     .sp-note { display: none; }
-    .sp-legend { display: grid; gap: .1rem; margin: .8rem 0 0; padding: 0; list-style: none; }
+    .sp-legend {
+        display: grid;
+        margin: 0;
+        padding: .4rem 1rem .8rem;
+        list-style: none;
+        background: var(--parchment);
+        border-top: 1px solid rgba(61, 36, 18, .18);
+    }
     .sp-legend li { margin: 0; padding: 0; }
     .sp-legend li::before { content: none; }
     .sp-legend a {
         display: grid;
-        grid-template-columns: 2rem 1fr auto;
+        grid-template-columns: 1.6rem 1fr auto;
         align-items: baseline;
-        padding: .55rem 0;
-        border-bottom: 1px solid rgba(29, 32, 29, .08);
-        color: #214f3a;
+        padding: .45rem 0;
+        border-bottom: 1px solid rgba(61, 36, 18, .12);
+        color: var(--ink);
         text-decoration: none;
-        font: 500 .9rem 'Inter', sans-serif;
+        font: italic 1.05rem 'IM Fell English', serif;
     }
-    .sp-legend b { font: 500 .72rem 'IBM Plex Mono', monospace; color: var(--sanguine); }
-    .sp-legend i { font: normal .66rem 'IBM Plex Mono', monospace; color: #6d756e; }
+    .sp-legend li:last-child a { border-bottom: 0; }
+    .sp-legend b { font: italic 1.15rem 'IM Fell English', serif; color: var(--sanguine); }
+    .sp-legend i { font: italic .85rem 'IM Fell English', serif; opacity: .75; }
 }
 @media (prefers-reduced-motion: reduce) {
-    .sp *, .sp-badge { transition: none !important; }
+    .sp * { transition: none !important; }
 }
