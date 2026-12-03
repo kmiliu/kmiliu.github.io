@@ -46,7 +46,7 @@
     <link rel="stylesheet" href="assets/research-explorers.css?v=20261202-pages">
     <link rel="stylesheet" href="assets/site-system.css?v=20260928-name-spacing">
     <link rel="stylesheet" href="assets/trajectory.css?v=20260928-readable">
-    <link rel="stylesheet" href="assets/specimen-plate.css?v=20261203-plate">
+    <link rel="stylesheet" href="assets/specimen-plate.css?v=20261203-ink">
 </head>
 <body>
     <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
@@ -161,143 +161,134 @@
             </div>
 
             <figure class="sp" id="specimen-plate" aria-labelledby="sp-title">
-                <svg class="sp-svg" viewBox="0 0 1200 730" role="group" aria-labelledby="sp-title sp-desc">
-                    <title id="sp-title">Plate I: systems studied, 2022 to 2026</title>
-                    <desc id="sp-desc">A schematic field-guide drawing of a mouse, a simulated rat, a magnified cell and a human, with each research project labeled where it sits in the body. Not to anatomical scale.</desc>
+                <div class="sp-spread">
+                    <svg class="sp-page sp-page--mouse" viewBox="0 0 1536 1024" role="group" aria-labelledby="sp-title sp-desc">
+                        <title id="sp-title">Plate I: systems studied, 2022 to 2026</title>
+                        <desc id="sp-desc">An ink study of a mouse with a magnified brain and cell, and a human torso with brain and lungs, with each research project labeled where it sits. Locations are approximate.</desc>
+                        <defs>
+                            <clipPath id="sp-brain-clip"><circle cx="260" cy="236" r="172"/></clipPath>
+                            <clipPath id="sp-cell-clip"><circle cx="1330" cy="812" r="150"/></clipPath>
+                        </defs>
+                        <image class="sp-art" href="images/plate/mouse.webp" x="0" y="0" width="1536" height="1024"/>
 
-                    <g class="sp-frame" aria-hidden="true">
-                        <rect x="6" y="6" width="1188" height="718" rx="3"/>
-                        <text class="sp-plate-title" x="34" y="46">PLATE I</text>
-                        <text class="sp-plate-sub" x="34" y="68">SYSTEMS STUDIED · 2022–2026</text>
-                        <text class="sp-plate-foot" x="1166" y="710" text-anchor="end">SCHEMATIC · NOT TO ANATOMICAL SCALE</text>
-                    </g>
-
-                    <!-- Mouse -->
-                    <g class="sp-fig sp-fig--mouse" aria-hidden="true">
-                        <path class="sp-draw sp-tail" d="M152 452C104 472 70 436 80 396S74 330 54 314"/>
-                        <path class="sp-draw sp-body sp-region" data-slug="capsaicin" d="M520 402C505 388 486 368 462 360C448 338 425 326 400 330C352 318 276 320 222 342C170 362 146 402 150 446C156 484 190 502 238 504C300 506 380 504 420 494C460 484 495 455 520 414Z"/>
-                        <path class="sp-draw sp-ear" d="M405 330C380 290 410 262 438 282C452 294 448 322 430 336"/>
-                        <path class="sp-draw" d="M414 322C404 302 420 290 432 298"/>
-                        <path class="sp-draw" d="M200 432C232 420 262 446 262 480M240 506C236 516 250 522 274 520M440 494C446 508 452 516 468 518"/>
-                        <path class="sp-draw sp-fine" d="M512 404L562 390M512 408L566 410M510 412L558 430"/>
-                        <circle class="sp-dot" cx="470" cy="372" r="4.5"/>
-                        <circle class="sp-dot" cx="272" cy="632" r="2"/>
-                        <ellipse class="sp-guide" cx="424" cy="352" rx="32" ry="17"/>
-                        <circle class="sp-guide" cx="334" cy="470" r="9"/>
-                        <circle class="sp-dot" cx="334" cy="470" r="2.5"/>
-                    </g>
-
-                    <!-- Capsaicin pepper -->
-                    <g class="sp-fig" aria-hidden="true">
-                        <path class="sp-draw sp-region" data-slug="capsaicin" d="M562 318C590 314 622 320 642 336C652 344 656 354 652 364C646 356 636 350 620 346C600 342 580 344 564 344C556 344 552 338 552 331C552 324 556 319 562 318Z"/>
-                        <path class="sp-draw" d="M563 318Q570 324 565 331Q570 338 565 344M554 326C546 318 544 306 550 296"/>
-                    </g>
-
-                    <!-- Brain inset (mouse, sagittal) -->
-                    <g class="sp-fig sp-fig--brain" aria-hidden="true">
-                        <path class="sp-guide" d="M447 158L452 346M248 254L398 358"/>
-                        <circle class="sp-draw sp-lens" cx="330" cy="172" r="118"/>
-                        <path class="sp-draw" d="M228 196C226 158 252 124 294 112C336 100 384 106 412 130C426 142 432 156 430 168C444 166 456 176 452 190C448 204 430 206 420 196C400 208 362 214 326 212C304 212 290 218 282 230C276 242 262 250 250 246C236 238 230 220 228 196Z"/>
-                        <path class="sp-draw sp-fine" d="M270 122C256 146 258 178 276 196M238 162C248 160 256 166 258 174M236 184C246 182 254 188 256 196"/>
-                        <path class="sp-region" data-slug="vta-pfc" d="M392 130C412 132 426 150 422 170C408 170 396 160 392 130Z"/>
-                        <path class="sp-region" data-slug="neural-decoding" d="M338 106C358 103 380 110 394 120L388 133C374 122 356 118 336 118Z"/>
-                        <ellipse class="sp-region" data-slug="vta-pfc" cx="318" cy="196" rx="15" ry="9"/>
-                        <path class="sp-guide sp-region-line" data-slug="vta-pfc" d="M332 190C360 180 384 170 400 158"/>
-                        <text class="sp-tiny" x="404" y="188">PFC</text>
-                        <text class="sp-tiny" x="350" y="96">MO</text>
-                        <text class="sp-tiny" x="296" y="224">VTA</text>
-                        <text class="sp-tiny sp-tiny--lens" x="330" y="312" text-anchor="middle">BRAIN ×6</text>
-                    </g>
-
-                    <!-- Simulated rat at a gap -->
-                    <g class="sp-fig sp-fig--sim" aria-hidden="true">
-                        <path class="sp-draw" d="M40 672H322M384 672H476"/>
-                        <path class="sp-guide" d="M322 672V700M384 672V700"/>
-                        <path class="sp-draw sp-region" data-slug="salk" d="M304 650L284 630L262 618L252 598L270 604L236 596L196 594L156 604L128 626L126 652L146 670L192 670L240 670L282 666Z"/>
-                        <path class="sp-draw sp-fine" d="M262 618L240 670M196 594L192 670M156 604L146 670M196 594L240 670M156 604L192 670M262 618L282 666M128 626L156 604M236 596L262 618"/>
-                        <path class="sp-draw sp-fine" d="M128 650L100 660L74 656L54 642L44 624"/>
-                        <path class="sp-guide sp-region-line" data-slug="salk" d="M282 628L384 672M282 628L470 672"/>
-                        <g class="sp-vertex"><circle cx="304" cy="650" r="2.5"/><circle cx="262" cy="618" r="2.5"/><circle cx="236" cy="596" r="2.5"/><circle cx="196" cy="594" r="2.5"/><circle cx="156" cy="604" r="2.5"/><circle cx="128" cy="626" r="2.5"/><circle cx="146" cy="670" r="2.5"/><circle cx="192" cy="670" r="2.5"/><circle cx="240" cy="670" r="2.5"/><circle cx="282" cy="666" r="2.5"/></g>
-                        <text class="sp-tiny" x="353" y="716" text-anchor="middle">GAP</text>
-                    </g>
-
-                    <!-- Cell inset -->
-                    <g class="sp-fig sp-fig--cell" aria-hidden="true">
-                        <path class="sp-guide" d="M342 466L626 408M342 476L596 626"/>
-                        <circle class="sp-draw sp-lens" cx="650" cy="520" r="114"/>
-                        <circle class="sp-draw sp-nucleus" cx="644" cy="522" r="76"/>
-                        <path class="sp-draw" d="M590 484C604 466 620 466 634 484S664 502 678 484S704 466 706 476"/>
-                        <path class="sp-draw" d="M590 484C604 502 620 502 634 484S664 466 678 484S704 502 706 492"/>
-                        <path class="sp-draw sp-fine" d="M600 476V492M612 472V496M624 476V492M644 476V492M656 472V496M668 476V492"/>
-                        <circle class="sp-region sp-mutation" data-slug="p53" cx="656" cy="484" r="7"/>
-                        <g class="sp-region-group" data-slug="boolean-networks">
-                            <path class="sp-draw sp-fine sp-arrow" d="M620 552L654 572M664 568L684 546M676 540L628 546"/>
-                            <circle class="sp-node" cx="614" cy="548" r="8"/><circle class="sp-node" cx="660" cy="576" r="8"/><circle class="sp-node" cx="690" cy="540" r="8"/>
+                        <g class="sp-head" aria-hidden="true">
+                            <text class="sp-plate-title" x="1300" y="78">Plate I</text>
+                            <text class="sp-plate-sub" x="1302" y="112">SYSTEMS STUDIED</text>
+                            <text class="sp-plate-sub" x="1302" y="138">2022–2026</text>
                         </g>
-                        <text class="sp-tiny" x="586" y="462">DNA</text>
-                        <text class="sp-tiny sp-tiny--lens" x="650" y="660" text-anchor="middle">CELL ×10⁴</text>
-                    </g>
 
-                    <!-- Human -->
-                    <g class="sp-fig sp-fig--human" transform="translate(30 0)" aria-hidden="true">
-                        <path class="sp-draw" d="M1010 92C960 90 930 120 928 160C926 178 920 190 912 204L900 226C905 232 912 234 916 236C914 246 918 252 922 256C918 262 920 270 926 274C924 288 930 296 948 298C958 300 964 312 964 330C964 350 940 372 900 392C872 404 860 430 858 470L856 690"/>
-                        <path class="sp-draw" d="M1010 92C1060 92 1092 130 1090 180C1088 220 1070 248 1060 270C1056 300 1060 330 1080 350C1110 370 1146 384 1160 420L1164 690"/>
-                        <path class="sp-draw sp-fine" d="M1036 196C1046 186 1056 196 1050 210C1046 220 1036 222 1032 214M934 168L948 166"/>
-                        <path class="sp-guide" d="M950 150C955 110 1000 100 1040 112C1075 125 1080 175 1060 200C1030 215 980 210 955 195C945 185 945 165 950 150Z"/>
-                        <path class="sp-region" data-slug="creativity" d="M956 168C962 154 984 152 992 164C996 178 984 190 968 188C958 186 954 178 956 168Z"/>
-                        <path class="sp-draw sp-fine" d="M990 320L996 452M996 452C986 466 970 470 956 480M996 452C1006 466 1022 470 1036 480"/>
-                        <path class="sp-draw sp-region" data-slug="covid-cough" d="M980 462C944 462 914 522 910 600C908 630 934 642 964 626C982 616 986 560 984 482Z"/>
-                        <path class="sp-draw sp-region" data-slug="covid-cough" d="M1010 462C1046 462 1074 522 1078 600C1080 630 1054 642 1024 626C1006 616 1002 560 1004 482Z"/>
-                    </g>
-                    <g class="sp-fig" aria-hidden="true">
-                        <path class="sp-draw sp-fine sp-region-line" data-slug="covid-cough" d="M928 272C918 280 918 294 928 302M914 264C898 276 898 298 914 310M900 256C878 272 878 302 900 318"/>
-                        <g class="sp-region-group" data-slug="creativity">
-                            <rect class="sp-token" x="760" y="232" width="30" height="16" rx="2"/><rect class="sp-token" x="796" y="232" width="44" height="16" rx="2"/><rect class="sp-token" x="846" y="232" width="22" height="16" rx="2"/><rect class="sp-token" x="874" y="232" width="34" height="16" rx="2"/>
+                        <!-- Brain lens -->
+                        <g class="sp-fig sp-fig--brain" aria-hidden="true">
+                            <path class="sp-guide" d="M299 66L770 118M338 386L770 232"/>
+                            <circle class="sp-guide" cx="770" cy="175" r="57"/>
+                            <g clip-path="url(#sp-brain-clip)">
+                                <rect class="sp-lens-bg" x="80" y="60" width="360" height="360"/>
+                                <image class="sp-art sp-art--lens" href="images/plate/mouse.webp" x="-2050" y="-289" width="4608" height="3072"/>
+                            </g>
+                            <circle class="sp-draw sp-lens" cx="260" cy="236" r="172"/>
+                            <ellipse class="sp-region" data-slug="vta-pfc" cx="260" cy="110" rx="36" ry="22"/>
+                            <ellipse class="sp-region" data-slug="neural-decoding" cx="191" cy="168" rx="30" ry="26"/>
+                            <ellipse class="sp-region" data-slug="neural-decoding" cx="329" cy="168" rx="30" ry="26"/>
+                            <ellipse class="sp-region sp-region--deep" data-slug="vta-pfc" cx="260" cy="326" rx="28" ry="17"/>
+                            <path class="sp-region-line" data-slug="vta-pfc" d="M260 308C248 252 248 176 258 134"/>
+                            <text class="sp-tiny" x="304" y="104">PFC</text>
+                            <text class="sp-tiny" x="120" y="128">MO</text>
+                            <text class="sp-tiny" x="296" y="352">VTA</text>
+                            <text class="sp-tiny" x="260" y="434" text-anchor="middle">BRAIN ×3</text>
                         </g>
-                    </g>
 
-                    <!-- Labels -->
-                    <a class="sp-label" href="research/salk/" data-slug="salk" data-era="2026">
-                        <path class="sp-leader" d="M196 594L152 566"/>
-                        <g class="sp-badge"><circle cx="138" cy="556" r="14"/><text x="138" y="560.5">01</text></g>
-                        <text class="sp-name" x="160" y="552">Virtual-rat behavior</text><text class="sp-year" x="160" y="570">2026 · SIMULATED</text>
-                    </a>
-                    <a class="sp-label" href="research/vta-pfc/" data-slug="vta-pfc" data-era="2025">
-                        <path class="sp-leader" d="M304 198L120 236"/>
-                        <g class="sp-badge"><circle cx="106" cy="238" r="14"/><text x="106" y="242.5">02</text></g>
-                        <text class="sp-name" x="40" y="276">VTA–PFC coordination</text><text class="sp-year" x="40" y="294">2025</text>
-                    </a>
-                    <a class="sp-label" href="research/creativity/" data-slug="creativity" data-era="2025">
-                        <path class="sp-leader" d="M820 230L796 160M990 170L860 132"/>
-                        <g class="sp-badge"><circle cx="786" cy="146" r="14"/><text x="786" y="150.5">03</text></g>
-                        <text class="sp-name" x="644" y="118">Creativity-score attribution</text><text class="sp-year" x="644" y="136">2025–</text>
-                    </a>
-                    <a class="sp-label" href="research/covid-cough/" data-slug="covid-cough" data-era="2025">
-                        <path class="sp-leader" d="M970 600L1010 660"/>
-                        <g class="sp-badge"><circle cx="1016" cy="672" r="14"/><text x="1016" y="676.5">04</text></g>
-                        <text class="sp-name" x="1038" y="668">Cough audio</text><text class="sp-year" x="1038" y="686">2025–26</text>
-                    </a>
-                    <a class="sp-label" href="research/capsaicin/" data-slug="capsaicin" data-era="2022">
-                        <path class="sp-leader" d="M610 318L640 300"/>
-                        <g class="sp-badge"><circle cx="650" cy="288" r="14"/><text x="650" y="292.5">05</text></g>
-                        <text class="sp-name" x="672" y="284">Capsaicin &amp; stress</text><text class="sp-year" x="672" y="302">2022</text>
-                    </a>
-                    <a class="sp-label" href="research/p53/" data-slug="p53" data-era="2026">
-                        <path class="sp-leader" d="M662 478L770 420"/>
-                        <g class="sp-badge"><circle cx="784" cy="412" r="14"/><text x="784" y="416.5">06</text></g>
-                        <text class="sp-name" x="772" y="446">p53 energetics</text><text class="sp-year" x="772" y="464">2026– · THESIS</text>
-                    </a>
-                    <a class="sp-label" href="research/boolean-networks/" data-slug="boolean-networks" data-era="2025">
-                        <path class="sp-leader" d="M698 546L774 584"/>
-                        <g class="sp-badge"><circle cx="788" cy="590" r="14"/><text x="788" y="594.5">07</text></g>
-                        <text class="sp-name" x="776" y="624">Boolean networks</text><text class="sp-year" x="776" y="642">2025</text>
-                    </a>
-                    <a class="sp-label" href="research/neural-decoding/" data-slug="neural-decoding" data-era="2025">
-                        <path class="sp-leader" d="M366 106L478 74"/>
-                        <g class="sp-badge"><circle cx="492" cy="70" r="14"/><text x="492" y="74.5">08</text></g>
-                        <text class="sp-name" x="514" y="66">Motor-cortex decoding</text><text class="sp-year" x="514" y="84">2025</text>
-                    </a>
-                </svg>
+                        <!-- Capsaicin: whole animal -->
+                        <ellipse class="sp-region sp-region--body" data-slug="capsaicin" cx="768" cy="440" rx="118" ry="150" aria-hidden="true"/>
+
+                        <!-- Cell lens -->
+                        <g class="sp-fig sp-fig--cell" aria-hidden="true">
+                            <circle class="sp-guide" cx="842" cy="470" r="11"/>
+                            <path class="sp-guide" d="M852 466L1236 696M848 480L1196 880"/>
+                            <circle class="sp-lens-bg" cx="1330" cy="812" r="150"/>
+                            <g clip-path="url(#sp-cell-clip)" class="sp-hatch">
+                                <path d="M1380 940L1480 840M1360 950L1480 830M1340 960L1480 810M1400 950L1480 870M1420 955L1485 890"/>
+                            </g>
+                            <circle class="sp-draw sp-lens" cx="1330" cy="812" r="150"/>
+                            <circle class="sp-draw sp-fine" cx="1322" cy="820" r="98"/>
+                            <path class="sp-draw" d="M1248 778C1257 762 1275 762 1285 778C1295 794 1313 794 1323 778C1333 762 1351 762 1360 778C1370 794 1388 794 1398 778"/>
+                            <path class="sp-draw" d="M1248 778C1257 794 1275 794 1285 778C1295 762 1313 762 1323 778C1333 794 1351 794 1360 778C1370 762 1388 762 1398 778"/>
+                            <path class="sp-draw sp-fine" d="M1259 768V788M1272 766V790M1298 766V790M1310 768V788M1335 768V788M1348 766V790M1373 766V790M1386 768V788"/>
+                            <circle class="sp-region sp-mutation" data-slug="p53" cx="1304" cy="789" r="9"/>
+                            <g class="sp-region-group" data-slug="boolean-networks">
+                                <path class="sp-draw sp-fine sp-arrow" d="M1293 858H1340M1348 870L1328 898M1309 898L1288 870"/>
+                                <circle class="sp-node" cx="1280" cy="858" r="12"/><circle class="sp-node" cx="1356" cy="858" r="12"/><circle class="sp-node" cx="1318" cy="910" r="12"/>
+                            </g>
+                            <text class="sp-tiny" x="1244" y="748">DNA</text>
+                            <text class="sp-tiny" x="1330" y="992" text-anchor="middle">CELL ×10⁴</text>
+                        </g>
+
+                        <!-- Simulated rat at a gap -->
+                        <g class="sp-fig sp-fig--sim" transform="translate(4 282)" aria-hidden="true">
+                            <path class="sp-draw" d="M40 672H322M384 672H476"/>
+                            <path class="sp-guide" d="M322 672V700M384 672V700"/>
+                            <path class="sp-draw sp-region" data-slug="salk" d="M304 650L284 630L262 618L252 598L270 604L236 596L196 594L156 604L128 626L126 652L146 670L192 670L240 670L282 666Z"/>
+                            <path class="sp-draw sp-fine" d="M262 618L240 670M196 594L192 670M156 604L146 670M196 594L240 670M156 604L192 670M262 618L282 666M128 626L156 604M236 596L262 618"/>
+                            <path class="sp-draw sp-fine" d="M128 650L100 660L74 656L54 642L44 624"/>
+                            <path class="sp-region-line" data-slug="salk" d="M282 628L384 672M282 628L470 672"/>
+                            <g class="sp-vertex"><circle cx="304" cy="650" r="3"/><circle cx="262" cy="618" r="3"/><circle cx="236" cy="596" r="3"/><circle cx="196" cy="594" r="3"/><circle cx="156" cy="604" r="3"/><circle cx="128" cy="626" r="3"/><circle cx="146" cy="670" r="3"/><circle cx="192" cy="670" r="3"/><circle cx="240" cy="670" r="3"/><circle cx="282" cy="666" r="3"/><circle cx="272" cy="632" r="2.5"/></g>
+                            <text class="sp-tiny" x="353" y="722" text-anchor="middle">GAP</text>
+                        </g>
+
+                        <!-- Labels -->
+                        <a class="sp-label" href="research/salk/" data-slug="salk" data-era="2026">
+                            <path class="sp-leader" d="M200 878L96 842"/>
+                            <g class="sp-badge"><circle cx="72" cy="832" r="22"/><text x="72" y="839">01</text></g>
+                            <text class="sp-name" x="104" y="826">Virtual-rat behavior</text><text class="sp-year" x="104" y="852">2026 · SIMULATED</text>
+                        </a>
+                        <a class="sp-label" href="research/vta-pfc/" data-slug="vta-pfc" data-era="2025">
+                            <path class="sp-leader" d="M236 336L84 484"/>
+                            <g class="sp-badge"><circle cx="72" cy="496" r="22"/><text x="72" y="503">02</text></g>
+                            <text class="sp-name" x="104" y="490">VTA–PFC coordination</text><text class="sp-year" x="104" y="516">2025</text>
+                        </a>
+                        <a class="sp-label" href="research/capsaicin/" data-slug="capsaicin" data-era="2022">
+                            <path class="sp-leader" d="M660 470L96 628"/>
+                            <g class="sp-badge"><circle cx="72" cy="636" r="22"/><text x="72" y="643">05</text></g>
+                            <text class="sp-name" x="104" y="630">Capsaicin &amp; stress</text><text class="sp-year" x="104" y="656">2022</text>
+                        </a>
+                        <a class="sp-label" href="research/p53/" data-slug="p53" data-era="2026">
+                            <path class="sp-leader" d="M1304 780L1140 600"/>
+                            <g class="sp-badge"><circle cx="1130" cy="578" r="22"/><text x="1130" y="585">06</text></g>
+                            <text class="sp-name" x="1162" y="572">p53 energetics</text><text class="sp-year" x="1162" y="598">2026– · THESIS</text>
+                        </a>
+                        <a class="sp-label" href="research/boolean-networks/" data-slug="boolean-networks" data-era="2025">
+                            <path class="sp-leader" d="M1306 918L1196 980"/>
+                            <g class="sp-badge"><circle cx="1176" cy="990" r="22"/><text x="1176" y="997">07</text></g>
+                            <text class="sp-name" x="1144" y="986" text-anchor="end">Boolean networks</text><text class="sp-year" x="1144" y="1010" text-anchor="end">2025</text>
+                        </a>
+                        <a class="sp-label" href="research/neural-decoding/" data-slug="neural-decoding" data-era="2025">
+                            <path class="sp-leader" d="M352 152L470 82"/>
+                            <g class="sp-badge"><circle cx="490" cy="70" r="22"/><text x="490" y="77">08</text></g>
+                            <text class="sp-name" x="522" y="64">Motor-cortex</text><text class="sp-name" x="522" y="96">decoding</text><text class="sp-year" x="522" y="122">2025</text>
+                        </a>
+                    </svg>
+
+                    <svg class="sp-page sp-page--human" viewBox="0 0 1086 1448" role="group" aria-label="Human: brain and lungs">
+                        <image class="sp-art" href="images/plate/human.webp" x="0" y="0" width="1086" height="1448"/>
+                        <g aria-hidden="true">
+                            <ellipse class="sp-region" data-slug="creativity" cx="482" cy="300" rx="52" ry="44"/>
+                            <path class="sp-region sp-region--lung" data-slug="covid-cough" d="M520 740C450 720 380 760 340 860C305 950 300 1060 320 1140C360 1180 440 1170 490 1140C520 1100 522 980 520 850Z"/>
+                            <path class="sp-region sp-region--lung" data-slug="covid-cough" d="M560 740C630 720 700 760 740 860C775 950 780 1060 760 1140C720 1180 640 1170 590 1140C560 1100 558 980 560 850Z"/>
+                            <path class="sp-region-line" data-slug="covid-cough" d="M540 570V840"/>
+                            <text class="sp-tiny sp-tiny--h" x="540" y="1250" text-anchor="middle">LUNGS</text>
+                        </g>
+                        <a class="sp-label" href="research/creativity/" data-slug="creativity" data-era="2025">
+                            <path class="sp-leader" d="M450 270L300 150"/>
+                            <g class="sp-badge"><circle cx="66" cy="74" r="31"/><text x="66" y="84">03</text></g>
+                            <text class="sp-name" x="110" y="66">Creativity-score</text><text class="sp-name" x="110" y="112">attribution</text><text class="sp-year" x="110" y="150">2025–</text>
+                        </a>
+                        <a class="sp-label" href="research/covid-cough/" data-slug="covid-cough" data-era="2025">
+                            <path class="sp-leader" d="M352 1110L108 1330"/>
+                            <g class="sp-badge"><circle cx="86" cy="1352" r="31"/><text x="86" y="1362">04</text></g>
+                            <text class="sp-name" x="132" y="1346">Cough audio</text><text class="sp-year" x="132" y="1384">2025–26</text>
+                        </a>
+                        <text class="sp-foot" x="1050" y="1410" text-anchor="end" aria-hidden="true">LOCATIONS APPROXIMATE</text>
+                    </svg>
+                </div>
 
                 <figcaption class="sp-note" aria-live="polite">
                     <span class="sp-note-num" aria-hidden="true">✎</span>
@@ -310,14 +301,14 @@
                 </figcaption>
 
                 <ol class="sp-legend">
-                    <li data-slug="salk" data-era="2026" data-q="What does a reinforcement-learning policy use to cross gaps, and can it learn when not to jump?" data-r="A correct-rejection reward raised correct rejections on uncrossable gaps to 84% (vs. 2%)."><a href="research/salk/"><b>01</b> Virtual-rat behavior <i>2026</i></a></li>
-                    <li data-slug="vta-pfc" data-era="2025" data-q="How does ethanol alter VTA–PFC neural coordination during social interaction?" data-r="Ethanol was associated with reduced theta-band VTA→PFC Granger causality."><a href="research/vta-pfc/"><b>02</b> VTA–PFC coordination <i>2025</i></a></li>
-                    <li data-slug="creativity" data-era="2025" data-q="Are creativity prediction models capturing genuine linguistic patterns or statistical artifacts?" data-r="Attributions tracked semantic distance and token length; rarity was non-monotonic."><a href="research/creativity/"><b>03</b> Creativity-score attribution <i>2025–</i></a></li>
-                    <li data-slug="covid-cough" data-era="2025" data-q="How far can cough-audio features support exploratory COVID-19 classification?" data-r="ROC-AUC 0.94 but PR-AUC 0.25 at 45 vs. 1,880: under imbalance, ROC-AUC alone overstates usefulness."><a href="research/covid-cough/"><b>04</b> Cough audio <i>2025–26</i></a></li>
-                    <li data-slug="capsaicin" data-era="2022" data-q="Can capsaicin reduce anxiety-like behavior in chronically stressed mice?" data-r="Treated mice fell between control and stress-model groups on anxiety measures."><a href="research/capsaicin/"><b>05</b> Capsaicin &amp; stress <i>2022</i></a></li>
-                    <li data-slug="p53" data-era="2026" data-q="How do energetic constraints shape which p53 mutations appear in cancer?" data-r="Senior thesis in progress; early comparisons suggest the stability–frequency link tracks residue burial."><a href="research/p53/"><b>06</b> p53 energetics <i>2026–</i></a></li>
-                    <li data-slug="boolean-networks" data-era="2025" data-q="How often does replacing one node's rule change a random Boolean network's attractors?" data-r="69–75% of sampled single-rule mutations altered the attractors."><a href="research/boolean-networks/"><b>07</b> Boolean networks <i>2025</i></a></li>
-                    <li data-slug="neural-decoding" data-era="2025" data-q="Can left-versus-right movement choices be decoded from motor-cortex activity?" data-r="My part: aligning and binning spike trains, rasters and PSTHs that fed the team's decoder."><a href="research/neural-decoding/"><b>08</b> Motor-cortex decoding <i>2025</i></a></li>
+                    <li data-slug="salk" data-q="What does a reinforcement-learning policy use to cross gaps, and can it learn when not to jump?" data-r="A correct-rejection reward raised correct rejections on uncrossable gaps to 84% (vs. 2%)."><a href="research/salk/"><b>01</b> Virtual-rat behavior <i>2026</i></a></li>
+                    <li data-slug="vta-pfc" data-q="How does ethanol alter VTA–PFC neural coordination during social interaction?" data-r="Ethanol was associated with reduced theta-band VTA→PFC Granger causality."><a href="research/vta-pfc/"><b>02</b> VTA–PFC coordination <i>2025</i></a></li>
+                    <li data-slug="creativity" data-q="Are creativity prediction models capturing genuine linguistic patterns or statistical artifacts?" data-r="Attributions tracked semantic distance and token length; rarity was non-monotonic."><a href="research/creativity/"><b>03</b> Creativity-score attribution <i>2025–</i></a></li>
+                    <li data-slug="covid-cough" data-q="How far can cough-audio features support exploratory COVID-19 classification?" data-r="ROC-AUC 0.94 but PR-AUC 0.25 at 45 vs. 1,880: under imbalance, ROC-AUC alone overstates usefulness."><a href="research/covid-cough/"><b>04</b> Cough audio <i>2025–26</i></a></li>
+                    <li data-slug="capsaicin" data-q="Can capsaicin reduce anxiety-like behavior in chronically stressed mice?" data-r="Treated mice fell between control and stress-model groups on anxiety measures."><a href="research/capsaicin/"><b>05</b> Capsaicin &amp; stress <i>2022</i></a></li>
+                    <li data-slug="p53" data-q="How do energetic constraints shape which p53 mutations appear in cancer?" data-r="Senior thesis in progress; early comparisons suggest the stability–frequency link tracks residue burial."><a href="research/p53/"><b>06</b> p53 energetics <i>2026–</i></a></li>
+                    <li data-slug="boolean-networks" data-q="How often does replacing one node's rule change a random Boolean network's attractors?" data-r="69–75% of sampled single-rule mutations altered the attractors."><a href="research/boolean-networks/"><b>07</b> Boolean networks <i>2025</i></a></li>
+                    <li data-slug="neural-decoding" data-q="Can left-versus-right movement choices be decoded from motor-cortex activity?" data-r="My part: aligning and binning spike trains, rasters and PSTHs that fed the team's decoder."><a href="research/neural-decoding/"><b>08</b> Motor-cortex decoding <i>2025</i></a></li>
                 </ol>
             </figure>
 
@@ -947,7 +938,7 @@
             requestRender();
         })();
     </script>
-    <script src="assets/specimen-plate.js?v=20261203-plate" defer></script>
+    <script src="assets/specimen-plate.js?v=20261203-ink" defer></script>
     <script src="assets/trajectory.js?v=20261202-pages" defer></script>
 </body>
 </html>
