@@ -27,24 +27,25 @@
     mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,.08) 5%, rgba(0,0,0,.35) 11%, rgba(0,0,0,.75) 18%, #000 25%);
 }
 
-/* Annotation type: italic hand, letter keys, old-style numerals */
+/* Annotation type: the site's own Fraunces for names, Plex Mono for metadata */
 .sp-plate-title, .sp-plate-sub, .sp-caption, .sp-name, .sp-year, .sp-key, .sp-foot {
-    font-family: 'IM Fell English', 'Crimson Pro', serif;
     fill: var(--ink);
     paint-order: stroke;
     stroke: rgba(245, 232, 207, .92);
     stroke-linejoin: round;
 }
-.sp-plate-title { font-size: 52px; stroke-width: 6px; }
-.sp-plate-sub { font-size: 24px; font-style: italic; stroke-width: 6px; }
-.sp-caption { font-size: 22px; font-style: italic; stroke-width: 6px; opacity: .85; }
-.sp-name { font-size: 31px; font-style: italic; stroke-width: 7px; }
-.sp-year { font-size: 21px; font-style: italic; stroke-width: 6px; opacity: .78; }
-.sp-key { font-size: 36px; stroke-width: 8px; }
-.sp-page--human .sp-name { font-size: 44px; stroke-width: 9px; }
-.sp-page--human .sp-year { font-size: 30px; stroke-width: 8px; }
-.sp-page--human .sp-key { font-size: 50px; stroke-width: 10px; }
-.sp-foot { font-size: 28px; font-style: italic; stroke-width: 6px; opacity: .7; }
+.sp-plate-title, .sp-name, .sp-key { font-family: 'Fraunces', serif; font-weight: 400; }
+.sp-plate-sub, .sp-caption, .sp-year, .sp-foot { font-family: 'IBM Plex Mono', monospace; letter-spacing: .12em; }
+.sp-plate-title { font-size: 50px; stroke-width: 6px; }
+.sp-plate-sub { font-size: 16px; stroke-width: 6px; opacity: .85; }
+.sp-caption { font-size: 15px; stroke-width: 5px; opacity: .85; }
+.sp-name { font-size: 29px; stroke-width: 7px; }
+.sp-year { font-size: 15px; stroke-width: 5px; opacity: .8; }
+.sp-key { font-size: 34px; font-weight: 600; stroke-width: 8px; }
+.sp-page--human .sp-name { font-size: 41px; stroke-width: 9px; }
+.sp-page--human .sp-year { font-size: 21px; stroke-width: 7px; }
+.sp-page--human .sp-key { font-size: 48px; stroke-width: 10px; }
+.sp-foot { font-size: 20px; stroke-width: 6px; opacity: .7; }
 
 /* Ink linework */
 .sp-draw { fill: none; stroke: var(--ink); stroke-linecap: round; }
@@ -88,7 +89,7 @@
     border-left: 2px solid var(--sanguine);
     background: rgba(255, 255, 255, .45);
 }
-.sp-note-num { font: 1.9rem/1 'IM Fell English', serif; color: var(--sanguine); min-width: 1.8rem; text-align: center; }
+.sp-note-num { font: 600 1.7rem/1 'Fraunces', serif; color: var(--sanguine); min-width: 1.8rem; text-align: center; }
 .sp-note-body { display: grid; gap: .2rem; }
 .sp-note-kicker { font: .62rem 'IBM Plex Mono', monospace; letter-spacing: .12em; color: #6d756e; }
 .sp-note-q { font: 400 1.05rem/1.35 'Fraunces', serif; color: #1d201d; }
@@ -140,11 +141,11 @@
         border-bottom: 1px solid rgba(90, 58, 31, .1);
         color: var(--ink);
         text-decoration: none;
-        font: italic 1.05rem 'IM Fell English', serif;
+        font: 400 1.02rem 'Fraunces', serif;
     }
     .sp-legend li:last-child a { border-bottom: 0; }
-    .sp-legend b { font: 1.15rem 'IM Fell English', serif; color: var(--sanguine); }
-    .sp-legend i { font: italic .85rem 'IM Fell English', serif; opacity: .75; }
+    .sp-legend b { font: 600 1.05rem 'Fraunces', serif; color: var(--sanguine); }
+    .sp-legend i { font: normal .68rem 'IBM Plex Mono', monospace; letter-spacing: .06em; opacity: .75; }
 }
 @media (prefers-reduced-motion: reduce) {
     .sp * { transition: none !important; }
