@@ -60,8 +60,8 @@
     timeline.hidden = false;
     const INK = 1.3;                         // the opening: ink spreads over the first 1.0, then a short hold
     const UNITS = INK + STOPS.length + 1;    // opening + 8 stops + return to the panorama
-    const STEP_VH = 0.9;                     // scroll length per stop, in viewport heights
-    const MOVE = 0.45;                       // share of each step spent travelling
+    const STEP_VH = 1.0;                     // scroll length per stop, in viewport heights
+    const MOVE = 0.78;                       // share of each step spent travelling; the rest is a short hold
 
     function size() {
         root.style.height = `calc(${(UNITS * STEP_VH * 100).toFixed(1)}vh + 100vh)`;
@@ -91,13 +91,44 @@
         if (h < H) cy = Math.min(Math.max(cy, h / 2 - my), H - h / 2 + my);
         return { cx, cy, w: fitW };
     }
-    const ease = t => t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+    const ease = t => 0.5 - 0.5 * Math.cos(Math.PI * t);   // gentle in and out, peak speed only 1.57x the mean
     const lerp = (a, b, t) => a + (b - a) * t;
 
+    // Each leg gets scroll length in proportion to how far the camera travels on screen,
+    // so long jumps are not rushed and short hops do not crawl. Total length stays UNITS.
+    let legs = null, legsA = 0;
+    function legLengths(a) {
+        if (legs && legsA === a) return legs;
+        const keys = [overview(a), ...STOPS.map(s => frame(s, a)), overview(a)];
+        const cost = [];
+        for (let i = 0; i < keys.length - 1; i++) {
+            const A = keys[i], B = keys[i + 1];
+            cost.push(Math.hypot(B.cx - A.cx, B.cy - A.cy) / Math.sqrt(A.w * B.w) + Math.abs(Math.log(A.w / B.w)) / 2);
+        }
+        const mean = cost.reduce((x, y) => x + y, 0) / cost.length;
+        const raw = cost.map(c => Math.min(Math.max(c / mean, 0.6), 1.6));
+        const sum = raw.reduce((x, y) => x + y, 0);
+        legs = raw.map(r => r * cost.length / sum);
+        legsA = a;
+        return legs;
+    }
+    // scroll units <-> tour units (integer = arriving at the next key)
+    function toTour(u) {
+        if (u <= INK) return u;
+        const L = legLengths(aspect());
+        let q = u - INK;
+        for (let i = 0; i < L.length; i++) { if (q < L[i] || i === L.length - 1) return INK + i + Math.min(q / L[i], 1); q -= L[i]; }
+        return u;
+    }
+    function toScroll(t) {
+        if (t <= INK) return t;
+        const L = legLengths(aspect()), q = t - INK, i = Math.min(Math.floor(q), L.length - 1);
+        return INK + L.slice(0, i).reduce((x, y) => x + y, 0) + (q - i) * L[i];
+    }
     function progress() {
         const top = root.getBoundingClientRect().top;
         const run = root.offsetHeight - innerHeight;
-        return Math.min(Math.max(-top / Math.max(run, 1), 0), 1) * UNITS;
+        return toTour(Math.min(Math.max(-top / Math.max(run, 1), 0), 1) * UNITS);
     }
     function target() {
         const a = aspect();
@@ -109,7 +140,11 @@
         const i = Math.min(Math.floor(q), keys.length - 2);
         const t = ease(Math.min((q - i) / MOVE, 1));
         const A = keys[i], B = keys[i + 1];
-        const cam = { cx: lerp(A.cx, B.cx, t), cy: lerp(A.cy, B.cy, t), w: Math.exp(lerp(Math.log(A.w), Math.log(B.w), t)) };
+        // Far-apart stops: rise a little mid-flight so the pan reads as a glide, not a whip.
+        const dist = Math.hypot(B.cx - A.cx, B.cy - A.cy);
+        const peak = Math.min(Math.max(A.w, B.w, dist * 1.2), keys[0].w);
+        const lift = Math.max(0, Math.log(peak / Math.max(A.w, B.w))) * Math.sin(Math.PI * t);
+        const cam = { cx: lerp(A.cx, B.cx, t), cy: lerp(A.cy, B.cy, t), w: Math.exp(lerp(Math.log(A.w), Math.log(B.w), t) + lift) };
         const stop = t > 0.55 ? i : i - 1;   // index into STOPS of the stop we are at
         return { cam, stop: stop < STOPS.length ? stop : -1, p };
     }
@@ -223,7 +258,7 @@
 
     function scrollToUnit(u) {
         const run = root.offsetHeight - innerHeight;
-        const y = root.getBoundingClientRect().top + scrollY + (u / UNITS) * run;
+        const y = root.getBoundingClientRect().top + scrollY + (toScroll(u) / UNITS) * run;
         scrollTo({ top: y, behavior: 'smooth' });
     }
     // "Whole plate": step back to the full view from any stop; scrolling or picking a stop resumes the tour.
@@ -240,7 +275,7 @@
     whole.addEventListener('click', () => setPeek(!peek));
     addEventListener('keydown', e => { if (e.key === 'Escape' && peek) setPeek(false); });
     addEventListener('scroll', () => { if (peek && Math.abs(scrollY - peekY) > 60) setPeek(false); }, { passive: true });
-    dots.forEach(d => d.addEventListener('click', () => { if (peek) setPeek(false); scrollToUnit(INK + Number(d.dataset.stop) + 0.75); }));
+    dots.forEach(d => d.addEventListener('click', () => { if (peek) setPeek(false); scrollToUnit(INK + Number(d.dataset.stop) + (1 + MOVE) / 2); }));
     root.querySelector('.sp-skip').addEventListener('click', () => {
         const next = root.nextElementSibling;
         const y = (next ? next.getBoundingClientRect().top : root.getBoundingClientRect().bottom) + scrollY - 90;
@@ -253,7 +288,7 @@
     addEventListener('resize', () => {
         if (innerWidth === lastW) return;   // height-only: the phone's address bar moved
         lastW = innerWidth;
-        size(); cur = null; com = null; inkShown = -1; kick();
+        legs = null; size(); cur = null; com = null; inkShown = -1; kick();
     });
     addEventListener('hashchange', () => { cur = null; com = null; kick(); });
     kick();
