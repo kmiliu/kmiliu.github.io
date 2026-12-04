@@ -134,22 +134,9 @@ a.project-card { text-decoration: none; }
 a.project-card:focus-visible { outline: 2px solid var(--forest); outline-offset: 4px; }
 a.trajectory-related { text-decoration: none; width: fit-content; }
 
-/* Home cards: keep the drawings in the upper part of the card so they never cross the text. */
-#home .editorial-project .fp-rat { position: absolute; inset: 0 0 auto 0; height: 46%; overflow: hidden; background: none; }
-#home .editorial-project .fp-p53 { position: relative; inset: auto; flex: 1 1 0; min-height: 140px; margin-bottom: 1.25rem; overflow: hidden; background: none; }
-#home .editorial-project .fp-rat .rat-track { display: none; }
-#home .editorial-project .fp-rat i { top: 72%; bottom: auto; height: 0; border: 0; border-top: 2px solid rgba(255,255,255,.42); }
-#home .editorial-project .fp-rat i:nth-of-type(1) { left: 8%; width: 36%; }
-#home .editorial-project .fp-rat i:nth-of-type(2) { display: none; }
-#home .editorial-project .fp-rat i:nth-of-type(3) { right: 8%; width: 32%; }
-#home .editorial-project .fp-rat .rat-body { top: 52%; }
-#home .editorial-project .fp-rat .rat-path { top: 40%; }
-#home .editorial-project .fp-rat .rat-state { top: 14%; }
-#home .editorial-project .fp-p53 span { width: 150px; height: 140px; top: 0; right: 0; }
-#home .editorial-project .fp-p53 b { top: 30%; right: 12%; font-size: 3.4rem; }
 
 /* Legibility floor: no reading text below 11px, small grey labels at least 4.5:1. */
-html body .editorial-index { color: rgba(23, 61, 44, .78) !important; }
+html body .editorial-index:not(.editorial-project *) { color: rgba(23, 61, 44, .78) !important; }
 html body .hero-observation-label,
 html body .hero-observation-code { font-size: 11px !important; color: rgba(245, 241, 231, .8) !important; }
 html body .hero-observation-axis button span { font-size: 11px !important; color: rgba(245, 241, 231, .62) !important; }
