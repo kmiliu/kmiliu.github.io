@@ -135,6 +135,9 @@ a.project-card:focus-visible { outline: 2px solid var(--forest); outline-offset:
 a.trajectory-related { text-decoration: none; width: fit-content; }
 
 
+/* Home Salk card: lift the three gaps a little. */
+#home .editorial-project .fp-rat i { bottom: 35%; }
+
 /* Legibility floor: no reading text below 11px, small grey labels at least 4.5:1. */
 html body .editorial-index:not(.editorial-project *) { color: rgba(23, 61, 44, .78) !important; }
 html body .hero-observation-label,
