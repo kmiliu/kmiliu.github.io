@@ -89,3 +89,7 @@
 @media (prefers-reduced-motion: reduce) {
     #reflections .fn-entry *, #reflections > .container > * { animation: none !important; transition: none !important; }
 }
+
+/* Legibility floor */
+html body .fn-edition span, html body .fn-index-line span, html body .fn-entry-meta span { font-size: 11px !important; }
+html body .fn-fragment-credit { font-size: 11px !important; }

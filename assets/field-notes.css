@@ -118,3 +118,11 @@ figcaption { padding:12px 0 17px; color:var(--note-muted); font:10px/1.7 'IBM Pl
     .note-pullquote, .note-coda { margin-left:0; }
     figure, .note-margin { break-inside:avoid; }
 }
+
+/* Legibility floor */
+html body .note-meta, html body .note-byline, html body .note-margin span,
+html body.note-page figcaption, html body .note-journal summary { font-size: 11px !important; }
+html body.note-page figcaption { color: #4f5546 !important; }
+.note-site-header nav a, .note-back { position: relative; }
+.note-site-header nav a::before, .note-back::before { content: ''; position: absolute; inset: -10px -6px; }
+html body .note-site-header nav a { font-size: 11px !important; }

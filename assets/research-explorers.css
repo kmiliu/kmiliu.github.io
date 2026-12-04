@@ -220,3 +220,18 @@
 .cover .cv-bit.is-on { fill: #fff; }
 .cover .cv-raster { fill: none; stroke: #4a5a48; stroke-width: 1.3; }
 .cover .cv-event { fill: none; stroke: #a5704a; stroke-width: 1.2; stroke-dasharray: 3 4; }
+
+/* Legibility floor */
+html body .cover-hint, html body .cover-hint ~ span, html body .project-card figcaption span { font-size: 11px !important; color: #555850 !important; }
+html body .project-context, html body .labs-group { font-size: 11px !important; }
+html body .lab-inst { color: #535d4f !important; }
+html body .explorer-kicker, html body .explorer-source, html body .research-explorer dt { font-size: 11px !important; }
+
+/* Cards: rows line up across each pair through subgrid, so titles need no fixed height
+   and the summary can run the full card width. */
+@media (min-width: 721px) {
+    #projects .projects-grid .project-card.project-card--visual { display: grid; grid-template-rows: subgrid; grid-row: span 5; row-gap: 0; align-content: start; }
+}
+#projects .project-card.project-card--visual h3 { min-height: 0; margin-bottom: 12px; }
+#projects .project-card.project-card--visual .project-deck { min-height: 0; max-width: 60ch; font-size: 15px; line-height: 1.6; margin-bottom: 22px; }
+#projects .project-card.project-card--visual .project-open-cue { align-self: end; }

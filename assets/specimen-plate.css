@@ -323,3 +323,16 @@
 @media (prefers-reduced-motion: reduce) {
     .sp * { transition: none !important; animation: none !important; }
 }
+
+/* Legibility floor */
+html body .sp-whole { font-size: 11px !important; }
+html body .sp-tl-year { font-size: 11px !important; color: #555e56 !important; }
+
+/* Phones: the stop bar spans the width so it never runs off screen; years are on the card already. */
+@media (max-width: 720px) {
+    .sp-tour-on .sp-timeline { left: .75rem; right: .75rem; transform: none; justify-content: space-between; gap: 0; padding: .3rem .4rem; }
+    .sp-tour-on .sp-timeline .sp-tl-year { display: none; }
+    .sp-timeline button { position: relative; width: 1.9rem; height: 1.9rem; font-size: .85rem; }
+    .sp-timeline button::before { content: ''; position: absolute; inset: -.45rem -.2rem; }   /* 44px tall touch target */
+    html body .sp-timeline .sp-whole { width: 3.6rem; height: 2.1rem; padding: 0 .3rem; margin-right: .2rem; line-height: 1.05; font-size: 10.5px !important; letter-spacing: .02em; white-space: normal; }
+}
