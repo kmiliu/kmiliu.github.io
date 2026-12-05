@@ -41,7 +41,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@300;400;600&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@300;400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/site.css?v=20261202-pages">
-    <link rel="stylesheet" href="assets/site-refinements.css?v=20261205-facts">
+    <link rel="stylesheet" href="assets/site-refinements.css?v=20261205-contact">
     <link rel="stylesheet" href="assets/field-notes-index.css?v=20261204-ux">
     <link rel="stylesheet" href="assets/research-explorers.css?v=20261204-ux">
     <link rel="stylesheet" href="assets/site-system.css?v=20260928-name-spacing">
@@ -522,23 +522,39 @@
         <div class="container">
             <h2>Contact</h2>
 
-            <div class="contact-info">
-                <div class="contact-item">
-                    <span class="mono">Email:</span>
-                    <a href="mailto:kemingliu06@gmail.com">kemingliu06@gmail.com</a>
+            <div class="contact-layout">
+                <div class="contact-side">
+                    <p class="contact-lede">Happy to talk about computational systems biology, mechanistic modeling, interpretability, or thoughtful cross-disciplinary work.</p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="mono">Email:</span>
+                            <a href="mailto:kemingliu06@gmail.com">kemingliu06@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="mono">LinkedIn:</span>
+                            <a href="https://www.linkedin.com/in/keming-liu-profile/" target="_blank" rel="noopener noreferrer">linkedin.com/in/keming-liu-profile</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="mono">GitHub:</span>
+                            <a href="https://github.com/kmiliu" target="_blank" rel="noopener noreferrer">github.com/kmiliu</a>
+                        </div>
+                    </div>
                 </div>
-                <div class="contact-item">
-                    <span class="mono">LinkedIn:</span>
-                    <a href="https://www.linkedin.com/in/keming-liu-profile/" target="_blank" rel="noopener noreferrer">linkedin.com/in/keming-liu-profile</a>
-                </div>
-                <div class="contact-item">
-                    <span class="mono">GitHub:</span>
-                    <a href="https://github.com/kmiliu" target="_blank" rel="noopener noreferrer">github.com/kmiliu</a>
-                </div>
-            </div>
-
-            <div class="contact-cta">
-                Happy to talk about computational systems biology, mechanistic modeling, interpretability, or thoughtful cross-disciplinary work.
+                <form class="contact-form" action="https://formspree.io/f/FORMSPREE_ID" method="POST" novalidate>
+                    <h3>Leave a note</h3>
+                    <p class="contact-form-sub">Questions, ideas, or just hello. It goes straight to my inbox.</p>
+                    <div class="cf-row">
+                        <label class="cf-field"><span>Name</span><input type="text" name="name" autocomplete="name" required maxlength="120"></label>
+                        <label class="cf-field"><span>Email</span><input type="email" name="email" autocomplete="email" required maxlength="200"></label>
+                    </div>
+                    <label class="cf-field"><span>Message</span><textarea name="message" rows="6" required maxlength="5000"></textarea></label>
+                    <input type="text" name="_gotcha" class="cf-trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+                    <input type="hidden" name="_subject" value="New note from kmiliu.github.io">
+                    <div class="cf-actions">
+                        <button type="submit" class="btn btn-primary">Send note</button>
+                        <p class="cf-status" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
             </div>
         </div>
     </section>
@@ -546,7 +562,7 @@
     <footer>
         <div class="container">
             <div class="footer-inner">
-                <p>© 2026 Keming Liu. Built with intention.</p>
+                <p>© 2026 Keming Liu</p>
                 <div class="footer-social">
                     <a href="https://www.linkedin.com/in/keming-liu-profile/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                     <a href="https://github.com/kmiliu" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -844,5 +860,6 @@
     <script src="assets/specimen-plate.js?v=20261203-fix" defer></script>
     <script src="assets/project-covers.js?v=20261203" defer></script>
     <script src="assets/return-nav.js?v=20261203" defer></script>
+    <script src="assets/contact-form.js?v=20261205" defer></script>
 </body>
 </html>

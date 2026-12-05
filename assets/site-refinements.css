@@ -153,6 +153,32 @@ a.trajectory-related { text-decoration: none; width: fit-content; }
     #home .hero-facts dt { margin: 0; }
 }
 
+/* Contact: details on the left, a note form on the right. */
+#contact .contact-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: clamp(2rem, 6vw, 5.5rem); align-items: start; margin-top: 2.5rem; }
+#contact .contact-lede { margin: 0 0 2rem; max-width: 30ch; font: italic 400 clamp(1.35rem, 2.2vw, 1.75rem)/1.35 'Fraunces', serif; color: #24392c; }
+#contact .contact-info { margin-top: 0; }
+#contact .contact-cta { display: none; }
+#contact .contact-form { padding: clamp(1.4rem, 3vw, 2.2rem); background: rgba(255, 255, 255, .45); border: 1px solid rgba(23, 61, 44, .12); }
+#contact .contact-form h3 { margin: 0; font: 400 1.6rem/1.2 'Fraunces', serif; color: #173d2c; }
+#contact .contact-form-sub { margin: .4rem 0 1.4rem; font: 15px/1.5 'Inter', sans-serif; color: #4f5d52; }
+#contact .cf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+#contact .cf-field { display: block; margin-bottom: 1rem; min-width: 0; }
+#contact .cf-field span { display: block; margin-bottom: .35rem; font: 11px/1.4 'IBM Plex Mono', monospace; letter-spacing: .09em; text-transform: uppercase; color: #4f5d52; }
+#contact .cf-field input, #contact .cf-field textarea { box-sizing: border-box; width: 100%; padding: .7rem .8rem; font: 16px/1.45 'Inter', sans-serif; color: #1f2d24; background: #fbfaf5; border: 1px solid rgba(23, 61, 44, .25); border-radius: 0; }
+#contact .cf-field textarea { resize: vertical; min-height: 9rem; }
+#contact .cf-field input:focus, #contact .cf-field textarea:focus { outline: 2px solid #214f3a; outline-offset: 1px; border-color: #214f3a; }
+#contact .cf-trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+#contact .cf-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.2rem; margin-top: .4rem; }
+#contact .cf-actions .btn { border: 0; cursor: pointer; font: inherit; }
+#contact .cf-actions .btn:disabled { opacity: .6; cursor: default; }
+#contact .cf-status { margin: 0; font: 14px/1.5 'Inter', sans-serif; color: #4f5d52; }
+#contact .cf-status[data-kind="ok"] { color: #214f3a; }
+#contact .cf-status[data-kind="error"] { color: #9a3b1f; }
+@media (max-width: 820px) {
+    #contact .contact-layout { grid-template-columns: 1fr; }
+    #contact .cf-row { grid-template-columns: 1fr; gap: 0; }
+}
+
 /* Legibility floor: no reading text below 11px, small grey labels at least 4.5:1. */
 html body .editorial-index:not(.editorial-project *) { color: rgba(23, 61, 44, .78) !important; }
 html body .hero-observation-label,
